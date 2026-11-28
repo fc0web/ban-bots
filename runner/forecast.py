@@ -31,9 +31,11 @@ BASELINE_MED_DAYS = 7
 CALIBRATION_WORKDAYS = 14
 QUANTILE_LEVEL = 0.80
 STATUS_CLASSES: tuple[str, ...] = ("ok", "warn", "ng", "stale")
-# Predictions built from fewer than this many history rows are scored but
-# excluded from calibration hit_rate / proximity (the window would be
-# unfair otherwise — e.g. a 1-row empirical interval is a single point).
+# Predictions built from fewer than this many days of KNOWN STATUS are
+# scored but excluded from calibration hit_rate / proximity: the
+# empirical interval degenerates when most prior days were backfilled
+# with status=None. The gate was history_days until 2026-11-29; see
+# docs/40-41-design.md for why we switched to status_known_days.
 MIN_HISTORY_FOR_CALIBRATION = 7
 
 PREDICTIONS_DIR_NAME = "predictions"
@@ -330,6 +332,7 @@ def score_one(pred: dict[str, Any], af_actual: float, nd_actual: float,
                    "records_delta": nd_actual,
                    "status": status_actual},
         "history_days": int(pred.get("history_days", 0)),
+        "status_known_days": int(pred.get("status_known_days", 0)),
         "forecaster": {"af_hit": af_hit, "af_miss": af_miss,
                        "nd_hit": nd_hit, "nd_miss": nd_miss,
                        "brier": brier},
@@ -380,10 +383,13 @@ def _cmp_lower_is_better(a: float | None, b: float | None) -> str:
 def calibration_for_ban(prior: list[dict[str, Any]],
                         window: int = CALIBRATION_WORKDAYS) -> dict[str, Any]:
     """Compute rolling-window calibration stats from the last `window`
-    score rows for one ban. Rows whose prediction had fewer than
-    MIN_HISTORY_FOR_CALIBRATION rows in history are still counted in
-    days_scored and Brier averages, but excluded from hit_rate /
-    proximity (the empirical interval degenerates with too few rows)."""
+    score rows for one ban. Rows whose prediction was built from fewer
+    than MIN_HISTORY_FOR_CALIBRATION days of KNOWN STATUS are still
+    counted in days_scored and Brier averages, but excluded from
+    hit_rate / proximity (the empirical interval degenerates when most
+    of the prior days are backfilled with status=None). See
+    docs/40-41-design.md for why the gate is status_known_days, not
+    history_days (2026-11-29 のルール変更)."""
     recent = prior[-window:]
     n = len(recent)
     if n == 0:
@@ -392,10 +398,13 @@ def calibration_for_ban(prior: list[dict[str, Any]],
                 "vs_last": "unknown", "vs_med7": "unknown",
                 "hit_rate_ranges": None, "proximity_to_80pct": None}
 
+    # Score rows written before 2026-11-29 do not carry status_known_days;
+    # treat those as 0 so they are excluded as low-data (which is what we
+    # want — the pre-rule-change window was dominated by backfilled days).
     lowdata = [r for r in recent
-               if int(r.get("history_days", 0)) < MIN_HISTORY_FOR_CALIBRATION]
+               if int(r.get("status_known_days", 0)) < MIN_HISTORY_FOR_CALIBRATION]
     full = [r for r in recent
-            if int(r.get("history_days", 0)) >= MIN_HISTORY_FOR_CALIBRATION]
+            if int(r.get("status_known_days", 0)) >= MIN_HISTORY_FOR_CALIBRATION]
     excluded = len(lowdata)
 
     if full:

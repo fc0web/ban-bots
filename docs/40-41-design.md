@@ -77,9 +77,20 @@ status/history.jsonl        ← 盤・日ごとの status 時系列（1 盤 1 �
 
 ### 低データの日は hit_rate / proximity から除外（2026-11-26 追記）
 
-- 予測のもとになった過去日数 (`history_days`) が **7 未満** の予測は、採点は普通に行うが、**較正の `hit_rate_ranges` と `proximity_to_80pct` の計算には数えない**（履歴 1 行では区間が 1 点に潰れるため、本来の 80% 区間として扱えない）。
+- 予測のもとになった過去日数のうち **status が分かる日数 (`status_known_days`)** が **7 未満** の予測は、採点は普通に行うが、**較正の `hit_rate_ranges` と `proximity_to_80pct` の計算には数えない**（履歴 1 行では区間が 1 点に潰れるため、本来の 80% 区間として扱えない）。
 - `vs_last` と `vs_med7` を支える Brier 平均には含める（これらは範囲ではなく一点の確率予測の比較なので低データでも意味がある）。
 - `summary.json` の `per_ban` に `excluded_lowdata_days`（除外した日数）を出す。
+
+#### 2026-11-29 ルール変更：低データ判定を `history_days` から `status_known_days` へ
+
+**なぜ変えたか。** 2026-11-26 の埋め戻し（`scripts/backfill_history.py`）で 11/17〜11/25 の 9 日分を `status: null` で足したあと、各盤の `history_days` は 11 まで届いていた。当初のゲートは `history_days >= 7` だったので、`history_days = 11` の予測は「low-data ではない」と見なされ、較正の `hit_rate_ranges` が計算されていた。しかし実際に status が分かるのは **その日の 1 行だけ**（埋め戻しの行はすべて `status=null` で `_laplace_probs` は中立に落とす仕様）で、`status_probs` が意味を持つ分母は 1。11/27・11/28 の score ファイルを見返すと `history_days = 10〜11` でも `status_known_days = 0〜1` で、較正が「ほぼ 1 日分のデータで当たり率を出す」形になっていた。当初の意図（`history_days` と `status_known_days` が一致する前提で設計していた）に戻すために、2026-11-29 の変更で低データ判定のキーを `history_days` → `status_known_days` に切り替えた。しきい値は 7 のまま。
+
+**変更の範囲。**
+
+- `forecast.calibration_for_ban` の low-data 分岐は `status_known_days` を参照する（`runner/forecast.py`）。
+- `forecast.score_one` は予測から `status_known_days` も score 行に転記する。
+- ルール変更前（〜2026-11-28）に書かれた既存の score 行 (`predictions/2026-11-27-score.json`, `predictions/2026-11-28-score.json`) には `status_known_days` フィールドが無い。読み出し側は `r.get("status_known_days", 0)` で 0 と見なし、**low-data として自動的に除外**する。これらの日はもともと埋め戻しで status が偏っていたので、除外になるのは望ましい挙動。過去の score ファイルは **書き換えない**（指紋チェックの前提が崩れるため）。
+- 動きの変化：11/29 以降の `summary.json.forecast.per_ban[*].excluded_lowdata_days` は当面 `days_scored` と同じ値になり、`hit_rate_ranges` と `proximity_to_80pct` は `null` に戻る。各盤で実運用の status が 7 日ぶん貯まった時点で、ここが再び数字に戻る見込み。
 
 ### 仕組みが壊れた日は採点から外す（2026-11-28 追記、案のみ、未実装）
 

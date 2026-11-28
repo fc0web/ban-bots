@@ -196,10 +196,16 @@ def test_fingerprint_check_detects_rewrite_commit(tmp_path):
 
 def _mk_score(date: str, forecast_brier: float, last_brier: float,
               af_hit: int = 1, nd_hit: int = 1,
-              history_days: int = 10) -> dict:
+              history_days: int = 10,
+              status_known_days: int | None = None) -> dict:
+    # Default status_known_days to history_days so most helpers keep
+    # producing fully-counted rows; the low-data tests override it.
+    if status_known_days is None:
+        status_known_days = history_days
     return {
         "date": date,
         "history_days": history_days,
+        "status_known_days": status_known_days,
         "forecaster": {"brier": forecast_brier,
                        "af_hit": af_hit, "af_miss": 0,
                        "nd_hit": nd_hit, "nd_miss": 0},
@@ -233,13 +239,13 @@ def test_calibration_calibrated_at_14():
 # --- low-data exclusion from hit_rate / proximity -----------------------
 
 def test_calibration_excludes_lowdata_days_from_hit_rate():
-    """A score row whose prediction had history_days<7 is counted in
+    """A score row whose prediction had status_known_days<7 is counted in
     days_scored and in the Brier averages, but excluded from the hit_rate
     and proximity calculation (the 80% interval would be degenerate)."""
     lowdata = [_mk_score("2026-11-26", 0.1, 0.5, af_hit=0, nd_hit=0,
-                         history_days=1)]
+                         status_known_days=1)]
     full = [_mk_score(f"2026-11-{d:02d}", 0.1, 0.5, af_hit=1, nd_hit=1,
-                      history_days=10)
+                      status_known_days=10)
             for d in range(27, 31)]  # 4 full-data days
     cal = forecast.calibration_for_ban(lowdata + full, window=14)
     assert cal["days_scored"] == 5
@@ -254,11 +260,51 @@ def test_calibration_excludes_lowdata_days_from_hit_rate():
 def test_calibration_all_lowdata_yields_none_hit_rate():
     """If every row in the window is low-data, hit_rate and proximity
     are None — we don't guess from a degenerate interval."""
-    prior = [_mk_score(f"2026-11-{d:02d}", 0.1, 0.5, history_days=1)
+    prior = [_mk_score(f"2026-11-{d:02d}", 0.1, 0.5, status_known_days=1)
              for d in range(26, 29)]
     cal = forecast.calibration_for_ban(prior, window=14)
     assert cal["days_scored"] == 3
     assert cal["excluded_lowdata_days"] == 3
+    assert cal["hit_rate_ranges"] is None
+    assert cal["proximity_to_80pct"] is None
+
+
+def test_calibration_gates_on_status_known_days_not_history_days():
+    """2026-11-29 のルール変更: low-data 判定は history_days ではなく
+    status_known_days で行う。埋め戻しで history_days=30 だが実際に
+    status が分かる日が 1 日しかない行は、low-data として当たり率計算
+    から除外されなければならない."""
+    # history_days を 30 と大きくしても、status_known_days が 7 未満なら
+    # 低データ扱い（埋め戻しだけで分布が張られた、従来は数えていた日）。
+    backfill_rows = [_mk_score(f"2026-11-{d:02d}", 0.1, 0.5,
+                               history_days=30, status_known_days=1)
+                     for d in range(1, 5)]  # 4 日
+    full_row = [_mk_score("2026-11-10", 0.1, 0.5, af_hit=1, nd_hit=1,
+                          history_days=30, status_known_days=10)]
+    cal = forecast.calibration_for_ban(backfill_rows + full_row, window=14)
+    assert cal["days_scored"] == 5
+    assert cal["excluded_lowdata_days"] == 4
+    # 当たり率は status が分かる full_row 1 日分からのみ算出
+    assert cal["hit_rate_ranges"] == pytest.approx(1.0)
+
+
+def test_calibration_treats_legacy_rows_without_status_known_days_as_lowdata():
+    """ルール変更前（〜2026-11-28）に書かれた score 行は
+    status_known_days フィールドを持たない。それらは埋め戻しの日が
+    混ざっているので、low-data として当たり率計算から除外する."""
+    legacy = [{
+        "date": f"2026-11-{d:02d}",
+        "history_days": 10,  # history_days はあるが
+        # status_known_days が無い（旧形式）
+        "forecaster": {"brier": 0.1, "af_hit": 1, "af_miss": 0,
+                       "nd_hit": 1, "nd_miss": 0},
+        "baseline_last": {"brier": 0.5, "af_hit": 0, "af_miss": 1,
+                          "nd_hit": 0, "nd_miss": 1},
+        "baseline_med7": None,
+    } for d in range(20, 25)]
+    cal = forecast.calibration_for_ban(legacy, window=14)
+    assert cal["days_scored"] == 5
+    assert cal["excluded_lowdata_days"] == 5
     assert cal["hit_rate_ranges"] is None
     assert cal["proximity_to_80pct"] is None
 
@@ -268,6 +314,7 @@ def test_calibration_all_lowdata_yields_none_hit_rate():
 def test_score_one_embeds_history_days():
     pred = {
         "history_days": 1,
+        "status_known_days": 0,
         "after_filter": {"low": 5, "high": 5, "median": 5, "method": "x"},
         "records_delta": {"low": 0, "high": 0, "median": 0, "method": "x"},
         "status_probs": {"ok": 0.25, "warn": 0.25, "ng": 0.25, "stale": 0.25},
@@ -278,6 +325,8 @@ def test_score_one_embeds_history_days():
     }
     s = forecast.score_one(pred, af_actual=5, nd_actual=0, status_actual="ok")
     assert s["history_days"] == 1
+    # 新しい gate キーも score 行に持ち越されることを確認する。
+    assert s["status_known_days"] == 0
 
 
 # --- backfill reconstruction matches the live history line --------------
