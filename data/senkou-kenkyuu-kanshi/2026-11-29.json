@@ -1,0 +1,205 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 34,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 4,
+        "raw": 4
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 34,
+    "seen_previously": 24
+  },
+  "fetched_at": "2026-11-29T12:09:45+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "category": "Journal article",
+      "date": "2026-11-29",
+      "id": "24641104",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Bajo La Niña, la primera fertilización del café perdió 34 kg N/ha con urea y 19 kg N/ha con nitrato de amonio por lixiviación (Chinchiná, lisímetros a 1,0 m)",
+      "url": "https://zenodo.org/records/24641104"
+    },
+    {
+      "authors": [
+        "González García, Jorge Armando",
+        "González García, Víctor Manuel",
+        "Dressler Pérez, Itzel Marion",
+        "García Ordóñez, Luz María"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-28",
+      "id": "24641081",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Odd Zeta Values from Pentagonal 𝔽₁-Descent: a Λ-structure on ℤ[φ], the character χ₅, and the zeta function",
+      "url": "https://zenodo.org/records/24641081"
+    },
+    {
+      "authors": [
+        "Chen, Junjie",
+        "Jiang, Yuyao",
+        "Xiao, Youyu"
+      ],
+      "category": "Dataset",
+      "date": "2026-11-29",
+      "id": "24640761",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication package: How Much Compiler Feedback Is Enough? A Controlled Study of Syntax References, Error Feedback, and Retrieval for Cangjie, a Low-Resource Programming Language (v1.4)",
+      "url": "https://zenodo.org/records/24640761"
+    },
+    {
+      "authors": [
+        "Yuji, Koichiro",
+        "Yuji, Wakako"
+      ],
+      "category": "Dataset",
+      "date": "2026-11-29",
+      "id": "24640916",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "How much does a laboratory result tell? — analysis code and derived results",
+      "url": "https://zenodo.org/records/24640916"
+    },
+    {
+      "authors": [
+        "Cuba, Ken Arvie F.",
+        "Del Rosario, Jhomhar B.",
+        "Fajardo, Julius",
+        "Estinopo, Elijah C.",
+        "Inciso, Joemar"
+      ],
+      "category": "Journal article",
+      "date": "2026-11",
+      "id": "24530892",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Beyond the Textbook: Exploring the Challenges and Competence of Maritime Students in Using Standard Marine Communication Phrases (SMCP)",
+      "url": "https://zenodo.org/records/24530892"
+    },
+    {
+      "authors": [
+        "Gazo, Love Jay G.",
+        "Suelto, Marquisse",
+        "Aguhob, Jared Nathaniel R.",
+        "Arzadon, Joshua Anthony P.",
+        "Daro, Charles Marten B."
+      ],
+      "category": "Journal article",
+      "date": "2026-11",
+      "id": "24531291",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Balancing the Waves: A Phenomenological Study on the Challenges and Adaptive Strategies of Marine Transportation Working Students",
+      "url": "https://zenodo.org/records/24531291"
+    },
+    {
+      "authors": [
+        "Mislang, Latrell Jersey S.",
+        "Buenaventura, Kurt Vincent H.",
+        "Asuncion, Krystan Angelo G.",
+        "Calulot, Alexander III R.",
+        "Curan, Mark Jayson C."
+      ],
+      "category": "Journal article",
+      "date": "2026-11",
+      "id": "24532748",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "From Simulator to Sea: Evaluating the Efficacy of Simulator-Based Training on the Operational Readiness of Maritime Cadets",
+      "url": "https://zenodo.org/records/24532748"
+    },
+    {
+      "authors": [
+        "Pardo, Rossielyn R."
+      ],
+      "category": "Journal article",
+      "date": "2026-11",
+      "id": "24533518",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Bridging Higher Education and Community Development: Evaluating the Long-Term Impact of an Extension Baking Class",
+      "url": "https://zenodo.org/records/24533518"
+    },
+    {
+      "authors": [
+        "Cunan, Junei",
+        "Fraginal, Jenilyn",
+        "Payumo, Rizza Mae",
+        "Oliva, Genovia",
+        "Ilag, Vanessa Zane",
+        "Miranda, Amelita",
+        "Fransisco, Jess Mar",
+        "Magdaong, Arnuldo",
+        "Ramos, Allan Paul"
+      ],
+      "category": "Journal article",
+      "date": "2026-11",
+      "id": "24533964",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "From Awareness to Action: Evaluating a School-Based Food Safety Training Program Among Senior High School Students",
+      "url": "https://zenodo.org/records/24533964"
+    },
+    {
+      "authors": [
+        "Carandang Jr., Reynaldo H."
+      ],
+      "category": "Journal article",
+      "date": "2026-11",
+      "id": "24534486",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "From Survival to Sustainability: Opportunities, Challenges, and a Business Model for Service-Oriented MSMEs in CAMANAVA",
+      "url": "https://zenodo.org/records/24534486"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}
