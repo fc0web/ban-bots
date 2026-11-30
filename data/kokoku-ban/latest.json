@@ -1,9 +1,24 @@
 {
   "ban": "kokoku-ban",
   "cap": 50,
-  "count": 4,
-  "generated_at": "2026-11-29T12:09:33+09:00",
+  "count": 5,
+  "generated_at": "2026-11-30T12:37:58+09:00",
   "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "first_seen_date": "2026-11-30",
+      "id": "024740@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "景品表示法に基づく法的措置件数の推移及び措置事件の概要の公表(令和8年10月31日現在)",
+      "url": "https://www.caa.go.jp/notice/entry/024740/"
+    },
     {
       "authors": [
         "総務省"
@@ -65,5 +80,5 @@
       "url": "https://www.caa.go.jp/notice/entry/048138/"
     }
   ],
-  "total_before_cap": 4
+  "total_before_cap": 5
 }

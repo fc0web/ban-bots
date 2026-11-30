@@ -1,0 +1,156 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-11-30T12:37:59+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-30",
+      "id": "24669604",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Every geodesic spanning tree of a Cayley graph has branching number equal to the growth rate",
+      "url": "https://zenodo.org/records/24669604"
+    },
+    {
+      "authors": [
+        "Veronica Khatamova Teacher, The English Language Philology Faculty  Uzbekistan State World Languages University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "id": "24669348",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHING ENGLISH GRAMMAR AS A PROCESS: AI-SUPPORTED DISCOVERY AND LEARNING IN GRADES 5–8",
+      "url": "https://zenodo.org/records/24669348"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-11-30",
+      "id": "24669337",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "simrun: a runner of simulation workflows on a k3s cluster",
+      "url": "https://zenodo.org/records/24669337"
+    },
+    {
+      "authors": [
+        "Zayniyeva Nasiba Baxtiyarovna Senior Teacher at the \"Foreign Languages\" Department, Samarkand State Technical University",
+        "Abdukarimov Beknazar Mirmuxsin ugli,  4th year student, Faculty of Economics and Management,   Samarkand State Technical University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "id": "24669098",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE INFLUENCE OF GLOBAL BUSINESS TRENDS ON THE DEVELOPMENT OF PROFESSIONAL ENGLISH COMMUNICATION SKILLS AMONG FUTURE MANAGERS",
+      "url": "https://zenodo.org/records/24669098"
+    },
+    {
+      "authors": [
+        "Tursunova Shahnoz Berdikulovna, Associate Professor Department of Foreign Languages, Samarkand State Technical University",
+        "Sayfiddinova Xurshedabonu Saloxidinovna, 1st year student, Faculty of Architecture, Samarkand State Technical University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "id": "24669080",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING PROFESSIONAL COMMUNICATION SKILLS THROUGH FASHION AND TEXTILE DESIGN",
+      "url": "https://zenodo.org/records/24669080"
+    },
+    {
+      "authors": [
+        "Xazratova Kunduz Mamaraimovna Senior teacher at Uzbekistan State World Languages University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "id": "24668887",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE USE OF GAME-BASED TECHNOLOGIES TO INCREASE STUDENTS' MOTIVATION IN LEARNING RUSSIAN",
+      "url": "https://zenodo.org/records/24668887"
+    },
+    {
+      "authors": [
+        "Briggs, Chad"
+      ],
+      "category": "Report",
+      "date": "2026-11-30",
+      "id": "24668237",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Cognitive Wargaming and the Gorgon Trap: Designing Exercises for Black Noise and Mission Command",
+      "url": "https://zenodo.org/records/24668237"
+    },
+    {
+      "authors": [
+        "None"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-30",
+      "id": "24668025",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Survey 2026, the Educational and the Math History Part",
+      "url": "https://zenodo.org/records/24668025"
+    },
+    {
+      "authors": [
+        "Ergashev, Azamat Omonovich"
+      ],
+      "category": "Journal article",
+      "date": "2026-11-30",
+      "id": "24668068",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FROM UNDERUTILISED ASSETS TO ECONOMIC VALUE: IMPLEMENTING THE SHARING ECONOMY MODEL IN THE INFRASTRUCTURE OF TECHNICAL AND VOCATIONAL COLLEGES",
+      "url": "https://zenodo.org/records/24668068"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-30",
+      "id": "24667741",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Harmonic Tuner and the Multidimensional Spacetime Funnel: An Inverse Theory of Source Harmonics, Signed Directional Reception, and Proposed First Solutions for Cosmic Clocks, the Storm Quantum Gravity-Relativity Bridge, and Controlled 4D Spacetime Time-Travel",
+      "url": "https://zenodo.org/records/24667741"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

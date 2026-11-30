@@ -2,8 +2,113 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-11-29T12:09:39+09:00",
+  "generated_at": "2026-11-30T12:38:05+09:00",
   "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:30:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "first_seen_date": "2026-11-30",
+      "id": "048333@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "鳥インフルエンザに関する情報(2026年11月30日更新)",
+      "url": "https://www.caa.go.jp/notice/entry/048333/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "first_seen_date": "2026-11-30",
+      "id": "024740@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "景品表示法に基づく法的措置件数の推移及び措置事件の概要の公表(令和8年10月31日現在)",
+      "url": "https://www.caa.go.jp/notice/entry/024740/"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-11-30T12:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "first_seen_date": "2026-11-30",
+      "id": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度「わたしと年金」エッセイの受賞者を決定しました",
+      "url": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "first_seen_date": "2026-11-30",
+      "id": "https://www.mhlw.go.jp/seisakunitsuite/soshiki/toukei/tp201104-01.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和９年就労条件総合調査にご協力をお願いします",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/soshiki/toukei/tp201104-01.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-11-30T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "first_seen_date": "2026-11-30",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（自立推進指導官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-11-30T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2026-11-30",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi04_01000089.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "行政不服審査会事務局行政不服審査会事務局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi04_01000089.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-11-30T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2026-11-30",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kaigi/02shingi05_02000849.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計委員会 統計基準部会",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kaigi/02shingi05_02000849.html"
+    },
     {
       "authors": [
         "消費者庁"
@@ -648,112 +753,7 @@
       "source": "rss",
       "title": "令和８年度「援護事業功労者 厚生労働大臣表彰」の受賞者（被表彰者）を決定しました",
       "url": "https://www.mhlw.go.jp/stf/newpage_77527.html"
-    },
-    {
-      "authors": [
-        "内閣府"
-      ],
-      "category": "",
-      "date": "2026-11-26T14:36:00+09:00",
-      "feed": "https://www.cao.go.jp/rss/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.fsc.go.jp/iinkai_annai/annai/annai1044.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "食品安全委員会（第1044回）の開催について【12月1日開催】",
-      "url": "https://www.fsc.go.jp/iinkai_annai/annai/annai1044.html"
-    },
-    {
-      "authors": [
-        "内閣府"
-      ],
-      "category": "",
-      "date": "2026-11-26T14:31:00+09:00",
-      "feed": "https://www.cao.go.jp/rss/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.fsc.go.jp/senmon/sonota/annai/wg_bpa_annai_8.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "ビスフェノールAワーキンググループ（第8回）の開催について【12月3日開催】",
-      "url": "https://www.fsc.go.jp/senmon/sonota/annai/wg_bpa_annai_8.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-11-27T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000848.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "統計委員会 第151回産業統計部会",
-      "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000848.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-11-27T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/02kiban15_04000619.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "情報通信審議会 情報通信技術分科会 衛星通信システム委員会作業班（第36回）",
-      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/02kiban15_04000619.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-11-27T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000358.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "2025年基準 消費者物価指数 東京都区部 2026年(令和8年)11月分(中旬速報値)",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000358.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-11-26T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.soumu.go.jp/main_sosiki/kenkyu/info-accessibility-portal/02ryutsu06_04000265.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "みんなの公共サイト運用ガイドライン改定に関する研究会（第3回）配布資料",
-      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/info-accessibility-portal/02ryutsu06_04000265.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-11-26T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-11-27",
-      "id": "https://www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001108.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "第775回 入札監理小委員会（開催案内）",
-      "url": "https://www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001108.html"
     }
   ],
-  "total_before_cap": 254
+  "total_before_cap": 261
 }

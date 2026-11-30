@@ -3,7 +3,7 @@
     "fx-ban": {
       "after_filter": 4,
       "new": 0,
-      "raw": 102
+      "raw": 104
     },
     "game-ban": {
       "after_filter": 2,
@@ -11,9 +11,9 @@
       "raw": 15
     },
     "kokoku-ban": {
-      "after_filter": 0,
-      "new": 0,
-      "raw": 184
+      "after_filter": 1,
+      "new": 1,
+      "raw": 173
     },
     "kyoiku": {
       "after_filter": 30,
@@ -26,9 +26,9 @@
       "raw": 25
     },
     "news-ban": {
-      "after_filter": 184,
-      "new": 0,
-      "raw": 184
+      "after_filter": 173,
+      "new": 7,
+      "raw": 173
     },
     "puzzle-ban": {
       "after_filter": 3,
@@ -37,7 +37,7 @@
     },
     "senkou-kenkyuu-kanshi": {
       "after_filter": 34,
-      "new": 10,
+      "new": 28,
       "raw": 34
     },
     "uranai": {
@@ -49,141 +49,141 @@
   "disabled": 3,
   "forecast": {
     "calibration_window_workdays": 14,
-    "generated_at": "2026-11-29T12:10:08+09:00",
+    "generated_at": "2026-11-30T12:38:27+09:00",
     "per_ban": {
       "fx-ban": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "game-ban": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "kokoku-ban": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "kyoiku": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "manga-anime-ban": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "news-ban": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "puzzle-ban": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "senkou-kenkyuu-kanshi": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       },
       "uranai": {
-        "baseline_last_avg_brier": 1.3333333333333333,
-        "baseline_med7_avg_brier": 0.6666666666666666,
-        "days_scored": 3,
-        "excluded_lowdata_days": 3,
-        "forecaster_avg_brier": 0.6466969009826155,
+        "baseline_last_avg_brier": 1.0,
+        "baseline_med7_avg_brier": 0.5,
+        "days_scored": 4,
+        "excluded_lowdata_days": 4,
+        "forecaster_avg_brier": 0.5709601757369616,
         "hit_rate_ranges": null,
         "proximity_to_80pct": null,
         "status": "uncalibrated",
         "vs_last": "win",
-        "vs_med7": "win"
+        "vs_med7": "loss"
       }
     },
     "quantile_level": 0.8,
     "scoring": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "fingerprint": {
         "detail": "ok",
         "ok": true
       },
       "scored_bans": 9
     },
-    "today": "2026-11-29",
-    "tomorrow": "2026-11-30",
-    "wrote_prediction_for": "2026-11-30"
+    "today": "2026-11-30",
+    "tomorrow": "2026-12-01",
+    "wrote_prediction_for": "2026-12-01"
   },
-  "generated_at": "2026-11-29T12:10:08+09:00",
+  "generated_at": "2026-11-30T12:38:27+09:00",
   "last_seen": {
-    "fx-ban": "2026-11-29T12:09:28+09:00",
-    "game-ban": "2026-11-29T12:09:31+09:00",
-    "kokoku-ban": "2026-11-29T12:09:33+09:00",
-    "kyoiku": "2026-11-29T12:09:35+09:00",
-    "manga-anime-ban": "2026-11-29T12:09:38+09:00",
-    "news-ban": "2026-11-29T12:09:39+09:00",
-    "puzzle-ban": "2026-11-29T12:09:40+09:00",
-    "senkou-kenkyuu-kanshi": "2026-11-29T12:09:45+09:00",
-    "uranai": "2026-11-29T12:09:47+09:00"
+    "fx-ban": "2026-11-30T12:37:52+09:00",
+    "game-ban": "2026-11-30T12:37:55+09:00",
+    "kokoku-ban": "2026-11-30T12:37:58+09:00",
+    "kyoiku": "2026-11-30T12:37:59+09:00",
+    "manga-anime-ban": "2026-11-30T12:38:03+09:00",
+    "news-ban": "2026-11-30T12:38:05+09:00",
+    "puzzle-ban": "2026-11-30T12:38:06+09:00",
+    "senkou-kenkyuu-kanshi": "2026-11-30T12:38:10+09:00",
+    "uranai": "2026-11-30T12:38:12+09:00"
   },
   "ng": 0,
   "ok": 9,
@@ -193,40 +193,40 @@
   "stale": 0,
   "streaks": {
     "fx-ban": {
-      "zero_filter": 1,
-      "zero_new": 0
+      "zero_filter": 0,
+      "zero_new": 1
     },
     "game-ban": {
-      "zero_filter": 1,
-      "zero_new": 0
+      "zero_filter": 0,
+      "zero_new": 1
     },
     "kokoku-ban": {
-      "zero_filter": 1,
+      "zero_filter": 0,
       "zero_new": 0
     },
     "kyoiku": {
-      "zero_filter": 1,
+      "zero_filter": 0,
       "zero_new": 0
     },
     "manga-anime-ban": {
-      "zero_filter": 1,
-      "zero_new": 0
+      "zero_filter": 0,
+      "zero_new": 1
     },
     "news-ban": {
-      "zero_filter": 1,
+      "zero_filter": 0,
       "zero_new": 0
     },
     "puzzle-ban": {
-      "zero_filter": 1,
-      "zero_new": 0
+      "zero_filter": 0,
+      "zero_new": 1
     },
     "senkou-kenkyuu-kanshi": {
-      "zero_filter": 1,
+      "zero_filter": 0,
       "zero_new": 0
     },
     "uranai": {
-      "zero_filter": 1,
-      "zero_new": 0
+      "zero_filter": 0,
+      "zero_new": 1
     }
   },
   "total": 12,

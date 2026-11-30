@@ -2,8 +2,140 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-11-29T12:09:35+09:00",
+  "generated_at": "2026-11-30T12:37:59+09:00",
   "records": [
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24669604",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Every geodesic spanning tree of a Cayley graph has branching number equal to the growth rate",
+      "url": "https://zenodo.org/records/24669604"
+    },
+    {
+      "authors": [
+        "Veronica Khatamova Teacher, The English Language Philology Faculty  Uzbekistan State World Languages University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24669348",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHING ENGLISH GRAMMAR AS A PROCESS: AI-SUPPORTED DISCOVERY AND LEARNING IN GRADES 5–8",
+      "url": "https://zenodo.org/records/24669348"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24669337",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "simrun: a runner of simulation workflows on a k3s cluster",
+      "url": "https://zenodo.org/records/24669337"
+    },
+    {
+      "authors": [
+        "Zayniyeva Nasiba Baxtiyarovna Senior Teacher at the \"Foreign Languages\" Department, Samarkand State Technical University",
+        "Abdukarimov Beknazar Mirmuxsin ugli,  4th year student, Faculty of Economics and Management,   Samarkand State Technical University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24669098",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE INFLUENCE OF GLOBAL BUSINESS TRENDS ON THE DEVELOPMENT OF PROFESSIONAL ENGLISH COMMUNICATION SKILLS AMONG FUTURE MANAGERS",
+      "url": "https://zenodo.org/records/24669098"
+    },
+    {
+      "authors": [
+        "Tursunova Shahnoz Berdikulovna, Associate Professor Department of Foreign Languages, Samarkand State Technical University",
+        "Sayfiddinova Xurshedabonu Saloxidinovna, 1st year student, Faculty of Architecture, Samarkand State Technical University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24669080",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING PROFESSIONAL COMMUNICATION SKILLS THROUGH FASHION AND TEXTILE DESIGN",
+      "url": "https://zenodo.org/records/24669080"
+    },
+    {
+      "authors": [
+        "Xazratova Kunduz Mamaraimovna Senior teacher at Uzbekistan State World Languages University"
+      ],
+      "category": "Publication",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24668887",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE USE OF GAME-BASED TECHNOLOGIES TO INCREASE STUDENTS' MOTIVATION IN LEARNING RUSSIAN",
+      "url": "https://zenodo.org/records/24668887"
+    },
+    {
+      "authors": [
+        "Briggs, Chad"
+      ],
+      "category": "Report",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24668237",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Cognitive Wargaming and the Gorgon Trap: Designing Exercises for Black Noise and Mission Command",
+      "url": "https://zenodo.org/records/24668237"
+    },
+    {
+      "authors": [
+        "None"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24668025",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Survey 2026, the Educational and the Math History Part",
+      "url": "https://zenodo.org/records/24668025"
+    },
+    {
+      "authors": [
+        "Ergashev, Azamat Omonovich"
+      ],
+      "category": "Journal article",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24668068",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FROM UNDERUTILISED ASSETS TO ECONOMIC VALUE: IMPLEMENTING THE SHARING ECONOMY MODEL IN THE INFRASTRUCTURE OF TECHNICAL AND VOCATIONAL COLLEGES",
+      "url": "https://zenodo.org/records/24668068"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "id": "24667741",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Harmonic Tuner and the Multidimensional Spacetime Funnel: An Inverse Theory of Source Harmonics, Signed Directional Reception, and Proposed First Solutions for Cosmic Clocks, the Storm Quantum Gravity-Relativity Bridge, and Controlled 4D Spacetime Time-Travel",
+      "url": "https://zenodo.org/records/24667741"
+    },
     {
       "authors": [
         "Cholponoy Habibullaeva"
@@ -586,148 +718,7 @@
       "source": "zenodo",
       "title": "2024-04-08 Total Solar Eclipse ESID#789",
       "url": "https://zenodo.org/records/23385048"
-    },
-    {
-      "authors": [
-        "Asaf Hadari",
-        "Thomas Koberda"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-23T20:28:43Z",
-      "first_seen_date": "2026-11-25",
-      "id": "http://arxiv.org/abs/2611.31523v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.31523v1",
-      "source": "arxiv",
-      "title": "The Work of Mathematical Production in the Age of AI",
-      "url": "https://arxiv.org/abs/2611.31523v1"
-    },
-    {
-      "authors": [
-        "Dmitriy Leykekhman"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-23T15:31:20Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.30852v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.30852v1",
-      "source": "arxiv",
-      "title": "Lessons from Chess: Mathematics in the Age of AI",
-      "url": "https://arxiv.org/abs/2611.30852v1"
-    },
-    {
-      "authors": [
-        "Dingxin Zhang"
-      ],
-      "category": "math.NT",
-      "date": "2026-11-23T14:24:22Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.30749v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.30749v1",
-      "source": "arxiv",
-      "title": "Notes on an elementary proof of Weil II from Hexagon",
-      "url": "https://arxiv.org/abs/2611.30749v1"
-    },
-    {
-      "authors": [
-        "Shurui Liu"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-22T22:35:19Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.29811v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29811v1",
-      "source": "arxiv",
-      "title": "Notes on Generative AI for Mathematical Research",
-      "url": "https://arxiv.org/abs/2611.29811v1"
-    },
-    {
-      "authors": [
-        "Vincent Tariel-Adam"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-22T21:47:00Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.29788v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29788v1",
-      "source": "arxiv",
-      "title": "One machine, three drawings: a didactic analysis of a teaching progression for the function concept from Grade 4 to Grade 10",
-      "url": "https://arxiv.org/abs/2611.29788v1"
-    },
-    {
-      "authors": [
-        "Franz Lemmermeyer"
-      ],
-      "category": "math.NT",
-      "date": "2026-11-22T10:57:53Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.29386v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29386v1",
-      "source": "arxiv",
-      "title": "On the Number Theory of the Greeks. II. Gauss's Lemmas and Riesz Domains",
-      "url": "https://arxiv.org/abs/2611.29386v1"
-    },
-    {
-      "authors": [
-        "Franz Lemmermeyer"
-      ],
-      "category": "math.NT",
-      "date": "2026-11-22T10:46:51Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.29380v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29380v1",
-      "source": "arxiv",
-      "title": "On the number theory of the Greeks. I. The Fundamental Theorem of Arithmetic",
-      "url": "https://arxiv.org/abs/2611.29380v1"
-    },
-    {
-      "authors": [
-        "Carlo Gasbarri"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-21T23:07:54Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.29087v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29087v1",
-      "source": "arxiv",
-      "title": "The Role of Mathematicians in Mathematics",
-      "url": "https://arxiv.org/abs/2611.29087v1"
-    },
-    {
-      "authors": [
-        "Juan B. Gutiérrez"
-      ],
-      "category": "stat.AP",
-      "date": "2026-11-21T20:39:44Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.29032v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29032v1",
-      "source": "arxiv",
-      "title": "A Calculus Gradient: Child Poverty, Mathematics Preparation, and First-Year College Performance at a Hispanic-Serving University",
-      "url": "https://arxiv.org/abs/2611.29032v1"
-    },
-    {
-      "authors": [
-        "Siniša Miličić"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-21T16:25:05Z",
-      "first_seen_date": "2026-11-24",
-      "id": "http://arxiv.org/abs/2611.28899v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.28899v1",
-      "source": "arxiv",
-      "title": "Questions, Explanation and Synthesis in Service Mathematics: Course Design with Didactic Units and Hybrid Teaching",
-      "url": "https://arxiv.org/abs/2611.28899v1"
     }
   ],
-  "total_before_cap": 223
+  "total_before_cap": 233
 }

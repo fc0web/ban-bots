@@ -1,0 +1,58 @@
+{
+  "ban": "kokoku-ban",
+  "fetch_stats": {
+    "after_filter": 1,
+    "by_source": {
+      "rss": {
+        "after_filter": 1,
+        "raw": 173
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 173,
+    "seen_previously": 0
+  },
+  "fetched_at": "2026-11-30T12:37:58+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [
+      "広告",
+      "景品表示法",
+      "不当表示",
+      "誇大",
+      "ステマ",
+      "優良誤認",
+      "有利誤認",
+      "措置命令",
+      "課徴金",
+      "打消し表示",
+      "定期購入",
+      "特定商取引法"
+    ],
+    "limit_per_feed": 20,
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "024740@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "景品表示法に基づく法的措置件数の推移及び措置事件の概要の公表(令和8年10月31日現在)",
+      "url": "https://www.caa.go.jp/notice/entry/024740/"
+    }
+  ],
+  "source": "rss"
+}

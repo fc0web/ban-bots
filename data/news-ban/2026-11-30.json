@@ -1,0 +1,128 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 173,
+    "by_source": {
+      "rss": {
+        "after_filter": 173,
+        "raw": 173
+      }
+    },
+    "new_today": 7,
+    "newly_added_this_run": 7,
+    "raw_fetched": 173,
+    "seen_previously": 33
+  },
+  "fetched_at": "2026-11-30T12:38:05+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:30:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048333@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "鳥インフルエンザに関する情報(2026年11月30日更新)",
+      "url": "https://www.caa.go.jp/notice/entry/048333/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "024740@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "景品表示法に基づく法的措置件数の推移及び措置事件の概要の公表(令和8年10月31日現在)",
+      "url": "https://www.caa.go.jp/notice/entry/024740/"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-11-30T12:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度「わたしと年金」エッセイの受賞者を決定しました",
+      "url": "https://www.mhlw.go.jp/stf/newpage_261130_00001.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-11-30T11:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/seisakunitsuite/soshiki/toukei/tp201104-01.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和９年就労条件総合調査にご協力をお願いします",
+      "url": "https://www.mhlw.go.jp/seisakunitsuite/soshiki/toukei/tp201104-01.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-11-30T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（自立推進指導官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-11-30T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi04_01000089.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "行政不服審査会事務局行政不服審査会事務局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi04_01000089.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-11-30T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kaigi/02shingi05_02000849.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計委員会 統計基準部会",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kaigi/02shingi05_02000849.html"
+    }
+  ],
+  "source": "rss"
+}
