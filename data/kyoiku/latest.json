@@ -2,8 +2,239 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-11-30T12:37:59+09:00",
+  "generated_at": "2026-12-01T20:05:14+09:00",
   "records": [
+    {
+      "authors": [
+        "Eugenio Llanos",
+        "Julián Angarita",
+        "Wilmer Leal",
+        "Valeria de Paiva"
+      ],
+      "category": "math.CT",
+      "date": "2026-11-30T01:07:44Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.40231v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.40231v1",
+      "source": "arxiv",
+      "title": "Mapping Category Theory: Growth, Community Structure, and Knowledge Flow",
+      "url": "https://arxiv.org/abs/2611.40231v1"
+    },
+    {
+      "authors": [
+        "Darij Grinberg"
+      ],
+      "category": "math.HO",
+      "date": "2026-11-28T09:12:38Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.38672v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.38672v1",
+      "source": "arxiv",
+      "title": "An Introduction to Discrete Mathematics",
+      "url": "https://arxiv.org/abs/2611.38672v1"
+    },
+    {
+      "authors": [
+        "Ashish K Srivastava"
+      ],
+      "category": "math.HO",
+      "date": "2026-11-28T05:57:37Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.38554v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.38554v1",
+      "source": "arxiv",
+      "title": "Truth, Beauty, and the Machine: Why Mathematicians Will Not Become Irrelevant?",
+      "url": "https://arxiv.org/abs/2611.38554v1"
+    },
+    {
+      "authors": [
+        "Hiroki Fukui"
+      ],
+      "category": "cs.CY",
+      "date": "2026-11-28T05:56:29Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.38553v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.38553v1",
+      "source": "arxiv",
+      "title": "The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665--2026",
+      "url": "https://arxiv.org/abs/2611.38553v1"
+    },
+    {
+      "authors": [
+        "Athanase Papadopoulos"
+      ],
+      "category": "math.HO",
+      "date": "2026-11-27T13:17:40Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.37422v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.37422v1",
+      "source": "arxiv",
+      "title": "Bernhard Riemann: Reflections on a Bicentennial",
+      "url": "https://arxiv.org/abs/2611.37422v1"
+    },
+    {
+      "authors": [
+        "Shurui Liu"
+      ],
+      "category": "math.HO",
+      "date": "2026-11-22T22:35:19Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.29811v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.29811v2",
+      "source": "arxiv",
+      "title": "Notes on Generative AI for Mathematical Research",
+      "url": "https://arxiv.org/abs/2611.29811v2"
+    },
+    {
+      "authors": [
+        "Antti Veilahti"
+      ],
+      "category": "math.CT",
+      "date": "2026-11-20T08:19:32Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.27280v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.27280v2",
+      "source": "arxiv",
+      "title": "Bridging Badiou's Gaps: Topos Theory and the Bodies of Mathematical Expression",
+      "url": "https://arxiv.org/abs/2611.27280v2"
+    },
+    {
+      "authors": [
+        "Arc. Nambeh Tachia Philip, Department of Industrial Technology Faculty of Technology and Industrial Studies Father Adasu University, Makurdi. Benue State, Nigeria."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714940",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE SILENT LANGUAGE OF FORM: A TREATISE ON SYMBOLOGY IN ARCHITECTURAL EXPRESSION",
+      "url": "https://zenodo.org/records/24714940"
+    },
+    {
+      "authors": [
+        "NAJEM, Kamal"
+      ],
+      "category": "Dataset",
+      "date": "2026-09-04",
+      "first_seen_date": "2026-12-01",
+      "id": "22308170",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Education access completion and learning in comparative perspective with evidence from Morocco and the Middle East and North Africa",
+      "url": "https://zenodo.org/records/22308170"
+    },
+    {
+      "authors": [
+        "Lungu, Anthony"
+      ],
+      "category": "Journal article",
+      "date": "2026-11-30",
+      "first_seen_date": "2026-12-01",
+      "id": "24714432",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Sufficient Word: 2 Timothy 3:14–17 and the Formation of Scripture-Sufficient Ministers in Africa",
+      "url": "https://zenodo.org/records/24714432"
+    },
+    {
+      "authors": [
+        "Qosimov Jahongir Avlaqulovich"
+      ],
+      "category": "Journal article",
+      "date": "2026-03-17",
+      "first_seen_date": "2026-12-01",
+      "id": "24714965",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODS OF DEVELOPING THE PROFESSIONAL ACTIVITY OF HIGHER EDUCATION FACULTY THROUGH DIGITAL TECHNOLOGIES",
+      "url": "https://zenodo.org/records/24714965"
+    },
+    {
+      "authors": [
+        "Liu, Jianing"
+      ],
+      "category": "Software",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714922",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "TW-HCP code and data for \"Changing the target population in hierarchical conformal prediction\"",
+      "url": "https://zenodo.org/records/24714922"
+    },
+    {
+      "authors": [
+        "De Leo, Giancarlo"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714969",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Leonardo's CAD - La Geometria Svelata / The Revealed Geometry (it/en)",
+      "url": "https://zenodo.org/records/24714969"
+    },
+    {
+      "authors": [
+        "Wildcroft, Theo"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714905",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "British Wheel of Yoga",
+      "url": "https://zenodo.org/records/24714905"
+    },
+    {
+      "authors": [
+        "Jardim, Ery"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714753",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and audit trail: data-first AI literacy sequence for Brazilian upper secondary education",
+      "url": "https://zenodo.org/records/24714753"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714867",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A finite semidefinite formulation for a quadratic product with linear term",
+      "url": "https://zenodo.org/records/24714867"
+    },
+    {
+      "authors": [
+        "Pramod Kumar"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "id": "24714591",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Study on the Impact of INFLIBNET's Digital Initiatives on Agricultural Libraries in India",
+      "url": "https://zenodo.org/records/24714591"
+    },
     {
       "authors": [
         "Shmalo, Yitzchak"
@@ -478,247 +709,7 @@
       "source": "zenodo",
       "title": "SmartGate: An IoT-Based Student Entry System with QR Code for Mabalacat City College",
       "url": "https://zenodo.org/records/24576023"
-    },
-    {
-      "authors": [
-        "Fidan Mamedova",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-11-27",
-      "first_seen_date": "2026-11-27",
-      "id": "24576346",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "FORMS AND MECHANISMS OF ORGANIZING PARENT–TEACHER R",
-      "url": "https://zenodo.org/records/24576346"
-    },
-    {
-      "authors": [
-        "Dadamirzayeva, Mashxura",
-        "Xusayinova, Goʻzal"
-      ],
-      "category": "Conference paper",
-      "date": "2026-11-03",
-      "first_seen_date": "2026-11-27",
-      "id": "24576335",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "EKOLOGIK VA RAQAMLI VOSITALAR INTEGRATSIYASI (PHYGITAL) ASOSIDA 6–8 YOSHLI BOLALARDA MUHANDISLIK FIKRLASHNI RIVOJLANTIRISH METODIKASI",
-      "url": "https://zenodo.org/records/24576335"
-    },
-    {
-      "authors": [
-        "Matta, David (Daoud)"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-27",
-      "first_seen_date": "2026-11-27",
-      "id": "24576332",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Thinking Without Understanding: From von Neumann to Harari",
-      "url": "https://zenodo.org/records/24576332"
-    },
-    {
-      "authors": [
-        "Otondo-Briceño, Maite",
-        "Mayor-Ruiz, Cristina",
-        "Hernández-de-la-Torre, Elena"
-      ],
-      "category": "Journal article",
-      "date": "2021-08-15",
-      "first_seen_date": "2026-11-27",
-      "id": "24575900",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Análisis de los incidentes críticos de la identidad profesional docente del profesorado principiante de educación especial",
-      "url": "https://zenodo.org/records/24575900"
-    },
-    {
-      "authors": [
-        "Khalilova Mohinurbonu Jalol qizi",
-        "Yusupova Muhabbat Anatolyevna",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-11-27",
-      "first_seen_date": "2026-11-27",
-      "id": "24576140",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "DESIGNING AND IMPLEMENTING CASE STUDY ACTIVITIES TO ENHANCE FIRST-YEAR ENGLISH MAJORS' CRITICAL THINKING SKILLS",
-      "url": "https://zenodo.org/records/24576140"
-    },
-    {
-      "authors": [
-        "Bailey, Denis"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-27",
-      "first_seen_date": "2026-11-27",
-      "id": "24575953",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Construction and Reconstruction of Human Option-Sets",
-      "url": "https://zenodo.org/records/24575953"
-    },
-    {
-      "authors": [
-        "Egi Rivaldi Gumilar, Siti Denty Lukman, Slamet Tri Wahyudi"
-      ],
-      "category": "Publication",
-      "date": "2026-11-27",
-      "first_seen_date": "2026-11-27",
-      "id": "24575772",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Free Education as a Constitutional Responsibility of the State in Realizing Sustainable Human Development in Indonesia",
-      "url": "https://zenodo.org/records/24575772"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24548858",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A one-step nullhomotopy for Čech complexes of hypercube graphs",
-      "url": "https://zenodo.org/records/24548858"
-    },
-    {
-      "authors": [
-        "Priest, David G.",
-        "Wing, James B."
-      ],
-      "category": "Software",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24548763",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "GateLab",
-      "url": "https://zenodo.org/records/24548763"
-    },
-    {
-      "authors": [
-        "Ismoilova Rohatoy Isroil qizi",
-        "Yormatova Aziza",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24548688",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "HIND TILINI XORIJIY TIL SIFATIDA O'RGANISHNING AHAMIYATI",
-      "url": "https://zenodo.org/records/24548688"
-    },
-    {
-      "authors": [
-        "'ATIEQAH, NUR 'ATIEQAH BT MOHD ZAINUDIN"
-      ],
-      "category": "Book",
-      "date": "2026-11-25",
-      "first_seen_date": "2026-11-26",
-      "id": "24536444",
-      "license": "",
-      "source": "zenodo",
-      "title": "Probability Calculus Volume 2: Discrete and Continuous Distributions, Mathematical Expectation, Moments, and Moment-Generating Functions",
-      "url": "https://zenodo.org/records/24536444"
-    },
-    {
-      "authors": [
-        "Zhang, Wenzhao",
-        "Dou, Haoran"
-      ],
-      "category": "Dataset",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24520312",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Effects of Fewer Social Media \"Likes\" on Social Conditioning Extinction and LLM Chatbot Intervention in Early Adolescents and Young Adults: A Computational Neuroscience Approach",
-      "url": "https://zenodo.org/records/24520312"
-    },
-    {
-      "authors": [
-        "Winter, Henry",
-        "Severino, MaryKay",
-        "Volunteer Scientist"
-      ],
-      "category": "Dataset",
-      "date": "2026-10-21",
-      "first_seen_date": "2026-11-26",
-      "id": "23533556",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "2024-04-08 Total Solar Eclipse ESID#963 Part 2 of 2",
-      "url": "https://zenodo.org/records/23533556"
-    },
-    {
-      "authors": [
-        "Intharah, Thanapong",
-        "Gao, Zhichao",
-        "Liu, Yiliang",
-        "Dong, Hao"
-      ],
-      "category": "Software",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24548096",
-      "license": "apache2.0",
-      "source": "zenodo",
-      "title": "SonoSpadePP: patient-faithful, real-time ultrasound synthesis from CT for teaching simulators (code and result files)",
-      "url": "https://zenodo.org/records/24548096"
-    },
-    {
-      "authors": [
-        "Hussein, M.",
-        "El-Sabagh, Hassan A.",
-        "Zahran, Faten"
-      ],
-      "category": "Dataset",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24545557",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Rubric-oriented automated scoring of short computer science answers: anonymized dataset and code",
-      "url": "https://zenodo.org/records/24545557"
-    },
-    {
-      "authors": [
-        "Yoonsu Lee"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-26",
-      "first_seen_date": "2026-11-26",
-      "id": "24547671",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
-      "url": "https://zenodo.org/records/24547671"
-    },
-    {
-      "authors": [
-        "Winter, Henry",
-        "Severino, MaryKay",
-        "Volunteer Scientist"
-      ],
-      "category": "Dataset",
-      "date": "2026-10-15",
-      "first_seen_date": "2026-11-26",
-      "id": "23385048",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "2024-04-08 Total Solar Eclipse ESID#789",
-      "url": "https://zenodo.org/records/23385048"
     }
   ],
-  "total_before_cap": 233
+  "total_before_cap": 250
 }

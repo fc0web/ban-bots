@@ -1,0 +1,57 @@
+{
+  "ban": "puzzle-ban",
+  "fetch_stats": {
+    "after_filter": 4,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 4,
+        "raw": 20
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 20,
+    "seen_previously": 3
+  },
+  "fetched_at": "2026-12-01T20:05:21+09:00",
+  "params": {
+    "categories": [
+      "cs.CC",
+      "math.CO",
+      "cs.DS",
+      "cs.DM"
+    ],
+    "keywords": [
+      "sliding puzzle",
+      "Nikoli",
+      "Sudoku",
+      "combinatorial game",
+      "NP-hard",
+      "PSPACE-complete",
+      "sliding block"
+    ],
+    "limit": 20,
+    "reldate": 180,
+    "required_keywords": [
+      "puzzle"
+    ],
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Sarosh Adenwalla",
+        "Ziad Ismaili Alaoui"
+      ],
+      "category": "cs.CC",
+      "date": "2026-11-30T01:08:45Z",
+      "id": "http://arxiv.org/abs/2611.40233v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.40233v1",
+      "source": "arxiv",
+      "title": "Cal's Favourite Game Is NP-Hard: On the Hardness of Tenebrae Lux's Sliding Puzzles",
+      "url": "https://arxiv.org/abs/2611.40233v1"
+    }
+  ],
+  "source": "arxiv"
+}

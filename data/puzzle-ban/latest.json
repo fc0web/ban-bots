@@ -1,9 +1,24 @@
 {
   "ban": "puzzle-ban",
   "cap": 50,
-  "count": 4,
-  "generated_at": "2026-11-30T12:38:06+09:00",
+  "count": 5,
+  "generated_at": "2026-12-01T20:05:21+09:00",
   "records": [
+    {
+      "authors": [
+        "Sarosh Adenwalla",
+        "Ziad Ismaili Alaoui"
+      ],
+      "category": "cs.CC",
+      "date": "2026-11-30T01:08:45Z",
+      "first_seen_date": "2026-12-01",
+      "id": "http://arxiv.org/abs/2611.40233v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.40233v1",
+      "source": "arxiv",
+      "title": "Cal's Favourite Game Is NP-Hard: On the Hardness of Tenebrae Lux's Sliding Puzzles",
+      "url": "https://arxiv.org/abs/2611.40233v1"
+    },
     {
       "authors": [
         "Utkarsh Tiwari",
@@ -71,5 +86,5 @@
       "url": "https://arxiv.org/abs/2606.29153v1"
     }
   ],
-  "total_before_cap": 4
+  "total_before_cap": 5
 }

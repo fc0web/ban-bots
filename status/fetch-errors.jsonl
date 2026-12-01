@@ -12,3 +12,4 @@
 {"ban": "senkou-kenkyuu-kanshi", "error": "HTTPError: HTTP Error 503: Service Unavailable", "phrase": "", "source": "openalex", "time": "2026-11-19T12:45:03+09:00"}
 {"ban": "kyoiku", "error": "HTTPError: HTTP Error 403: Forbidden", "phrase": "", "source": "zenodo", "time": "2026-11-25T13:58:35+09:00"}
 {"ban": "senkou-kenkyuu-kanshi", "error": "HTTPError: HTTP Error 403: Forbidden", "phrase": "", "source": "zenodo", "time": "2026-11-25T13:58:48+09:00"}
+{"ban": "senkou-kenkyuu-kanshi", "error": "HTTPError: HTTP Error 429: Too Many Requests (Retry-After=40s > cap 30s, not retrying)", "phrase": "", "source": "openalex", "time": "2026-12-01T20:05:26+09:00"}

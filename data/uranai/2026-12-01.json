@@ -1,0 +1,97 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 9,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 9,
+        "raw": 9
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 20
+      }
+    },
+    "new_today": 2,
+    "newly_added_this_run": 2,
+    "raw_fetched": 29,
+    "seen_previously": 7
+  },
+  "fetched_at": "2026-12-01T20:05:28+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Drysch A",
+        "Abbott A",
+        "Barnum T",
+        "Wahidi M",
+        "Hart EM",
+        "Allen BD",
+        "Kim SS",
+        "Schraufnagel DP",
+        "Lung KC",
+        "Bharat A"
+      ],
+      "category": "Journal of the American College of Surgeons",
+      "date": "2026 Dec 1",
+      "id": "pubmed:42566001",
+      "license": "",
+      "mark": "未測",
+      "query": "Barnum effect",
+      "source": "pubmed",
+      "title": "Coronary Calcium Screening and Incidental Lung Cancer Detection in Patients Ineligible for US Preventive Services Task Force Screening.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42566001/"
+    },
+    {
+      "authors": [
+        "Espinosa J",
+        "Pelgrim MH",
+        "Buchsbaum D"
+      ],
+      "category": "Learning & behavior",
+      "date": "2026 Nov 30",
+      "id": "pubmed:43113863",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Choosing is not always a walk in the park: Dog food preference versus choice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113863/"
+    }
+  ],
+  "source": "pubmed+rss"
+}

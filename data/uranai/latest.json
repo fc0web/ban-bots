@@ -1,9 +1,50 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 23,
-  "generated_at": "2026-11-30T12:38:12+09:00",
+  "count": 25,
+  "generated_at": "2026-12-01T20:05:28+09:00",
   "records": [
+    {
+      "authors": [
+        "Drysch A",
+        "Abbott A",
+        "Barnum T",
+        "Wahidi M",
+        "Hart EM",
+        "Allen BD",
+        "Kim SS",
+        "Schraufnagel DP",
+        "Lung KC",
+        "Bharat A"
+      ],
+      "category": "Journal of the American College of Surgeons",
+      "date": "2026 Dec 1",
+      "first_seen_date": "2026-12-01",
+      "id": "pubmed:42566001",
+      "license": "",
+      "mark": "未測",
+      "query": "Barnum effect",
+      "source": "pubmed",
+      "title": "Coronary Calcium Screening and Incidental Lung Cancer Detection in Patients Ineligible for US Preventive Services Task Force Screening.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42566001/"
+    },
+    {
+      "authors": [
+        "Espinosa J",
+        "Pelgrim MH",
+        "Buchsbaum D"
+      ],
+      "category": "Learning & behavior",
+      "date": "2026 Nov 30",
+      "first_seen_date": "2026-12-01",
+      "id": "pubmed:43113863",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Choosing is not always a walk in the park: Dog food preference versus choice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113863/"
+    },
     {
       "authors": [
         "Dash J",
@@ -441,5 +482,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 23
+  "total_before_cap": 25
 }

@@ -1,9 +1,24 @@
 {
   "ban": "manga-anime-ban",
   "cap": 50,
-  "count": 8,
-  "generated_at": "2026-11-30T12:38:03+09:00",
+  "count": 9,
+  "generated_at": "2026-12-01T20:05:18+09:00",
   "records": [
+    {
+      "authors": [
+        "wakamatsu"
+      ],
+      "category": "Info",
+      "date": "Tue, 01 Dec 2026 04:00:58 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "first_seen_date": "2026-12-01",
+      "id": "https://aja.gr.jp/?p=2817",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "【開催のお知らせ】杉並アニメーションミュージアム企画展 『負けヒロインが多すぎる！』展 in 杉並アニメーションミュージアム",
+      "url": "https://aja.gr.jp/info/2817"
+    },
     {
       "authors": [
         "wakamatsu"
@@ -125,5 +140,5 @@
       "url": "https://aja.gr.jp/info/2779"
     }
   ],
-  "total_before_cap": 8
+  "total_before_cap": 9
 }
