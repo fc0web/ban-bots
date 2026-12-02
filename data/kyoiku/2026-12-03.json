@@ -1,0 +1,205 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
+  },
+  "fetched_at": "2026-12-03T02:43:23+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Bernhard R. Parodi"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-01T16:59:40Z",
+      "id": "http://arxiv.org/abs/2612.02219v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.02219v1",
+      "source": "arxiv",
+      "title": "Quasi-Logistic Population and Capital Dynamics with Finite Investor Lifetimes and Delayed Redemption",
+      "url": "https://arxiv.org/abs/2612.02219v1"
+    },
+    {
+      "authors": [
+        "Juan B. Gutiérrez"
+      ],
+      "category": "cs.CY",
+      "date": "2026-12-01T04:38:15Z",
+      "id": "http://arxiv.org/abs/2612.00952v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.00952v1",
+      "source": "arxiv",
+      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "url": "https://arxiv.org/abs/2612.00952v1"
+    },
+    {
+      "authors": [
+        "Ryan Alweiss"
+      ],
+      "category": "cs.AI",
+      "date": "2026-11-30T19:00:11Z",
+      "id": "http://arxiv.org/abs/2612.00126v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.00126v1",
+      "source": "arxiv",
+      "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "url": "https://arxiv.org/abs/2612.00126v1"
+    },
+    {
+      "authors": [
+        "Matuzas, Jonas"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-02",
+      "id": "24756982",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Geometry of the Four-Electron Hylleraas Master Integral",
+      "url": "https://zenodo.org/records/24756982"
+    },
+    {
+      "authors": [
+        "Minaei, Neda",
+        "Tayebi, Behnoosh",
+        "torabi, shukoofeh",
+        "Ebrahimi, Marzieh",
+        "Piryaei, Abbas",
+        "Vosough, Massoud"
+      ],
+      "category": "Journal article",
+      "date": "2026-06-30",
+      "id": "24743817",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Optimization of IL-15–Enriched Cytokine-Induced Killer Cells Expansion: Phenotypic and Functional Characterization",
+      "url": "https://zenodo.org/records/24743817"
+    },
+    {
+      "authors": [
+        "Odundo, Musa",
+        "Malonza, Archippus"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-02",
+      "id": "24756626",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Digital and Participatory Approaches to Sustainable Livelihoods: A Case Study of Gataka Informal Settlement in Kenya",
+      "url": "https://zenodo.org/records/24756626"
+    },
+    {
+      "authors": [
+        "Salomon, Jan"
+      ],
+      "category": "Software",
+      "date": "2026-12-02",
+      "id": "24714766",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "olomol: drawing chemical structures, reactions and mechanisms",
+      "url": "https://zenodo.org/records/24714766"
+    },
+    {
+      "authors": [
+        "Choi, Hong-Suk",
+        "Jung, Myung-Chul",
+        "Ahn, Kyo-Hoon",
+        "Pickett, Warren",
+        "Lee, Kwan-Woo"
+      ],
+      "category": "Dataset",
+      "date": "2025-12-08",
+      "id": "24756167",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data for: Altermagnetism and weak magnetism in the insulating distorted perovskite antiferromagnet NaOsO3",
+      "url": "https://zenodo.org/records/24756167"
+    },
+    {
+      "authors": [
+        "Kodirova, Zarina Baxodirovna"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "id": "24756569",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THEORETICAL AND METHODOLOGICAL FOUNDATIONS OF DEVELOPING STUDENTS' MEDIATION COMPETENCE IN ENGLISH",
+      "url": "https://zenodo.org/records/24756569"
+    },
+    {
+      "authors": [
+        "Eshniyazova Maysara Beknazarovna",
+        "Pardayeva Donoxon Ixtiyor qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-02",
+      "id": "24756489",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE IMPACT OF STUDENTS' EMOTIONAL STATES ON ACADEMIC PERFORMANCE IN ENGLISH LANGUAGE LEARNING: MODERN PEDAGOGICAL APPROACHES",
+      "url": "https://zenodo.org/records/24756489"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-02",
+      "id": "24756486",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Covering the octahedron by smaller homothets: the least total ratio is four",
+      "url": "https://zenodo.org/records/24756486"
+    },
+    {
+      "authors": [
+        "Błażewski, Rafał"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-02",
+      "id": "24750677",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Szkoły w Polsce: wyniki egzaminów CKE 2021-2026, uczniowie i ordery / Schools in Poland: CKE exam results 2021-2026, pupils and awards",
+      "url": "https://zenodo.org/records/24750677"
+    },
+    {
+      "authors": [
+        "Kuliś, Szymon",
+        "Pietraszewski, Przemysław"
+      ],
+      "category": "Other",
+      "date": "2026-12-02",
+      "id": "24755415",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Validity and reliability of built-in smartphone inertial sensors for assessing motor function in sport and exercise: a scoping review protocol",
+      "url": "https://zenodo.org/records/24755415"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

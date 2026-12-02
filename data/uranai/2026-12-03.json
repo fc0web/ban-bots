@@ -1,0 +1,76 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 7,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 7,
+        "raw": 7
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 20
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 27,
+    "seen_previously": 6
+  },
+  "fetched_at": "2026-12-03T02:43:35+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Koh HK",
+        "Gunderson GR",
+        "Cutts TF",
+        "Wei BX",
+        "VanderWeele TJ"
+      ],
+      "category": "Journal of health communication",
+      "date": "2026 Dec 1",
+      "id": "pubmed:43119922",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Revitalizing Our Health Vocabulary: The Leading Causes of Life.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119922/"
+    }
+  ],
+  "source": "pubmed+rss"
+}
