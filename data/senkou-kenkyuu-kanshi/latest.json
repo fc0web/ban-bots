@@ -2,8 +2,187 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-03T02:43:33+09:00",
+  "generated_at": "2026-12-04T06:42:43+09:00",
   "records": [
+    {
+      "authors": [
+        "Love, Matthew",
+        "Amante, Christopher",
+        "Carignan, Kelly",
+        "MacFerrin, Michael",
+        "Lim, Elliot",
+        "Fisher, Matt"
+      ],
+      "category": "Software",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24800717",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Globato",
+      "url": "https://zenodo.org/records/24800717"
+    },
+    {
+      "authors": [
+        "d'Entremont, Andrew",
+        "Attoh, Akua",
+        "Ghahremanlou, Davoud",
+        "Ghahremanlou, Amir"
+      ],
+      "category": "Journal article",
+      "date": "2026-10-29",
+      "first_seen_date": "2026-12-04",
+      "id": "24799414",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Spatiotemporal Coastal Air-Quality Contrasts under Transboundary Influence: Sentinel-5P CO and NO₂ over Prince Edward Island (Canada) and Massachusetts (U.S.)",
+      "url": "https://zenodo.org/records/24799414"
+    },
+    {
+      "authors": [
+        "Shukhratjon SHAKIROV,",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24800627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MILITARY RITUALS AS AN IMPORTANT FACTOR IN THE DEVELOPMENT OF A SERVICE MEMBER'S PERSONALITY",
+      "url": "https://zenodo.org/records/24800627"
+    },
+    {
+      "authors": [
+        "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki",
+        "Nowicki, Maciej"
+      ],
+      "category": "Publication",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24800361",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Eve Infini-XOR U-Sensing: A Novel Mathematical Principle of Higher-Order Information Detection, Exponential Sensor-Alphabet Separation, and Discontinuous Optimal-Encoding Transitions",
+      "url": "https://zenodo.org/records/24800361"
+    },
+    {
+      "authors": [
+        "Castronovo, Pietro",
+        "Rubino, Riccardo",
+        "Tang, Yingying",
+        "Schall, Peter",
+        "Marino, Emanuele",
+        "Manna, Gouranga",
+        "Szostak, Rodrigo",
+        "Messina, Fabrizio",
+        "Sciortino, Alice"
+      ],
+      "category": "Dataset",
+      "date": "2026-11-24",
+      "first_seen_date": "2026-12-04",
+      "id": "24496060",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data Supporting \"Self-Assembly Pathways to Long-Range Ordered Perovskite Superstructures\"",
+      "url": "https://zenodo.org/records/24496060"
+    },
+    {
+      "authors": [
+        "Brian P Bockelman",
+        "Justin Hiemstra",
+        "Haoming Meng",
+        "Howard Zhong",
+        "Cannon Lock",
+        "Patrick Brophy",
+        "Emma Turetsky",
+        "Brian Aydemir",
+        "Joe Reuss",
+        "Derek Weitzel",
+        "Matyas Selmeci",
+        "Sarthak Agarwal",
+        "Andrew Owen",
+        "William Jiang",
+        "Chenglong_Yu",
+        "Yuxiao Qu",
+        "Brian Lin",
+        "William Swanson",
+        "Mac Mansfield-Parisi",
+        "mwestphall",
+        "jthiltges",
+        "Kristina Zhao",
+        "Tim Theisen",
+        "Salman Djingueinabaye",
+        "George Zeng",
+        "Jeff Takaki"
+      ],
+      "category": "Software",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24800213",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "PelicanPlatform/pelican: v26.0.3-rc.1",
+      "url": "https://zenodo.org/records/24800213"
+    },
+    {
+      "authors": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24800039",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "In Colombian coffee, the adequate distribution in the productive stratum was achieved above all at 1 m/s",
+      "url": "https://zenodo.org/records/24800039"
+    },
+    {
+      "authors": [
+        "Tabares Franco, Lucas Mateo",
+        "Jaramillo Ospina, Julián Andrés",
+        "Velásquez Franco, Juan Carlos"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24799791",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Retaining two or three stems from the cut: 6,400–9,600 stems per hectare in Ethiopian stumping",
+      "url": "https://zenodo.org/records/24799791"
+    },
+    {
+      "authors": [
+        "He, Zixuan"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24799275",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Sharp spectral-radius ratios and optimal tuples for real eight-dimensional norm-preserving multiplications",
+      "url": "https://zenodo.org/records/24799275"
+    },
+    {
+      "authors": [
+        "Lucas Mateo Tabares Franco",
+        "Julián Andrés Jaramillo Ospina",
+        "Juan Carlos Velásquez Franco"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24799501",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Nitrogen is lost in the first three weeks and travels as nitrate: window, form and dose saturation in coffee soils (Hincapié and Henao, 2008, via Cenicafé Technical Bulletin 40)",
+      "url": "https://zenodo.org/records/24799501"
+    },
     {
       "authors": [
         "Masoud Gharahi"
@@ -621,167 +800,7 @@
       "source": "arxiv",
       "title": "Hardness of Learning Juntas and Decision Trees from Subexponential LWE",
       "url": "https://arxiv.org/abs/2611.41514v1"
-    },
-    {
-      "authors": [
-        "Keshav Goyal",
-        "Suraj Yadav"
-      ],
-      "category": "cs.LG",
-      "date": "2026-11-30T16:08:32Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41505v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41505v1",
-      "source": "arxiv",
-      "title": "Tempering Does Not Commute with Diffusion: Posterior-Covariance Geometry of Noisy Scores",
-      "url": "https://arxiv.org/abs/2611.41505v1"
-    },
-    {
-      "authors": [
-        "Aprup Kale",
-        "John Kallaugher"
-      ],
-      "category": "quant-ph",
-      "date": "2026-11-30T15:41:40Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41431v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41431v1",
-      "source": "arxiv",
-      "title": "Hamiltonian Property Testing via Block Encoding",
-      "url": "https://arxiv.org/abs/2611.41431v1"
-    },
-    {
-      "authors": [
-        "Zicheng Ye"
-      ],
-      "category": "cs.IT",
-      "date": "2026-11-30T15:18:23Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41378v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41378v1",
-      "source": "arxiv",
-      "title": "Graph-Theoretic Approaches to Coding Bounds via Coset Graphs",
-      "url": "https://arxiv.org/abs/2611.41378v1"
-    },
-    {
-      "authors": [
-        "Yixuan Li",
-        "Ji Wang",
-        "Wenwu Xie",
-        "Jiancheng An",
-        "Qimei Cui",
-        "Liang Yang"
-      ],
-      "category": "cs.IT",
-      "date": "2026-11-30T15:10:42Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41366v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41366v1",
-      "source": "arxiv",
-      "title": "Microwave Linear Analog Computer (MiLAC) Enabled Wireless Powered MEC Networks",
-      "url": "https://arxiv.org/abs/2611.41366v1"
-    },
-    {
-      "authors": [
-        "Reza Dastbasteh",
-        "Eduardo Camps Moreno",
-        "Josu Etxezarreta Martinez",
-        "Elena Berardini",
-        "Gilles Zémor"
-      ],
-      "category": "quant-ph",
-      "date": "2026-11-30T14:49:03Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41321v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41321v1",
-      "source": "arxiv",
-      "title": "One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations",
-      "url": "https://arxiv.org/abs/2611.41321v1"
-    },
-    {
-      "authors": [
-        "Alfie Davies",
-        "David C. Kutner"
-      ],
-      "category": "cs.DM",
-      "date": "2026-11-30T14:44:26Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41310v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41310v1",
-      "source": "arxiv",
-      "title": "Fjords is hard on honeycomb trees",
-      "url": "https://arxiv.org/abs/2611.41310v1"
-    },
-    {
-      "authors": [
-        "Vladimir A. Lazovskiy",
-        "Victor B. Kazantsev",
-        "Sergey V. Stasenko"
-      ],
-      "category": "math.CO",
-      "date": "2026-11-30T14:34:57Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41289v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41289v1",
-      "source": "arxiv",
-      "title": "Information cohomology of matroid structures with logarithmic coefficients: minimal resolutions and top-degree concentration",
-      "url": "https://arxiv.org/abs/2611.41289v1"
-    },
-    {
-      "authors": [
-        "Jiacheng Cao",
-        "Han Mao Kiah"
-      ],
-      "category": "cs.IT",
-      "date": "2026-11-30T13:33:37Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41171v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41171v1",
-      "source": "arxiv",
-      "title": "Analytic Combinatorial Method for Coded Coupon Collection",
-      "url": "https://arxiv.org/abs/2611.41171v1"
-    },
-    {
-      "authors": [
-        "Xiaoli Yu",
-        "Jiamiao Liu"
-      ],
-      "category": "cs.IT",
-      "date": "2026-11-30T13:27:19Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41161v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41161v1",
-      "source": "arxiv",
-      "title": "Meaning-Dependent Judge Sensitivity Changes the Minimax Rate of Semantic Entropy",
-      "url": "https://arxiv.org/abs/2611.41161v1"
-    },
-    {
-      "authors": [
-        "Yixuan Li",
-        "Ji Wang",
-        "Beixiong Zheng",
-        "Ming Zeng",
-        "Xianbin Wang"
-      ],
-      "category": "cs.IT",
-      "date": "2026-11-30T13:11:50Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.41141v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.41141v1",
-      "source": "arxiv",
-      "title": "Rotatable Antenna Enabled Secure Wireless Information and Power Transfer",
-      "url": "https://arxiv.org/abs/2611.41141v1"
     }
   ],
-  "total_before_cap": 392
+  "total_before_cap": 402
 }

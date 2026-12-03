@@ -1,58 +1,101 @@
 {
-  "alert": false,
-  "alert_count": 0,
-  "color": "green",
+  "alert": true,
+  "alert_count": 6,
+  "color": "red",
   "counts": {
     "fx-ban": {
-      "after_filter": 4,
+      "after_filter": 0,
       "new": 0,
-      "raw": 101
+      "raw": 86
     },
     "game-ban": {
-      "after_filter": 2,
+      "after_filter": 0,
       "new": 0,
-      "raw": 15
+      "raw": 0
     },
     "kokoku-ban": {
       "after_filter": 1,
       "new": 0,
-      "raw": 195
+      "raw": 174
     },
     "kyoiku": {
-      "after_filter": 30,
-      "new": 13,
-      "raw": 30
+      "after_filter": 10,
+      "new": 10,
+      "raw": 10
     },
     "manga-anime-ban": {
-      "after_filter": 8,
+      "after_filter": 6,
       "new": 0,
-      "raw": 25
+      "raw": 10
     },
     "news-ban": {
-      "after_filter": 195,
-      "new": 23,
-      "raw": 195
+      "after_filter": 174,
+      "new": 14,
+      "raw": 174
     },
     "puzzle-ban": {
-      "after_filter": 4,
+      "after_filter": 0,
       "new": 0,
-      "raw": 20
+      "raw": 0
     },
     "senkou-kenkyuu-kanshi": {
-      "after_filter": 37,
-      "new": 33,
-      "raw": 37
+      "after_filter": 17,
+      "new": 10,
+      "raw": 17
     },
     "uranai": {
       "after_filter": 7,
-      "new": 1,
+      "new": 3,
       "raw": 27
     }
   },
-  "generated_at": "2026-12-03T02:43:49+09:00",
-  "ng": 0,
-  "ok": 9,
-  "problems": [],
+  "generated_at": "2026-12-04T06:42:57+09:00",
+  "ng": 6,
+  "ok": 3,
+  "problems": [
+    {
+      "ban": "fx-ban",
+      "checked_at": "2026-12-04T06:41:57+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "game-ban",
+      "checked_at": "2026-12-04T06:41:59+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "kyoiku",
+      "checked_at": "2026-12-04T06:42:03+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "manga-anime-ban",
+      "checked_at": "2026-12-04T06:42:06+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "puzzle-ban",
+      "checked_at": "2026-12-04T06:42:09+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "senkou-kenkyuu-kanshi",
+      "checked_at": "2026-12-04T06:42:43+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:TimeoutError:The read operation timed out)",
+      "status": "ng"
+    }
+  ],
   "problems_truncated": 0,
   "ran_today": 9,
   "stale": 0,

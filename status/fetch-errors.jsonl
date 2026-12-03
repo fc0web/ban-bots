@@ -13,3 +13,9 @@
 {"ban": "kyoiku", "error": "HTTPError: HTTP Error 403: Forbidden", "phrase": "", "source": "zenodo", "time": "2026-11-25T13:58:35+09:00"}
 {"ban": "senkou-kenkyuu-kanshi", "error": "HTTPError: HTTP Error 403: Forbidden", "phrase": "", "source": "zenodo", "time": "2026-11-25T13:58:48+09:00"}
 {"ban": "senkou-kenkyuu-kanshi", "error": "HTTPError: HTTP Error 429: Too Many Requests (Retry-After=40s > cap 30s, not retrying)", "phrase": "", "source": "openalex", "time": "2026-12-01T20:05:26+09:00"}
+{"ban": "fx-ban", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:41:56+09:00"}
+{"ban": "game-ban", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:41:59+09:00"}
+{"ban": "kyoiku", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:02+09:00"}
+{"ban": "manga-anime-ban", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:06+09:00"}
+{"ban": "puzzle-ban", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:09+09:00"}
+{"ban": "senkou-kenkyuu-kanshi", "error": "TimeoutError: The read operation timed out", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:42+09:00"}

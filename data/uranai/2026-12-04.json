@@ -1,0 +1,110 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 7,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 7,
+        "raw": 7
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 20
+      }
+    },
+    "new_today": 3,
+    "newly_added_this_run": 3,
+    "raw_fetched": 27,
+    "seen_previously": 4
+  },
+  "fetched_at": "2026-12-04T06:42:46+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Contofalsky R"
+      ],
+      "category": "Philosophical transactions. Series A, Mathematical, physical, and engineering sciences",
+      "date": "2026 Dec 3",
+      "id": "pubmed:43128122",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Uniting physics and perception: how constructal law governs human categorization.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128122/"
+    },
+    {
+      "authors": [
+        "Bradshaw M",
+        "Braun U",
+        "Spangle D",
+        "Paul A",
+        "Crouch U",
+        "Mitchell JK",
+        "Liu M",
+        "Pfister DH"
+      ],
+      "category": "Mycologia",
+      "date": "2026 Dec 2",
+      "id": "pubmed:43125320",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Phylogeny and taxonomy of the genera of Erysiphaceae, part 9: Podosphaera sect. Magnicellulatae.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125320/"
+    },
+    {
+      "authors": [
+        "Sun S",
+        "Tackett S",
+        "Chisolm MS",
+        "Elzamzamy K"
+      ],
+      "category": "Social psychiatry and psychiatric epidemiology",
+      "date": "2026 Dec 2",
+      "id": "pubmed:43123331",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Childhood relational adversity and adult psychological distress in a U.S. National sample: the role of spiritual attachment through divine love and punishment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123331/"
+    }
+  ],
+  "source": "pubmed+rss"
+}

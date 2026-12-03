@@ -1,0 +1,35 @@
+{
+  "ban": "game-ban",
+  "fetch_stats": {
+    "after_filter": 0,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 0,
+        "raw": 0
+      }
+    },
+    "new_today": 0,
+    "newly_added_this_run": 0,
+    "raw_fetched": 0,
+    "seen_previously": 0
+  },
+  "fetched_at": "2026-12-04T06:41:59+09:00",
+  "params": {
+    "categories": [
+      "cs.GT",
+      "cs.AI",
+      "math.CO"
+    ],
+    "keywords": [
+      "strongly solved",
+      "weakly solved",
+      "endgame tablebase",
+      "retrograde analysis"
+    ],
+    "limit": 15,
+    "reldate": 365,
+    "sparse": true
+  },
+  "records": [],
+  "source": "arxiv"
+}

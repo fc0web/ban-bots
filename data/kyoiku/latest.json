@@ -2,8 +2,144 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-03T02:43:23+09:00",
+  "generated_at": "2026-12-04T06:42:03+09:00",
   "records": [
+    {
+      "authors": [
+        "Shukhratjon SHAKIROV,",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24800627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MILITARY RITUALS AS AN IMPORTANT FACTOR IN THE DEVELOPMENT OF A SERVICE MEMBER'S PERSONALITY",
+      "url": "https://zenodo.org/records/24800627"
+    },
+    {
+      "authors": [
+        "Picione, John"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24799060",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Raw ORCA outputs for: Curved arrows, computed: intrinsic bond orbitals tracked along reaction paths for teaching organic mechanisms",
+      "url": "https://zenodo.org/records/24799060"
+    },
+    {
+      "authors": [
+        "He, Zixuan"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24799325",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Rényi Extremality of the Weyl Mean Channel in Small Prime Dimensions",
+      "url": "https://zenodo.org/records/24799325"
+    },
+    {
+      "authors": [
+        "NAJARRO SALAZAR, ARIANA BEATRIZ",
+        "Casasola, Grethel",
+        "Ortiz Adrianzén, Joshua",
+        "Quispe Navarro, Samira"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24798172",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Influence of Digital Competencies on Autonomous Learning among University Students at an Institution in Lima, 2026",
+      "url": "https://zenodo.org/records/24798172"
+    },
+    {
+      "authors": [
+        "Picione, John"
+      ],
+      "category": "Software",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24798890",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Computed Mechanism Animations",
+      "url": "https://zenodo.org/records/24798890"
+    },
+    {
+      "authors": [
+        "AHAMAD, JARRAR"
+      ],
+      "category": "Journal article",
+      "date": "2026-08-07",
+      "first_seen_date": "2026-12-04",
+      "id": "24798374",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Re-imagining Digital Citizenship in Indian Higher Education From the Perspective of NEP 2020",
+      "url": "https://zenodo.org/records/24798374"
+    },
+    {
+      "authors": [
+        "Yu, Yin-Kai"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-04",
+      "first_seen_date": "2026-12-04",
+      "id": "24798489",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "The base-b irrationality exponent of π is one",
+      "url": "https://zenodo.org/records/24798489"
+    },
+    {
+      "authors": [
+        "Hayre, Jatinder"
+      ],
+      "category": "Presentation",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24798109",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Contribution is not Substitution: the science and safety of workforce reform",
+      "url": "https://zenodo.org/records/24798109"
+    },
+    {
+      "authors": [
+        "Valkonen, Tuomo",
+        "Dang, Thi Tam"
+      ],
+      "category": "Software",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24790901",
+      "license": "",
+      "source": "zenodo",
+      "title": "Numerical implementation of \"Leak localisation with a measure source convection–diffusion model\"",
+      "url": "https://zenodo.org/records/24790901"
+    },
+    {
+      "authors": [
+        "Amirqulova Sabina Ziyodullayevna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-04",
+      "id": "24798127",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING STUDENTS' INTERACTIVE SPEAKING COMPETENCE THROUGH NEGOTIATION OF MEANING STRATEGIES IN TASK-BASED FOREIGN LANGUAGE TEACHING",
+      "url": "https://zenodo.org/records/24798127"
+    },
     {
       "authors": [
         "Bernhard R. Parodi"
@@ -550,163 +686,7 @@
       "source": "zenodo",
       "title": "The Harmonic Tuner and the Multidimensional Spacetime Funnel: An Inverse Theory of Source Harmonics, Signed Directional Reception, and Proposed First Solutions for Cosmic Clocks, the Storm Quantum Gravity-Relativity Bridge, and Controlled 4D Spacetime Time-Travel",
       "url": "https://zenodo.org/records/24667741"
-    },
-    {
-      "authors": [
-        "Cholponoy Habibullaeva"
-      ],
-      "category": "Conference paper",
-      "date": "2026-11-29",
-      "first_seen_date": "2026-11-29",
-      "id": "24641314",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "BEYOND ARTIFICIAL INTELLIGENCE: REHUMANISING ENGLISH LANGUAGE EDUCATION THROUGH THE ECHO FRAMEWORK",
-      "url": "https://zenodo.org/records/24641314"
-    },
-    {
-      "authors": [
-        "Nguyen, Hoang Anh",
-        "Quach, Nguyen Bao Nguyen",
-        "Duong, Duc Giap",
-        "Huynh, Thi Lanh"
-      ],
-      "category": "Dataset",
-      "date": "2026-11-29",
-      "first_seen_date": "2026-11-29",
-      "id": "24640914",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Data and code for \"School physics experiments and knowledge application: a bibliometric review\"",
-      "url": "https://zenodo.org/records/24640914"
-    },
-    {
-      "authors": [
-        "González García, Jorge Armando",
-        "González García, Víctor Manuel",
-        "Dressler Pérez, Itzel Marion",
-        "García Ordóñez, Luz María"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-28",
-      "first_seen_date": "2026-11-29",
-      "id": "24641081",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Odd Zeta Values from Pentagonal 𝔽₁-Descent: a Λ-structure on ℤ[φ], the character χ₅, and the zeta function",
-      "url": "https://zenodo.org/records/24641081"
-    },
-    {
-      "authors": [
-        "Paul Rodgers"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-29",
-      "first_seen_date": "2026-11-29",
-      "id": "24640993",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Mathematics Is Discovered: Structure Is Read, Notation Is Written",
-      "url": "https://zenodo.org/records/24640993"
-    },
-    {
-      "authors": [
-        "Paul Rodgers"
-      ],
-      "category": "Preprint",
-      "date": "2026-11-29",
-      "first_seen_date": "2026-11-29",
-      "id": "24640936",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Hexagon Atlas: What Six-Fold Order Does Across Mathematics, Physics, Life and Design, and the Eisenstein Architecture Beneath It",
-      "url": "https://zenodo.org/records/24640936"
-    },
-    {
-      "authors": [
-        "Cuba, Ken Arvie F.",
-        "Del Rosario, Jhomhar B.",
-        "Fajardo, Julius",
-        "Estinopo, Elijah C.",
-        "Inciso, Joemar"
-      ],
-      "category": "Journal article",
-      "date": "2026-11",
-      "first_seen_date": "2026-11-29",
-      "id": "24530892",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Beyond the Textbook: Exploring the Challenges and Competence of Maritime Students in Using Standard Marine Communication Phrases (SMCP)",
-      "url": "https://zenodo.org/records/24530892"
-    },
-    {
-      "authors": [
-        "Gazo, Love Jay G.",
-        "Suelto, Marquisse",
-        "Aguhob, Jared Nathaniel R.",
-        "Arzadon, Joshua Anthony P.",
-        "Daro, Charles Marten B."
-      ],
-      "category": "Journal article",
-      "date": "2026-11",
-      "first_seen_date": "2026-11-29",
-      "id": "24531291",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Balancing the Waves: A Phenomenological Study on the Challenges and Adaptive Strategies of Marine Transportation Working Students",
-      "url": "https://zenodo.org/records/24531291"
-    },
-    {
-      "authors": [
-        "Mislang, Latrell Jersey S.",
-        "Buenaventura, Kurt Vincent H.",
-        "Asuncion, Krystan Angelo G.",
-        "Calulot, Alexander III R.",
-        "Curan, Mark Jayson C."
-      ],
-      "category": "Journal article",
-      "date": "2026-11",
-      "first_seen_date": "2026-11-29",
-      "id": "24532748",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "From Simulator to Sea: Evaluating the Efficacy of Simulator-Based Training on the Operational Readiness of Maritime Cadets",
-      "url": "https://zenodo.org/records/24532748"
-    },
-    {
-      "authors": [
-        "Pardo, Rossielyn R."
-      ],
-      "category": "Journal article",
-      "date": "2026-11",
-      "first_seen_date": "2026-11-29",
-      "id": "24533518",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Bridging Higher Education and Community Development: Evaluating the Long-Term Impact of an Extension Baking Class",
-      "url": "https://zenodo.org/records/24533518"
-    },
-    {
-      "authors": [
-        "Cunan, Junei",
-        "Fraginal, Jenilyn",
-        "Payumo, Rizza Mae",
-        "Oliva, Genovia",
-        "Ilag, Vanessa Zane",
-        "Miranda, Amelita",
-        "Fransisco, Jess Mar",
-        "Magdaong, Arnuldo",
-        "Ramos, Allan Paul"
-      ],
-      "category": "Journal article",
-      "date": "2026-11",
-      "first_seen_date": "2026-11-29",
-      "id": "24533964",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "From Awareness to Action: Evaluating a School-Based Food Safety Training Program Among Senior High School Students",
-      "url": "https://zenodo.org/records/24533964"
     }
   ],
-  "total_before_cap": 263
+  "total_before_cap": 273
 }

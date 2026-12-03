@@ -1,9 +1,64 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 26,
-  "generated_at": "2026-12-03T02:43:35+09:00",
+  "count": 29,
+  "generated_at": "2026-12-04T06:42:46+09:00",
   "records": [
+    {
+      "authors": [
+        "Contofalsky R"
+      ],
+      "category": "Philosophical transactions. Series A, Mathematical, physical, and engineering sciences",
+      "date": "2026 Dec 3",
+      "first_seen_date": "2026-12-04",
+      "id": "pubmed:43128122",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Uniting physics and perception: how constructal law governs human categorization.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128122/"
+    },
+    {
+      "authors": [
+        "Bradshaw M",
+        "Braun U",
+        "Spangle D",
+        "Paul A",
+        "Crouch U",
+        "Mitchell JK",
+        "Liu M",
+        "Pfister DH"
+      ],
+      "category": "Mycologia",
+      "date": "2026 Dec 2",
+      "first_seen_date": "2026-12-04",
+      "id": "pubmed:43125320",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Phylogeny and taxonomy of the genera of Erysiphaceae, part 9: Podosphaera sect. Magnicellulatae.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125320/"
+    },
+    {
+      "authors": [
+        "Sun S",
+        "Tackett S",
+        "Chisolm MS",
+        "Elzamzamy K"
+      ],
+      "category": "Social psychiatry and psychiatric epidemiology",
+      "date": "2026 Dec 2",
+      "first_seen_date": "2026-12-04",
+      "id": "pubmed:43123331",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Childhood relational adversity and adult psychological distress in a U.S. National sample: the role of spiritual attachment through divine love and punishment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123331/"
+    },
     {
       "authors": [
         "Koh HK",
@@ -501,5 +556,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 26
+  "total_before_cap": 29
 }

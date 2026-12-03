@@ -1,0 +1,160 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 10,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 0,
+        "raw": 0
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 10,
+    "seen_previously": 0
+  },
+  "fetched_at": "2026-12-04T06:42:03+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Shukhratjon SHAKIROV,",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "id": "24800627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MILITARY RITUALS AS AN IMPORTANT FACTOR IN THE DEVELOPMENT OF A SERVICE MEMBER'S PERSONALITY",
+      "url": "https://zenodo.org/records/24800627"
+    },
+    {
+      "authors": [
+        "Picione, John"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "id": "24799060",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Raw ORCA outputs for: Curved arrows, computed: intrinsic bond orbitals tracked along reaction paths for teaching organic mechanisms",
+      "url": "https://zenodo.org/records/24799060"
+    },
+    {
+      "authors": [
+        "He, Zixuan"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-03",
+      "id": "24799325",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Rényi Extremality of the Weyl Mean Channel in Small Prime Dimensions",
+      "url": "https://zenodo.org/records/24799325"
+    },
+    {
+      "authors": [
+        "NAJARRO SALAZAR, ARIANA BEATRIZ",
+        "Casasola, Grethel",
+        "Ortiz Adrianzén, Joshua",
+        "Quispe Navarro, Samira"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-03",
+      "id": "24798172",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Influence of Digital Competencies on Autonomous Learning among University Students at an Institution in Lima, 2026",
+      "url": "https://zenodo.org/records/24798172"
+    },
+    {
+      "authors": [
+        "Picione, John"
+      ],
+      "category": "Software",
+      "date": "2026-12-03",
+      "id": "24798890",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Computed Mechanism Animations",
+      "url": "https://zenodo.org/records/24798890"
+    },
+    {
+      "authors": [
+        "AHAMAD, JARRAR"
+      ],
+      "category": "Journal article",
+      "date": "2026-08-07",
+      "id": "24798374",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Re-imagining Digital Citizenship in Indian Higher Education From the Perspective of NEP 2020",
+      "url": "https://zenodo.org/records/24798374"
+    },
+    {
+      "authors": [
+        "Yu, Yin-Kai"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-04",
+      "id": "24798489",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "The base-b irrationality exponent of π is one",
+      "url": "https://zenodo.org/records/24798489"
+    },
+    {
+      "authors": [
+        "Hayre, Jatinder"
+      ],
+      "category": "Presentation",
+      "date": "2026-12-03",
+      "id": "24798109",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Contribution is not Substitution: the science and safety of workforce reform",
+      "url": "https://zenodo.org/records/24798109"
+    },
+    {
+      "authors": [
+        "Valkonen, Tuomo",
+        "Dang, Thi Tam"
+      ],
+      "category": "Software",
+      "date": "2026-12-03",
+      "id": "24790901",
+      "license": "",
+      "source": "zenodo",
+      "title": "Numerical implementation of \"Leak localisation with a measure source convection–diffusion model\"",
+      "url": "https://zenodo.org/records/24790901"
+    },
+    {
+      "authors": [
+        "Amirqulova Sabina Ziyodullayevna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-03",
+      "id": "24798127",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING STUDENTS' INTERACTIVE SPEAKING COMPETENCE THROUGH NEGOTIATION OF MEANING STRATEGIES IN TASK-BASED FOREIGN LANGUAGE TEACHING",
+      "url": "https://zenodo.org/records/24798127"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}
