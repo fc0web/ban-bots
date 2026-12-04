@@ -1,23 +1,23 @@
 {
   "ban": "kyoiku",
   "fetch_stats": {
-    "after_filter": 10,
+    "after_filter": 30,
     "by_source": {
       "arxiv": {
-        "after_filter": 0,
-        "raw": 0
+        "after_filter": 20,
+        "raw": 20
       },
       "zenodo": {
         "after_filter": 10,
         "raw": 10
       }
     },
-    "new_today": 10,
-    "newly_added_this_run": 10,
-    "raw_fetched": 10,
-    "seen_previously": 0
+    "new_today": 23,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
   },
-  "fetched_at": "2026-12-04T06:42:03+09:00",
+  "fetched_at": "2026-12-04T20:10:16+09:00",
   "params": {
     "arxiv": {
       "category": "math.HO",
@@ -154,6 +154,175 @@
       "source": "zenodo",
       "title": "DEVELOPING STUDENTS' INTERACTIVE SPEAKING COMPETENCE THROUGH NEGOTIATION OF MEANING STRATEGIES IN TASK-BASED FOREIGN LANGUAGE TEACHING",
       "url": "https://zenodo.org/records/24798127"
+    },
+    {
+      "authors": [
+        "Michel Planat"
+      ],
+      "category": "math.NT",
+      "date": "2026-12-03T10:50:17Z",
+      "id": "http://arxiv.org/abs/2612.05457v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.05457v1",
+      "source": "arxiv",
+      "title": "From Prime Sums to Gram Determinants: Worked Examples in a Theta-Lift Approach to Dirichlet GRH",
+      "url": "https://arxiv.org/abs/2612.05457v1"
+    },
+    {
+      "authors": [
+        "Olivier Collin"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-02T22:56:37Z",
+      "id": "http://arxiv.org/abs/2612.04718v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.04718v1",
+      "source": "arxiv",
+      "title": "Ideal Objects, Empirical Truths? Mathematical Truth following Artifical Intelligence",
+      "url": "https://arxiv.org/abs/2612.04718v1"
+    },
+    {
+      "authors": [
+        "Juan B. Gutiérrez"
+      ],
+      "category": "cs.CY",
+      "date": "2026-12-01T04:38:15Z",
+      "id": "http://arxiv.org/abs/2612.00952v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.00952v2",
+      "source": "arxiv",
+      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "url": "https://arxiv.org/abs/2612.00952v2"
+    },
+    {
+      "authors": [
+        "Sanchez, Jannett C.",
+        "Enriquez, Reynante I."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-04",
+      "id": "24827257",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Instructional Challenges of Madrasah Education Program (MEP) Teachers Across Different Geographic Contexts: Basis for Context-Sensitive Interventions",
+      "url": "https://zenodo.org/records/24827257"
+    },
+    {
+      "authors": [
+        "Melekeowei, P. Dele"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-04",
+      "id": "24827209",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Bridging the Pedagogical Divide: Localizing AI-Driven Continuous Professional Development and Enhancing Teacher Effectiveness in Resource-Constrained Classrooms in Public Secondary Schools in South-West, Nigeria",
+      "url": "https://zenodo.org/records/24827209"
+    },
+    {
+      "authors": [
+        "Akhilesh, Kaushal"
+      ],
+      "category": "Publication",
+      "date": "2026-12-04",
+      "id": "24826878",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Mathematics, Symmetry, and Esotericism of 8 and 9",
+      "url": "https://zenodo.org/records/24826878"
+    },
+    {
+      "authors": [
+        "Olugbemi, Peter Wusu",
+        "Lawal, Rasaki Olanrewaju"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-04",
+      "id": "24827004",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TRANSFORMING EARLY CHILDHOOD AND PRIMARY EDUCATION THROUGH SCHOOL GARDENS AND AGRICULTURAL ACTIVITIES",
+      "url": "https://zenodo.org/records/24827004"
+    },
+    {
+      "authors": [
+        "Mamadaliev Baxtiyor Kamildjanovich"
+      ],
+      "category": "Journal article",
+      "date": "2026-03-17",
+      "id": "24826932",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DESIGNING A DIGITAL LEARNING ENVIRONMENT FOR THE CREATIVE ABILITY OF PRE-SERVICE PRIMARY TEACHERS: MODEL DEVELOPMENT AND A MULTI-SITE QUASI-EXPERIMENTAL EVALUATION IN UZBEKISTAN",
+      "url": "https://zenodo.org/records/24826932"
+    },
+    {
+      "authors": [
+        "Fernandez Climent, Roser",
+        "Lukas, Letal",
+        "Llorenc, Albons",
+        "Aji, Alexander",
+        "Mysliveček, Josef",
+        "Setvin, Martin",
+        "Lopez Redondo, Jesus"
+      ],
+      "category": "Publication",
+      "date": "2026-12-04",
+      "id": "24826935",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ELECTROCHEMICAL GROWTH OF METAL SULPHIDES",
+      "url": "https://zenodo.org/records/24826935"
+    },
+    {
+      "authors": [
+        "Ergasheva Gulrukhsor Surkhonidinovna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-04",
+      "id": "24826423",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "IMMERSIVE POSSIBILITIES OF USING CREATIVE METHODS BASED ON MODERN ADVANCED FOREIGN EXPERIENCES IN TEACHING ZOOLOGICAL SUBJECTS",
+      "url": "https://zenodo.org/records/24826423"
+    },
+    {
+      "authors": [
+        "Eruobodo, Modupe OluwaBukola",
+        "Adeleke, Sunday Joseph"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-04",
+      "id": "24826753",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INCORPORATING ARTIFICIAL INTELLIGENCE IN THE EDUCATION OF YOUNG CHILDREN WITH VISUAL IMPAIRMENTS: OPPORTUNITIES, CHALLENGES AND IMPLICATIONS FOR INCLUSIVE EARLY CHILDHOOD EDUCATION",
+      "url": "https://zenodo.org/records/24826753"
+    },
+    {
+      "authors": [
+        "Maroof, Kashif"
+      ],
+      "category": "Poster",
+      "date": "2026-12-04",
+      "id": "24825124",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "SURFACE-ENGINEERED LIPID NANOCARRIERS FOR TARGETED THERAPEUTIC DELIVERY",
+      "url": "https://zenodo.org/records/24825124"
+    },
+    {
+      "authors": [
+        "Obasola, Timothy Adeolu"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-04",
+      "id": "24826421",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "PROMOTING SOCIAL-EMOTIONAL LEARNING IN EARLY CHILDHOOD AND PRIMARY EDUCATION: TEACHERS' ROLES, CLASSROOM PRACTICES AND EMERGING CHALLENGES",
+      "url": "https://zenodo.org/records/24826421"
     }
   ],
   "source": "arxiv+zenodo"

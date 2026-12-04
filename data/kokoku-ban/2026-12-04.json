@@ -1,19 +1,19 @@
 {
   "ban": "kokoku-ban",
   "fetch_stats": {
-    "after_filter": 1,
+    "after_filter": 2,
     "by_source": {
       "rss": {
-        "after_filter": 1,
-        "raw": 174
+        "after_filter": 2,
+        "raw": 186
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
-    "raw_fetched": 174,
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 186,
     "seen_previously": 1
   },
-  "fetched_at": "2026-12-04T06:42:02+09:00",
+  "fetched_at": "2026-12-04T20:10:14+09:00",
   "params": {
     "feeds": [
       "https://www.caa.go.jp/news.rss",
@@ -38,6 +38,21 @@
     "limit_per_feed": 20,
     "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-04T15:30:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048375@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)",
+      "url": "https://www.caa.go.jp/notice/entry/048375/"
+    }
+  ],
   "source": "rss"
 }
