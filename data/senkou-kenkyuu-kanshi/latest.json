@@ -2,8 +2,186 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-04T20:10:25+09:00",
+  "generated_at": "2026-12-05T12:44:34+09:00",
   "records": [
+    {
+      "authors": [
+        "Bakhtiyor Kurbonovich Turdimuratov",
+        "Qurbonov Abdulla Baxtiyorovich",
+        "Zayrullo Sharifovich Sharipov, Muhammadjon Alijon ogli Sadulloyev, Ibrohim Sherzod ogli Nuriddinov",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852424",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DIAGNOSTIC VALUE AND DIGITAL TRANSFORMATION PROSPECTS OF INTEGRATING NEURAL NETWORK AND ARTIFICIAL INTELLIGENCE ALGORITHMS IN CLINICAL MEDICINE",
+      "url": "https://zenodo.org/records/24852424"
+    },
+    {
+      "authors": [
+        "Purnamasari, Dian Neipa",
+        "Tahir, Muhlis",
+        "Pratama, Muhhammad Iyan Putra"
+      ],
+      "category": "Software",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24851400",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reproducibility Package for Precision-Controlled Sequential Monte Carlo Estimation of Route-Failure Probability in Finite Wireless Sensor Networks",
+      "url": "https://zenodo.org/records/24851400"
+    },
+    {
+      "authors": [
+        "Bose, Joy"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852370",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "What a Sparse Code Carries and What a Learner Can Use: Identity, Order and Magnitude in Sparse Distributed Memory",
+      "url": "https://zenodo.org/records/24852370"
+    },
+    {
+      "authors": [
+        "Yuan, Mingjing"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852309",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Universal Self-Reference: An Axiomatic Metatheory",
+      "url": "https://zenodo.org/records/24852309"
+    },
+    {
+      "authors": [
+        "Egamberdiev Azimjon Abdurasul ugli",
+        "Djuraev Sherzod Sobirjonovich",
+        "Ismanov Muhammadziyo Abdusamat ugli",
+        "Tukhtasinov Davronbek Xoshimjon ogli",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852201",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OPTIMIZATION CRITERIA CONSIDERING UNCERTAINTY IN THE PROBLEM OF OBJECT PLACEMENT",
+      "url": "https://zenodo.org/records/24852201"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852188",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "4-Dimensional Spacetime, Its Coupled Coinvariant Quantum Dynamics, Spectral Planes, and Unitary Continuum",
+      "url": "https://zenodo.org/records/24852188"
+    },
+    {
+      "authors": [
+        "Flores-Domínguez, Miriam"
+      ],
+      "category": "Poster",
+      "date": "2013-10-13",
+      "first_seen_date": "2026-12-05",
+      "id": "24851682",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Finite Element Analysis of Magnesium–Steel Galvanic Corrosion",
+      "url": "https://zenodo.org/records/24851682"
+    },
+    {
+      "authors": [
+        "Baliashvili, Elisabed",
+        "Katsitadze, Nana"
+      ],
+      "category": "Book",
+      "date": "2026",
+      "first_seen_date": "2026-12-05",
+      "id": "24851714",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Competitiveness in the Tourism and Hospitality Industry: A Multi-Level Analytical Framework and Contemporary Paradigms: Digital Transformation, Personalization, and Strategic Management",
+      "url": "https://zenodo.org/records/24851714"
+    },
+    {
+      "authors": [
+        "Verma, Ruchika",
+        "Kandoi, Shrishtee",
+        "Afzal, Robina",
+        "Chen, Shengjia",
+        "Jegminat, Jannes",
+        "Karlovich, Michael W.",
+        "Umphlett, Melissa",
+        "Richardson, Timothy E.",
+        "Clare, Kevin",
+        "Hossain, Quazi",
+        "Samanamud, Jorge",
+        "Faust, Phyllis L.",
+        "Louis, Elan D.",
+        "McKee, Ann C.",
+        "Stein, Thor D.",
+        "Cherry, Jonathan D.",
+        "Mez, Jesse",
+        "McGoldrick, Anya C.",
+        "Quintana Mora, Dalilah D.",
+        "Nirenberg, Melissa J.",
+        "Walker, Ruth H.",
+        "Mendez, Yolfrankcis",
+        "Morgello, Susan",
+        "Dickson, Dennis W.",
+        "Murray, Melissa E.",
+        "Pearce, Thomas M.",
+        "Cordon-Cardo, Carlos",
+        "Tsankova, Nadejda M.",
+        "Walker, Jamie M.",
+        "Dangoor, Diana K.",
+        "McQuillan, Stephanie",
+        "Thorn, Emma L.",
+        "De Sanctis, Claudia",
+        "Li, Shuying",
+        "White III, Charles L.",
+        "Fuchs, Thomas J.",
+        "Farrell, Kurt",
+        "Crary, John F.",
+        "Campanella, Gabriele"
+      ],
+      "category": "Other",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852000",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Codes for Publication: \"Domain-Specific Foundation Model Improves AI-Based Analysis of Neuropathology\"",
+      "url": "https://zenodo.org/records/24852000"
+    },
+    {
+      "authors": [
+        "Zhao, Huilin"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24851467",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "量子经济哲学(Quantum Economic Philosophy)",
+      "url": "https://zenodo.org/records/24851467"
+    },
     {
       "authors": [
         "Love, Matthew",
@@ -643,156 +821,7 @@
       "source": "zenodo",
       "title": "IMMERSIVE POSSIBILITIES OF USING CREATIVE METHODS BASED ON MODERN ADVANCED FOREIGN EXPERIENCES IN TEACHING ZOOLOGICAL SUBJECTS",
       "url": "https://zenodo.org/records/24826423"
-    },
-    {
-      "authors": [
-        "Masoud Gharahi"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-01T18:40:27Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02394v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02394v1",
-      "source": "arxiv",
-      "title": "Polytope Measure of Genuine Multipartite Entanglement",
-      "url": "https://arxiv.org/abs/2612.02394v1"
-    },
-    {
-      "authors": [
-        "MohammadTaghi Hajiaghayi",
-        "Danny Mittal"
-      ],
-      "category": "cs.DS",
-      "date": "2026-12-01T18:04:36Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02338v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02338v1",
-      "source": "arxiv",
-      "title": "Weighted Steiner Tree in Subexponential Time",
-      "url": "https://arxiv.org/abs/2612.02338v1"
-    },
-    {
-      "authors": [
-        "Lihui Dong",
-        "Zhuo Li"
-      ],
-      "category": "cs.PL",
-      "date": "2026-12-01T18:03:20Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02336v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02336v1",
-      "source": "arxiv",
-      "title": "When do stateful traversals fuse?",
-      "url": "https://arxiv.org/abs/2612.02336v1"
-    },
-    {
-      "authors": [
-        "Vitaliy Kurlin",
-        "Sushovan Majhi",
-        "Carola Wenk"
-      ],
-      "category": "cs.CG",
-      "date": "2026-12-01T17:45:16Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02301v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02301v1",
-      "source": "arxiv",
-      "title": "Approximating the Geometric Graph Distance: A Metric Relaxation, an Approximation Scheme, and Hardness",
-      "url": "https://arxiv.org/abs/2612.02301v1"
-    },
-    {
-      "authors": [
-        "Pravesh K. Kothari",
-        "Andrew D. Lin"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-01T17:44:26Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02300v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02300v1",
-      "source": "arxiv",
-      "title": "Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs",
-      "url": "https://arxiv.org/abs/2612.02300v1"
-    },
-    {
-      "authors": [
-        "Yinchen Liu",
-        "Huanyi Zhou"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-01T17:10:39Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02236v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02236v1",
-      "source": "arxiv",
-      "title": "Exponential lower bounds on exact stabilizer rank of magic states",
-      "url": "https://arxiv.org/abs/2612.02236v1"
-    },
-    {
-      "authors": [
-        "John Fearnley"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-01T16:58:52Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02217v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02217v1",
-      "source": "arxiv",
-      "title": "How OpenAI Solved the $L_\\infty$-Norm Contraction Problem in Polynomial Time",
-      "url": "https://arxiv.org/abs/2612.02217v1"
-    },
-    {
-      "authors": [
-        "Priyanka Das",
-        "Tim Classen",
-        "Jan Schneider",
-        "Mathias Wien"
-      ],
-      "category": "eess.IV",
-      "date": "2026-12-01T16:28:12Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02159v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02159v1",
-      "source": "arxiv",
-      "title": "Non-Rectangular Residual Coding with Shape-Adaptive Orthogonal Transforms in AV1",
-      "url": "https://arxiv.org/abs/2612.02159v1"
-    },
-    {
-      "authors": [
-        "Andrew C. Yuan"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-01T16:23:15Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02151v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02151v1",
-      "source": "arxiv",
-      "title": "Optimal Codes in $D\\ge 3$ Dimensions",
-      "url": "https://arxiv.org/abs/2612.02151v1"
-    },
-    {
-      "authors": [
-        "Andrew C. Yuan"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-01T16:12:49Z",
-      "first_seen_date": "2026-12-03",
-      "id": "http://arxiv.org/abs/2612.02133v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.02133v1",
-      "source": "arxiv",
-      "title": "Almost optimal self-correcting quantum memories in $D\\ge 3$ dimensions",
-      "url": "https://arxiv.org/abs/2612.02133v1"
     }
   ],
-  "total_before_cap": 432
+  "total_before_cap": 442
 }

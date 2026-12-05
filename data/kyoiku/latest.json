@@ -2,8 +2,154 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-04T20:10:16+09:00",
+  "generated_at": "2026-12-05T12:44:25+09:00",
   "records": [
+    {
+      "authors": [
+        "HAMZAH, SEYED RASOUL"
+      ],
+      "category": "Publication",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852449",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "New Conjectures in Postmodern Mathematics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(4).",
+      "url": "https://zenodo.org/records/24852449"
+    },
+    {
+      "authors": [
+        "Bakhtiyor Kurbonovich Turdimuratov",
+        "Qurbonov Abdulla Baxtiyorovich",
+        "Zayrullo Sharifovich Sharipov, Muhammadjon Alijon ogli Sadulloyev, Ibrohim Sherzod ogli Nuriddinov",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852424",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DIAGNOSTIC VALUE AND DIGITAL TRANSFORMATION PROSPECTS OF INTEGRATING NEURAL NETWORK AND ARTIFICIAL INTELLIGENCE ALGORITHMS IN CLINICAL MEDICINE",
+      "url": "https://zenodo.org/records/24852424"
+    },
+    {
+      "authors": [
+        "Milligan, Meg",
+        "Lin, Zhenggeng",
+        "Chen, Ruogu",
+        "Lin, Ruichen",
+        "Li, Qilin"
+      ],
+      "category": "Conference proceeding",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852406",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Sino-U.S. Dual-Degree Collaboration: Students' Perspectives and Experiences",
+      "url": "https://zenodo.org/records/24852406"
+    },
+    {
+      "authors": [
+        "Purnamasari, Dian Neipa",
+        "Tahir, Muhlis",
+        "Pratama, Muhhammad Iyan Putra"
+      ],
+      "category": "Software",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24851400",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reproducibility Package for Precision-Controlled Sequential Monte Carlo Estimation of Route-Failure Probability in Finite Wireless Sensor Networks",
+      "url": "https://zenodo.org/records/24851400"
+    },
+    {
+      "authors": [
+        "Yoonsu Lee"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24851445",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
+      "url": "https://zenodo.org/records/24851445"
+    },
+    {
+      "authors": [
+        "Cai, Chengen",
+        "Liao, Fangling",
+        "Chen, Jie",
+        "Liu, Deyi",
+        "Li, Ling",
+        "Peng, Yan",
+        "Ren, Suxia",
+        "Huang, Zengyi"
+      ],
+      "category": "Software",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852078",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reproducible Code and Processed Data Archive: Asymmetric Computational Triage of Missense VUS Across Polycystic Kidney Disease and 60 Autosomal ClinGen VCEP Genes",
+      "url": "https://zenodo.org/records/24852078"
+    },
+    {
+      "authors": [
+        "Yuan, Mingjing"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852309",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Universal Self-Reference: An Axiomatic Metatheory",
+      "url": "https://zenodo.org/records/24852309"
+    },
+    {
+      "authors": [
+        "Matta, David (Daoud)"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852288",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Known Without a Knower: AI and the Two Methods of Reason After the Human Monopoly",
+      "url": "https://zenodo.org/records/24852288"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852188",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "4-Dimensional Spacetime, Its Coupled Coinvariant Quantum Dynamics, Spectral Planes, and Unitary Continuum",
+      "url": "https://zenodo.org/records/24852188"
+    },
+    {
+      "authors": [
+        "HAMZAH, SEYED RASOUL"
+      ],
+      "category": "Publication",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-05",
+      "id": "24852057",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "New Conjectures in Postmodern Mathematics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(1).",
+      "url": "https://zenodo.org/records/24852057"
+    },
     {
       "authors": [
         "Shukhratjon SHAKIROV,",
@@ -564,140 +710,7 @@
       "source": "arxiv",
       "title": "The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665--2026",
       "url": "https://arxiv.org/abs/2611.38553v1"
-    },
-    {
-      "authors": [
-        "Athanase Papadopoulos"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-27T13:17:40Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.37422v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.37422v1",
-      "source": "arxiv",
-      "title": "Bernhard Riemann: Reflections on a Bicentennial",
-      "url": "https://arxiv.org/abs/2611.37422v1"
-    },
-    {
-      "authors": [
-        "Shurui Liu"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-22T22:35:19Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.29811v2",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29811v2",
-      "source": "arxiv",
-      "title": "Notes on Generative AI for Mathematical Research",
-      "url": "https://arxiv.org/abs/2611.29811v2"
-    },
-    {
-      "authors": [
-        "Antti Veilahti"
-      ],
-      "category": "math.CT",
-      "date": "2026-11-20T08:19:32Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.27280v2",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.27280v2",
-      "source": "arxiv",
-      "title": "Bridging Badiou's Gaps: Topos Theory and the Bodies of Mathematical Expression",
-      "url": "https://arxiv.org/abs/2611.27280v2"
-    },
-    {
-      "authors": [
-        "Arc. Nambeh Tachia Philip, Department of Industrial Technology Faculty of Technology and Industrial Studies Father Adasu University, Makurdi. Benue State, Nigeria."
-      ],
-      "category": "Journal article",
-      "date": "2026-12-01",
-      "first_seen_date": "2026-12-01",
-      "id": "24714940",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THE SILENT LANGUAGE OF FORM: A TREATISE ON SYMBOLOGY IN ARCHITECTURAL EXPRESSION",
-      "url": "https://zenodo.org/records/24714940"
-    },
-    {
-      "authors": [
-        "NAJEM, Kamal"
-      ],
-      "category": "Dataset",
-      "date": "2026-09-04",
-      "first_seen_date": "2026-12-01",
-      "id": "22308170",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Education access completion and learning in comparative perspective with evidence from Morocco and the Middle East and North Africa",
-      "url": "https://zenodo.org/records/22308170"
-    },
-    {
-      "authors": [
-        "Lungu, Anthony"
-      ],
-      "category": "Journal article",
-      "date": "2026-11-30",
-      "first_seen_date": "2026-12-01",
-      "id": "24714432",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Sufficient Word: 2 Timothy 3:14–17 and the Formation of Scripture-Sufficient Ministers in Africa",
-      "url": "https://zenodo.org/records/24714432"
-    },
-    {
-      "authors": [
-        "Qosimov Jahongir Avlaqulovich"
-      ],
-      "category": "Journal article",
-      "date": "2026-03-17",
-      "first_seen_date": "2026-12-01",
-      "id": "24714965",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "METHODS OF DEVELOPING THE PROFESSIONAL ACTIVITY OF HIGHER EDUCATION FACULTY THROUGH DIGITAL TECHNOLOGIES",
-      "url": "https://zenodo.org/records/24714965"
-    },
-    {
-      "authors": [
-        "Liu, Jianing"
-      ],
-      "category": "Software",
-      "date": "2026-12-01",
-      "first_seen_date": "2026-12-01",
-      "id": "24714922",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "TW-HCP code and data for \"Changing the target population in hierarchical conformal prediction\"",
-      "url": "https://zenodo.org/records/24714922"
-    },
-    {
-      "authors": [
-        "De Leo, Giancarlo"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-01",
-      "first_seen_date": "2026-12-01",
-      "id": "24714969",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Leonardo's CAD - La Geometria Svelata / The Revealed Geometry (it/en)",
-      "url": "https://zenodo.org/records/24714969"
-    },
-    {
-      "authors": [
-        "Wildcroft, Theo"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-01",
-      "first_seen_date": "2026-12-01",
-      "id": "24714905",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "British Wheel of Yoga",
-      "url": "https://zenodo.org/records/24714905"
     }
   ],
-  "total_before_cap": 286
+  "total_before_cap": 296
 }

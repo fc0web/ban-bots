@@ -1,0 +1,92 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 7,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 7,
+        "raw": 7
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 20
+      }
+    },
+    "new_today": 2,
+    "newly_added_this_run": 2,
+    "raw_fetched": 27,
+    "seen_previously": 5
+  },
+  "fetched_at": "2026-12-05T12:44:36+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Gomes DEB",
+        "Santos JBWA",
+        "Zsigmond KA",
+        "Jung V",
+        "Quirante JC",
+        "Bernardi RC",
+        "Miranda-Quintana RA"
+      ],
+      "category": "bioRxiv : the preprint server for biology",
+      "date": "2026 Nov 25",
+      "id": "pubmed:43134608",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "VMDance: An Efficient and Interactive Molecular Dynamics Clustering Plugin for VMD.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134608/"
+    },
+    {
+      "authors": [
+        "Su R"
+      ],
+      "category": "Frontiers in psychology",
+      "date": "2026",
+      "id": "pubmed:43134585",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Comparing the narrative functions of Yuan zaju and Medieval European religious drama: suffering, moral emotion, and community formation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134585/"
+    }
+  ],
+  "source": "pubmed+rss"
+}

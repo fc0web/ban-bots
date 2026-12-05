@@ -2,8 +2,23 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-04T20:10:19+09:00",
+  "generated_at": "2026-12-05T12:44:28+09:00",
   "records": [
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-04T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2026-12-05",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00987.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年度地方財政審議会（12月3日）議事要旨",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00987.html"
+    },
     {
       "authors": [
         "消費者庁"
@@ -738,22 +753,7 @@
       "source": "rss",
       "title": "第503回消費者委員会本会議【12月８日開催】",
       "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/kaisai/index.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-12-02T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-12-03",
-      "id": "https://www.soumu.go.jp/main_sosiki/hyouka/hyokashingikai_n/gijiroku/hyouka_261202000194006.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "第49回政策評価審議会（第47回政策評価制度部会と合同）（令和8年12月2日開催）",
-      "url": "https://www.soumu.go.jp/main_sosiki/hyouka/hyokashingikai_n/gijiroku/hyouka_261202000194006.html"
     }
   ],
-  "total_before_cap": 352
+  "total_before_cap": 353
 }

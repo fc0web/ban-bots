@@ -1,9 +1,45 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 29,
-  "generated_at": "2026-12-04T20:10:28+09:00",
+  "count": 31,
+  "generated_at": "2026-12-05T12:44:36+09:00",
   "records": [
+    {
+      "authors": [
+        "Gomes DEB",
+        "Santos JBWA",
+        "Zsigmond KA",
+        "Jung V",
+        "Quirante JC",
+        "Bernardi RC",
+        "Miranda-Quintana RA"
+      ],
+      "category": "bioRxiv : the preprint server for biology",
+      "date": "2026 Nov 25",
+      "first_seen_date": "2026-12-05",
+      "id": "pubmed:43134608",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "VMDance: An Efficient and Interactive Molecular Dynamics Clustering Plugin for VMD.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134608/"
+    },
+    {
+      "authors": [
+        "Su R"
+      ],
+      "category": "Frontiers in psychology",
+      "date": "2026",
+      "first_seen_date": "2026-12-05",
+      "id": "pubmed:43134585",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Comparing the narrative functions of Yuan zaju and Medieval European religious drama: suffering, moral emotion, and community formation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134585/"
+    },
     {
       "authors": [
         "Contofalsky R"
@@ -556,5 +592,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 29
+  "total_before_cap": 31
 }
