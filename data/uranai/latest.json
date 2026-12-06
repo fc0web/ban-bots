@@ -1,9 +1,40 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 31,
-  "generated_at": "2026-12-05T12:44:36+09:00",
+  "count": 32,
+  "generated_at": "2026-12-06T12:23:44+09:00",
   "records": [
+    {
+      "authors": [
+        "Mae SI",
+        "Shono A",
+        "Shiota F",
+        "Yasuno T",
+        "Kajiwara M",
+        "Gotoda-Nishimura N",
+        "Arai S",
+        "Sato-Otubo A",
+        "Toyoda T",
+        "Takahashi K",
+        "Nakayama N",
+        "Cowan CA",
+        "Aoi T",
+        "Ogawa S",
+        "McMahon AP",
+        "Yamanaka S",
+        "Osafune K"
+      ],
+      "category": "Nature communications",
+      "date": "2026 Dec 4",
+      "first_seen_date": "2026-12-06",
+      "id": "pubmed:43139839",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Author Correction: Monitoring and robust induction of nephrogenic intermediate mesoderm from human pluripotent stem cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139839/"
+    },
     {
       "authors": [
         "Gomes DEB",
@@ -592,5 +623,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 31
+  "total_before_cap": 32
 }

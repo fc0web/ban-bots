@@ -2,8 +2,148 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-05T12:44:25+09:00",
+  "generated_at": "2026-12-06T12:23:30+09:00",
   "records": [
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24884527",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Geodesic spanning trees of planar graphs and the homesick random walk",
+      "url": "https://zenodo.org/records/24884527"
+    },
+    {
+      "authors": [
+        "Morissette, Louis"
+      ],
+      "category": "Software",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883787",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "COS45 — Cumulative dossier v0.1 to v1.1",
+      "url": "https://zenodo.org/records/24883787"
+    },
+    {
+      "authors": [
+        "Farzan, Ahmed Hossain"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883803",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AUTOMORPHISMS OF THE EMBEDDABILITY ORDER OF LINEAR ORDERS: THE COUNTABLE CASE AND RIGIDITY ON SCATTERED TYPES",
+      "url": "https://zenodo.org/records/24883803"
+    },
+    {
+      "authors": [
+        "Turaev, Sherzod",
+        "John, Mary",
+        "Musthafa, Namya",
+        "Al-Dabet, Saja",
+        "Awad, Mamoun",
+        "Zaki, Nazar",
+        "Shuaib, Khaled"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883927",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication materials for: Measuring the Occupational Readiness of a Computing Program Portfolio by Calibrated Sentence-Embedding Matching against the ESCO Skills Taxonomy",
+      "url": "https://zenodo.org/records/24883927"
+    },
+    {
+      "authors": [
+        "ANONYMOUS"
+      ],
+      "category": "Data paper",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883603",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NSEP Supplement ONE, Semantic Encoding of Regulation–Harm–Entity Relationships in AI in Education:",
+      "url": "https://zenodo.org/records/24883603"
+    },
+    {
+      "authors": [
+        "Islam, Mohammad F."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-05",
+      "first_seen_date": "2026-12-06",
+      "id": "24883760",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Lamp in Front: What the Riemann Hypothesis Means, and Why It Must Be Said in Common Words",
+      "url": "https://zenodo.org/records/24883760"
+    },
+    {
+      "authors": [
+        "Cawas, Lou Lee Jean",
+        "Quiñanola, Joshua",
+        "Arquilos, Catherine Rose",
+        "Libradilla, Via Mae",
+        "Samante, Marie Ann"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883695",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPMENT OF BANANA PEEL WASTE EXTRACT WITH CALAMANSI EXTRACT AND VINEGAR FOR THE PRODUCTION OF NATURAL-BASED DISHWASHING LIQUID",
+      "url": "https://zenodo.org/records/24883695"
+    },
+    {
+      "authors": [
+        "Erlangga, Sony Yunior"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883669",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Generative AI and Adaptive Cognition in Higher Education through Psychosocial and Cognitive Mechanisms of Learning Adaptability",
+      "url": "https://zenodo.org/records/24883669"
+    },
+    {
+      "authors": [
+        "Maravillas, Carmen U."
+      ],
+      "category": "Journal article",
+      "date": "2026-12",
+      "first_seen_date": "2026-12-06",
+      "id": "24883508",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Puppet-Assisted Teaching Strategy on the Social Interaction Skills of Learners with ASD",
+      "url": "https://zenodo.org/records/24883508"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883070",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE RELATIVE PROVISION-LOAD DYNAMICS THEORY (RPLDT): A Universal Framework for Relative Functional Adequacy, Provision-Load Divergence, Dynamic Requirement Changes, and Systemic Outcomes",
+      "url": "https://zenodo.org/records/24883070"
+    },
     {
       "authors": [
         "HAMZAH, SEYED RASOUL"
@@ -567,150 +707,7 @@
       "source": "zenodo",
       "title": "olomol: drawing chemical structures, reactions and mechanisms",
       "url": "https://zenodo.org/records/24714766"
-    },
-    {
-      "authors": [
-        "Choi, Hong-Suk",
-        "Jung, Myung-Chul",
-        "Ahn, Kyo-Hoon",
-        "Pickett, Warren",
-        "Lee, Kwan-Woo"
-      ],
-      "category": "Dataset",
-      "date": "2025-12-08",
-      "first_seen_date": "2026-12-03",
-      "id": "24756167",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Data for: Altermagnetism and weak magnetism in the insulating distorted perovskite antiferromagnet NaOsO3",
-      "url": "https://zenodo.org/records/24756167"
-    },
-    {
-      "authors": [
-        "Kodirova, Zarina Baxodirovna"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-01",
-      "first_seen_date": "2026-12-03",
-      "id": "24756569",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THEORETICAL AND METHODOLOGICAL FOUNDATIONS OF DEVELOPING STUDENTS' MEDIATION COMPETENCE IN ENGLISH",
-      "url": "https://zenodo.org/records/24756569"
-    },
-    {
-      "authors": [
-        "Eshniyazova Maysara Beknazarovna",
-        "Pardayeva Donoxon Ixtiyor qizi"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-02",
-      "first_seen_date": "2026-12-03",
-      "id": "24756489",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THE IMPACT OF STUDENTS' EMOTIONAL STATES ON ACADEMIC PERFORMANCE IN ENGLISH LANGUAGE LEARNING: MODERN PEDAGOGICAL APPROACHES",
-      "url": "https://zenodo.org/records/24756489"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-02",
-      "first_seen_date": "2026-12-03",
-      "id": "24756486",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Covering the octahedron by smaller homothets: the least total ratio is four",
-      "url": "https://zenodo.org/records/24756486"
-    },
-    {
-      "authors": [
-        "Błażewski, Rafał"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-02",
-      "first_seen_date": "2026-12-03",
-      "id": "24750677",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Szkoły w Polsce: wyniki egzaminów CKE 2021-2026, uczniowie i ordery / Schools in Poland: CKE exam results 2021-2026, pupils and awards",
-      "url": "https://zenodo.org/records/24750677"
-    },
-    {
-      "authors": [
-        "Kuliś, Szymon",
-        "Pietraszewski, Przemysław"
-      ],
-      "category": "Other",
-      "date": "2026-12-02",
-      "first_seen_date": "2026-12-03",
-      "id": "24755415",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Validity and reliability of built-in smartphone inertial sensors for assessing motor function in sport and exercise: a scoping review protocol",
-      "url": "https://zenodo.org/records/24755415"
-    },
-    {
-      "authors": [
-        "Eugenio Llanos",
-        "Julián Angarita",
-        "Wilmer Leal",
-        "Valeria de Paiva"
-      ],
-      "category": "math.CT",
-      "date": "2026-11-30T01:07:44Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.40231v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.40231v1",
-      "source": "arxiv",
-      "title": "Mapping Category Theory: Growth, Community Structure, and Knowledge Flow",
-      "url": "https://arxiv.org/abs/2611.40231v1"
-    },
-    {
-      "authors": [
-        "Darij Grinberg"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-28T09:12:38Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.38672v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.38672v1",
-      "source": "arxiv",
-      "title": "An Introduction to Discrete Mathematics",
-      "url": "https://arxiv.org/abs/2611.38672v1"
-    },
-    {
-      "authors": [
-        "Ashish K Srivastava"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-28T05:57:37Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.38554v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.38554v1",
-      "source": "arxiv",
-      "title": "Truth, Beauty, and the Machine: Why Mathematicians Will Not Become Irrelevant?",
-      "url": "https://arxiv.org/abs/2611.38554v1"
-    },
-    {
-      "authors": [
-        "Hiroki Fukui"
-      ],
-      "category": "cs.CY",
-      "date": "2026-11-28T05:56:29Z",
-      "first_seen_date": "2026-12-01",
-      "id": "http://arxiv.org/abs/2611.38553v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.38553v1",
-      "source": "arxiv",
-      "title": "The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665--2026",
-      "url": "https://arxiv.org/abs/2611.38553v1"
     }
   ],
-  "total_before_cap": 296
+  "total_before_cap": 306
 }

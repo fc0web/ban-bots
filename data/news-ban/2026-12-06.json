@@ -1,0 +1,29 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 185,
+    "by_source": {
+      "rss": {
+        "after_filter": 185,
+        "raw": 185
+      }
+    },
+    "new_today": 0,
+    "newly_added_this_run": 0,
+    "raw_fetched": 185,
+    "seen_previously": 40
+  },
+  "fetched_at": "2026-12-06T12:23:36+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [],
+  "source": "rss"
+}

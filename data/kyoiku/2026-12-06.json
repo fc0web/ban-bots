@@ -1,0 +1,164 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-06T12:23:30+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "id": "24884527",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Geodesic spanning trees of planar graphs and the homesick random walk",
+      "url": "https://zenodo.org/records/24884527"
+    },
+    {
+      "authors": [
+        "Morissette, Louis"
+      ],
+      "category": "Software",
+      "date": "2026-12-06",
+      "id": "24883787",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "COS45 — Cumulative dossier v0.1 to v1.1",
+      "url": "https://zenodo.org/records/24883787"
+    },
+    {
+      "authors": [
+        "Farzan, Ahmed Hossain"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "id": "24883803",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AUTOMORPHISMS OF THE EMBEDDABILITY ORDER OF LINEAR ORDERS: THE COUNTABLE CASE AND RIGIDITY ON SCATTERED TYPES",
+      "url": "https://zenodo.org/records/24883803"
+    },
+    {
+      "authors": [
+        "Turaev, Sherzod",
+        "John, Mary",
+        "Musthafa, Namya",
+        "Al-Dabet, Saja",
+        "Awad, Mamoun",
+        "Zaki, Nazar",
+        "Shuaib, Khaled"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "id": "24883927",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication materials for: Measuring the Occupational Readiness of a Computing Program Portfolio by Calibrated Sentence-Embedding Matching against the ESCO Skills Taxonomy",
+      "url": "https://zenodo.org/records/24883927"
+    },
+    {
+      "authors": [
+        "ANONYMOUS"
+      ],
+      "category": "Data paper",
+      "date": "2026-12-06",
+      "id": "24883603",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NSEP Supplement ONE, Semantic Encoding of Regulation–Harm–Entity Relationships in AI in Education:",
+      "url": "https://zenodo.org/records/24883603"
+    },
+    {
+      "authors": [
+        "Islam, Mohammad F."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-05",
+      "id": "24883760",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Lamp in Front: What the Riemann Hypothesis Means, and Why It Must Be Said in Common Words",
+      "url": "https://zenodo.org/records/24883760"
+    },
+    {
+      "authors": [
+        "Cawas, Lou Lee Jean",
+        "Quiñanola, Joshua",
+        "Arquilos, Catherine Rose",
+        "Libradilla, Via Mae",
+        "Samante, Marie Ann"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "id": "24883695",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPMENT OF BANANA PEEL WASTE EXTRACT WITH CALAMANSI EXTRACT AND VINEGAR FOR THE PRODUCTION OF NATURAL-BASED DISHWASHING LIQUID",
+      "url": "https://zenodo.org/records/24883695"
+    },
+    {
+      "authors": [
+        "Erlangga, Sony Yunior"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "id": "24883669",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Generative AI and Adaptive Cognition in Higher Education through Psychosocial and Cognitive Mechanisms of Learning Adaptability",
+      "url": "https://zenodo.org/records/24883669"
+    },
+    {
+      "authors": [
+        "Maravillas, Carmen U."
+      ],
+      "category": "Journal article",
+      "date": "2026-12",
+      "id": "24883508",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Puppet-Assisted Teaching Strategy on the Social Interaction Skills of Learners with ASD",
+      "url": "https://zenodo.org/records/24883508"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "id": "24883070",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE RELATIVE PROVISION-LOAD DYNAMICS THEORY (RPLDT): A Universal Framework for Relative Functional Adequacy, Provision-Load Divergence, Dynamic Requirement Changes, and Systemic Outcomes",
+      "url": "https://zenodo.org/records/24883070"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

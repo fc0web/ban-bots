@@ -2,8 +2,151 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-05T12:44:34+09:00",
+  "generated_at": "2026-12-06T12:23:42+09:00",
   "records": [
+    {
+      "authors": [
+        "Turg'unov Baxromjon Raximjonovich",
+        "Khalikova Muhayyo Sanjarbek qizi",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24884529",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A THEORETICAL ANALYSIS OF THE RELATIONSHIP BETWEEN STUDENTS' SELF-EFFICACY AND ACADEMIC MOTIVATION",
+      "url": "https://zenodo.org/records/24884529"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24884527",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Geodesic spanning trees of planar graphs and the homesick random walk",
+      "url": "https://zenodo.org/records/24884527"
+    },
+    {
+      "authors": [
+        "Landry, Marie Seshat"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24884007",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "2023–2026 Chronological Archive of Scientific Method Chain-of-Thought (CoT) Frameworks & Verbatim Scripts",
+      "url": "https://zenodo.org/records/24884007"
+    },
+    {
+      "authors": [
+        "Yu, Yi"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883841",
+      "license": "",
+      "source": "zenodo",
+      "title": "The second variation of the complementary-quantum-correlation functional is nonnegative at every full-rank qubit–qutrit product state: a computer-assisted proof",
+      "url": "https://zenodo.org/records/24883841"
+    },
+    {
+      "authors": [
+        "Cawas, Lou Lee Jean",
+        "Quiñanola, Joshua",
+        "Arquilos, Catherine Rose",
+        "Libradilla, Via Mae",
+        "Samante, Marie Ann"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883695",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPMENT OF BANANA PEEL WASTE EXTRACT WITH CALAMANSI EXTRACT AND VINEGAR FOR THE PRODUCTION OF NATURAL-BASED DISHWASHING LIQUID",
+      "url": "https://zenodo.org/records/24883695"
+    },
+    {
+      "authors": [
+        "Pespiñan, Queenie Lee",
+        "Ricardel, Fatima Mae",
+        "Fernandez, Fernandez",
+        "Amolo, Janet",
+        "Carta, Jeramae"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883518",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPMENT AND ACCEPTABILITY OF A PANDAN AND LEMONGRASS-BASED SOLID AIR FRESHENER FOR COMFORT ROOMS",
+      "url": "https://zenodo.org/records/24883518"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883070",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE RELATIVE PROVISION-LOAD DYNAMICS THEORY (RPLDT): A Universal Framework for Relative Functional Adequacy, Provision-Load Divergence, Dynamic Requirement Changes, and Systemic Outcomes",
+      "url": "https://zenodo.org/records/24883070"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883073",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlsim: SBML simulation made easy",
+      "url": "https://zenodo.org/records/24883073"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "first_seen_date": "2026-12-06",
+      "id": "24883022",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE LATENT-ASSOCIATIVE PROJECTION AND APPRAISAL THEORY (LAPAT)",
+      "url": "https://zenodo.org/records/24883022"
+    },
+    {
+      "authors": [
+        "Wang, Shanshan",
+        "Guo, Qiang",
+        "Xu, Ye",
+        "Li, Rende"
+      ],
+      "category": "Dataset",
+      "date": "2026-11-24",
+      "first_seen_date": "2026-12-06",
+      "id": "24494124",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication package for \"Revisiting Retrieval-Based Vulnerability Severity Assessment When Test Set and Retrieval Pool Share CVEs\"",
+      "url": "https://zenodo.org/records/24494124"
+    },
     {
       "authors": [
         "Bakhtiyor Kurbonovich Turdimuratov",
@@ -670,158 +813,7 @@
       "source": "arxiv",
       "title": "Erlang in ACL2: A Continuation-Passing Style Evaluator",
       "url": "https://arxiv.org/abs/2612.05751v1"
-    },
-    {
-      "authors": [
-        "Wang, Junbo",
-        "Zhong, Wei",
-        "Li, Xujia",
-        "Liu, Min",
-        "Zhang, Gaolei",
-        "Wang, Huisheng",
-        "Liang, Xuankai",
-        "Wei, Mian"
-      ],
-      "category": "Taxonomic treatment",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827465",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "Yinicoelotes galeiformis",
-      "url": "https://zenodo.org/records/24827465"
-    },
-    {
-      "authors": [
-        "Melekeowei, P. Dele"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827209",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Bridging the Pedagogical Divide: Localizing AI-Driven Continuous Professional Development and Enhancing Teacher Effectiveness in Resource-Constrained Classrooms in Public Secondary Schools in South-West, Nigeria",
-      "url": "https://zenodo.org/records/24827209"
-    },
-    {
-      "authors": [
-        "Calvanny Lambue Rezananda",
-        "Lathifah Hijriyati",
-        "Anindya Eka Aristawati Purwanto",
-        "Alifio Deniro"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827148",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Influence of Perceived Usefulness of Artificial Intelligence and Trust in Artificial Intelligence on Repurchase Intention: Evidence from E-Commerce Customers in Indonesia",
-      "url": "https://zenodo.org/records/24827148"
-    },
-    {
-      "authors": [
-        "Abdelkader, Mohamed Y.",
-        "Taher, Ahmed",
-        "Mahmoud, Mohamed",
-        "AlMaqremi, Maimonah Nasr"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827026",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Supplementary data (S2) for \"Computer vision for construction safety under adverse visual conditions: A PRISMA 2020 systematic review of robustness strategies and their evidence\"",
-      "url": "https://zenodo.org/records/24827026"
-    },
-    {
-      "authors": [
-        "Zabulis, Xenophon",
-        "Paraskevi Doulgeraki",
-        "Koutlemanis, Panagiotis",
-        "Karamaoynas, Polykarpos",
-        "Manikaki, Vasiliki"
-      ],
-      "category": "Image",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827028",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "EBE 1288 – Digital Page Images – Part 06",
-      "url": "https://zenodo.org/records/24827028"
-    },
-    {
-      "authors": [
-        "Iskandarov Bekzod Abdijalilovich",
-        "Khuramov Shokhruz Shokhrukhovich",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827124",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THE ROLE OF SUPPLY AND DEMAND IN MARKET PRICE FORMATION: A THEORETICAL AND ECONOMIC ANALYSIS",
-      "url": "https://zenodo.org/records/24827124"
-    },
-    {
-      "authors": [
-        "Olugbemi, Peter Wusu",
-        "Lawal, Rasaki Olanrewaju"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24827004",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "TRANSFORMING EARLY CHILDHOOD AND PRIMARY EDUCATION THROUGH SCHOOL GARDENS AND AGRICULTURAL ACTIVITIES",
-      "url": "https://zenodo.org/records/24827004"
-    },
-    {
-      "authors": [
-        "Damseaux, Adrien"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24824549",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Forest forecasting challenge, Netherlands pilot: NBI6–NBI7 inventory, terrain and soil, and monthly climate tables",
-      "url": "https://zenodo.org/records/24824549"
-    },
-    {
-      "authors": [
-        "Arbaoui, slimane"
-      ],
-      "category": "Conference paper",
-      "date": "2024-06-29",
-      "first_seen_date": "2026-12-04",
-      "id": "15031666",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "SOCXAI: Leveraging CNN and SHAP Analysis for Battery SOC Estimation and Anomaly Detection",
-      "url": "https://zenodo.org/records/15031666"
-    },
-    {
-      "authors": [
-        "Ergasheva Gulrukhsor Surkhonidinovna",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-04",
-      "id": "24826423",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "IMMERSIVE POSSIBILITIES OF USING CREATIVE METHODS BASED ON MODERN ADVANCED FOREIGN EXPERIENCES IN TEACHING ZOOLOGICAL SUBJECTS",
-      "url": "https://zenodo.org/records/24826423"
     }
   ],
-  "total_before_cap": 442
+  "total_before_cap": 452
 }

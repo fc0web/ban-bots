@@ -1,0 +1,190 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 35,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 5,
+        "raw": 5
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 35,
+    "seen_previously": 25
+  },
+  "fetched_at": "2026-12-06T12:23:42+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Turg'unov Baxromjon Raximjonovich",
+        "Khalikova Muhayyo Sanjarbek qizi",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "id": "24884529",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A THEORETICAL ANALYSIS OF THE RELATIONSHIP BETWEEN STUDENTS' SELF-EFFICACY AND ACADEMIC MOTIVATION",
+      "url": "https://zenodo.org/records/24884529"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "id": "24884527",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Geodesic spanning trees of planar graphs and the homesick random walk",
+      "url": "https://zenodo.org/records/24884527"
+    },
+    {
+      "authors": [
+        "Landry, Marie Seshat"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-06",
+      "id": "24884007",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "2023–2026 Chronological Archive of Scientific Method Chain-of-Thought (CoT) Frameworks & Verbatim Scripts",
+      "url": "https://zenodo.org/records/24884007"
+    },
+    {
+      "authors": [
+        "Yu, Yi"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "id": "24883841",
+      "license": "",
+      "source": "zenodo",
+      "title": "The second variation of the complementary-quantum-correlation functional is nonnegative at every full-rank qubit–qutrit product state: a computer-assisted proof",
+      "url": "https://zenodo.org/records/24883841"
+    },
+    {
+      "authors": [
+        "Cawas, Lou Lee Jean",
+        "Quiñanola, Joshua",
+        "Arquilos, Catherine Rose",
+        "Libradilla, Via Mae",
+        "Samante, Marie Ann"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "id": "24883695",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPMENT OF BANANA PEEL WASTE EXTRACT WITH CALAMANSI EXTRACT AND VINEGAR FOR THE PRODUCTION OF NATURAL-BASED DISHWASHING LIQUID",
+      "url": "https://zenodo.org/records/24883695"
+    },
+    {
+      "authors": [
+        "Pespiñan, Queenie Lee",
+        "Ricardel, Fatima Mae",
+        "Fernandez, Fernandez",
+        "Amolo, Janet",
+        "Carta, Jeramae"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-06",
+      "id": "24883518",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPMENT AND ACCEPTABILITY OF A PANDAN AND LEMONGRASS-BASED SOLID AIR FRESHENER FOR COMFORT ROOMS",
+      "url": "https://zenodo.org/records/24883518"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "id": "24883070",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE RELATIVE PROVISION-LOAD DYNAMICS THEORY (RPLDT): A Universal Framework for Relative Functional Adequacy, Provision-Load Divergence, Dynamic Requirement Changes, and Systemic Outcomes",
+      "url": "https://zenodo.org/records/24883070"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-06",
+      "id": "24883073",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlsim: SBML simulation made easy",
+      "url": "https://zenodo.org/records/24883073"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-06",
+      "id": "24883022",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE LATENT-ASSOCIATIVE PROJECTION AND APPRAISAL THEORY (LAPAT)",
+      "url": "https://zenodo.org/records/24883022"
+    },
+    {
+      "authors": [
+        "Wang, Shanshan",
+        "Guo, Qiang",
+        "Xu, Ye",
+        "Li, Rende"
+      ],
+      "category": "Dataset",
+      "date": "2026-11-24",
+      "id": "24494124",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication package for \"Revisiting Retrieval-Based Vulnerability Severity Assessment When Test Set and Retrieval Pool Share CVEs\"",
+      "url": "https://zenodo.org/records/24494124"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

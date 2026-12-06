@@ -6,7 +6,7 @@
     "fx-ban": {
       "after_filter": 4,
       "new": 0,
-      "raw": 96
+      "raw": 95
     },
     "game-ban": {
       "after_filter": 2,
@@ -30,7 +30,7 @@
     },
     "news-ban": {
       "after_filter": 185,
-      "new": 1,
+      "new": 0,
       "raw": 185
     },
     "puzzle-ban": {
@@ -39,17 +39,17 @@
       "raw": 20
     },
     "senkou-kenkyuu-kanshi": {
-      "after_filter": 37,
+      "after_filter": 35,
       "new": 10,
-      "raw": 37
+      "raw": 35
     },
     "uranai": {
       "after_filter": 7,
-      "new": 2,
+      "new": 1,
       "raw": 27
     }
   },
-  "generated_at": "2026-12-05T12:44:48+09:00",
+  "generated_at": "2026-12-06T12:23:53+09:00",
   "ng": 0,
   "ok": 9,
   "problems": [],

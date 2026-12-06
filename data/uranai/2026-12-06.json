@@ -1,0 +1,88 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 7,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 7,
+        "raw": 7
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 20
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 27,
+    "seen_previously": 6
+  },
+  "fetched_at": "2026-12-06T12:23:44+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Mae SI",
+        "Shono A",
+        "Shiota F",
+        "Yasuno T",
+        "Kajiwara M",
+        "Gotoda-Nishimura N",
+        "Arai S",
+        "Sato-Otubo A",
+        "Toyoda T",
+        "Takahashi K",
+        "Nakayama N",
+        "Cowan CA",
+        "Aoi T",
+        "Ogawa S",
+        "McMahon AP",
+        "Yamanaka S",
+        "Osafune K"
+      ],
+      "category": "Nature communications",
+      "date": "2026 Dec 4",
+      "id": "pubmed:43139839",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Author Correction: Monitoring and robust induction of nephrogenic intermediate mesoderm from human pluripotent stem cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139839/"
+    }
+  ],
+  "source": "pubmed+rss"
+}
