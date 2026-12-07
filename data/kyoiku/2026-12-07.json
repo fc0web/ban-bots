@@ -1,0 +1,219 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 12,
+    "newly_added_this_run": 12,
+    "raw_fetched": 30,
+    "seen_previously": 18
+  },
+  "fetched_at": "2026-12-07T12:42:56+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Andrei Okounkov"
+      ],
+      "category": "math.HO",
+      "date": "2026-11-26T20:36:27Z",
+      "id": "http://arxiv.org/abs/2612.06355v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.06355v1",
+      "source": "arxiv",
+      "title": "Unfolding the charts",
+      "url": "https://arxiv.org/abs/2612.06355v1"
+    },
+    {
+      "authors": [
+        "Juan B. Gutiérrez"
+      ],
+      "category": "stat.AP",
+      "date": "2026-11-21T20:39:44Z",
+      "id": "http://arxiv.org/abs/2611.29032v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.29032v2",
+      "source": "arxiv",
+      "title": "Before the Pandemic and Generative AI: Child Poverty, Mathematics Preparation and First-Year College Performance. A Baseline",
+      "url": "https://arxiv.org/abs/2611.29032v2"
+    },
+    {
+      "authors": [
+        "Eling Widyaningtyas, Jenni Rizqi Permata W, Susilo Tri Widodo"
+      ],
+      "category": "Publication",
+      "date": "2026-12-07",
+      "id": "24913971",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Uncovering the Challenges of Learning Pancasila Education on the Topics of Ethnic Diversity and Classroom Rules in Third-Grade Elementary School",
+      "url": "https://zenodo.org/records/24913971"
+    },
+    {
+      "authors": [
+        "Ishmurodova Nilufar Abdusamiyevna",
+        "O. R. Avezov",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-07",
+      "id": "24913800",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ENHANCING STUDENT ENGAGEMENT AND LEARNING OUTCOMES THROUGH PEDAGOGICALLY ALIGNED GAMIFICATION",
+      "url": "https://zenodo.org/records/24913800"
+    },
+    {
+      "authors": [
+        "Lebrun-Grandie, Damien",
+        "Trott, Christian",
+        "Arndt, Daniel",
+        "Arnst, Marteen",
+        "Bludau, Jakob",
+        "Chevalier, Cedric",
+        "Ciesko, Jan",
+        "Clevenger, Conrad",
+        "Ellingwood, Nathan",
+        "Gannay, Paul",
+        "Gayatri, Rahulkumar",
+        "Harvey, Evan",
+        "Ibanez, Dan",
+        "Junghans, Christoph",
+        "Lee, DongHun",
+        "Lee, Seyong",
+        "Liber, Nevin",
+        "Morales, Nicolas",
+        "Morvany, Trevis",
+        "Padioleau, Thomas",
+        "Pearson, Carl",
+        "Prokopenko, Andrey",
+        "Rizzi, Francesco",
+        "Simberg, Mikael",
+        "Skrzyński, Cezary",
+        "Szczepkowicz, Arkadiusz",
+        "Taberner, Adrien",
+        "Tomasetti, Romin",
+        "Turcksin, Bruno",
+        "Zhener, Paul"
+      ],
+      "category": "Software",
+      "date": "2026-12-02",
+      "id": "24913681",
+      "license": "",
+      "source": "zenodo",
+      "title": "Kokkos 5.3.1",
+      "url": "https://zenodo.org/records/24913681"
+    },
+    {
+      "authors": [
+        "Falkner, Leon",
+        "Bhosale, Mahesh"
+      ],
+      "category": "Report",
+      "date": "2026-12-07",
+      "id": "24913645",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Is the 30 Million Word Gap Real? 24 Studies, Only 2 Print Group Means",
+      "url": "https://zenodo.org/records/24913645"
+    },
+    {
+      "authors": [
+        "Kurbanov Sanjar Rajabboyevich",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-07",
+      "id": "24913522",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING CREATIVE SKILLS OF PRIMARY EDUCATION TEACHERS IN THE PROCESS OF IMPROVING THEIR PEDAGOGICAL SKILLS",
+      "url": "https://zenodo.org/records/24913522"
+    },
+    {
+      "authors": [
+        "Qurbonova, Nozimabonu Nurbek qizi",
+        "Odilova, Roziyaxon Shavkatbek qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-07",
+      "id": "24913545",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KASBIY TA'LIM TURLARI VA TIZIMI",
+      "url": "https://zenodo.org/records/24913545"
+    },
+    {
+      "authors": [
+        "Ean Mom",
+        "Hem Vattanak"
+      ],
+      "category": "Poster",
+      "date": "2026-12-07",
+      "id": "24913396",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Poster Tuberculosis (TB)",
+      "url": "https://zenodo.org/records/24913396"
+    },
+    {
+      "authors": [
+        "Maulana Saud, Ilham",
+        "Imam, Ghozali",
+        "R.R. Sri Handayani"
+      ],
+      "category": "Other",
+      "date": "2026-12-07",
+      "id": "24913054",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Supplementary material for: Management Control and Financial Sustainability: Examining the Explanatory Role of Risk Orientation in Private Higher Education",
+      "url": "https://zenodo.org/records/24913054"
+    },
+    {
+      "authors": [
+        "Qadamova, Nafisa Baxrom qizi",
+        "Duschanova, Rohatoy Yo`ldoshevna"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-07",
+      "id": "24913418",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "2-TUR QANDLI DIABETDA JIGAR INSULIN REZISTENTLIGI VA METABOLIK YALLIG'LANISH O'RTASIDAGI BOG'LIQLIKNING PATOGENETIK VA MORFOLOGIK JIHATLARI",
+      "url": "https://zenodo.org/records/24913418"
+    },
+    {
+      "authors": [
+        "Yusupova Sanobar Odil qizi",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-07",
+      "id": "24913373",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "SERVICE-LEARNING AND REFLECTIVE PRACTICE AS MEANS OF PREPARING UNIVERSITY STUDENTS FOR SPIRITUAL AND EDUCATIONAL ACTIVITY: AN ANALYSIS OF INTERNATIONAL EXPERIENCE",
+      "url": "https://zenodo.org/records/24913373"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

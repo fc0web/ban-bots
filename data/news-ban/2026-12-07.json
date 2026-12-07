@@ -1,0 +1,212 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 176,
+    "by_source": {
+      "rss": {
+        "after_filter": 176,
+        "raw": 176
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 176,
+    "seen_previously": 27
+  },
+  "fetched_at": "2026-12-07T12:43:01+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-07T11:02:48+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048416@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "技術専門職(非常勤一般職国家公務員)募集について",
+      "url": "https://www.caa.go.jp/notice/entry/048416/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-07T11:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048414@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "鳥インフルエンザに関する情報(2026年12月7日更新)",
+      "url": "https://www.caa.go.jp/notice/entry/048414/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:48:59+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048415@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "任期付職員(食品衛生基準審査課残留農薬審査官)の募集について",
+      "url": "https://www.caa.go.jp/notice/entry/048415/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:19:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048395@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品...",
+      "url": "https://www.caa.go.jp/notice/entry/048395/"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77846.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第14回自殺総合対策の推進に関する有識者会議資料",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77846.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-harasumentotaisakukan.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（ハラスメント対策官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-harasumentotaisakukan.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakusenmonkan.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（サイバーセキュリティ対策専門官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakusenmonkan.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakushidoukan.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（サイバーセキュリティ対策指導官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakushidoukan.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shinrisitsuchouhosa.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（審理室長補佐）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shinrisitsuchouhosa.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-07T09:30:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77820.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第140回社会保障審議会介護保険部会の資料について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77820.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-07T10:37:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.cao.go.jp/cool_japan/koujunkan/sentei/2026.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "2026年度「コンテンツ地方創生拠点」の公募開始について【１月８日(金)正午締切】",
+      "url": "https://www.cao.go.jp/cool_japan/koujunkan/sentei/2026.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-07T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000530.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "不適正利用対策に関するワーキンググループ（第18回）",
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000530.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-07T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_jinzai_ikusei_r08/dai03kai.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "地方公共団体における人材育成に関する研究会（第3回）",
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_jinzai_ikusei_r08/dai03kai.html"
+    }
+  ],
+  "source": "rss"
+}

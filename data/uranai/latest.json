@@ -1,9 +1,30 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 32,
-  "generated_at": "2026-12-06T12:23:44+09:00",
+  "count": 33,
+  "generated_at": "2026-12-07T12:43:09+09:00",
   "records": [
+    {
+      "authors": [
+        "Wróbel MJ",
+        "Oviedo L",
+        "Roszak P",
+        "Horvat S",
+        "Lumbreras S",
+        "Lewandowski B",
+        "Czerniejewska-Wolska H"
+      ],
+      "category": "Journal of religion and health",
+      "date": "2026 Dec 5",
+      "first_seen_date": "2026-12-07",
+      "id": "pubmed:43142497",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Spiritual and Religious Well-Being in Deaf Patients Rehabilitated With Cochlear Implant Devices: A Study in Poland.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142497/"
+    },
     {
       "authors": [
         "Mae SI",
@@ -623,5 +644,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 32
+  "total_before_cap": 33
 }
