@@ -19,3 +19,4 @@
 {"ban": "manga-anime-ban", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:06+09:00"}
 {"ban": "puzzle-ban", "error": "HTTPError: HTTP Error 429: Unknown Error", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:09+09:00"}
 {"ban": "senkou-kenkyuu-kanshi", "error": "TimeoutError: The read operation timed out", "phrase": "", "source": "arxiv", "time": "2026-12-04T06:42:42+09:00"}
+{"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 18, column 47", "phrase": "", "source": "rss", "time": "2026-12-08T16:49:47+09:00"}

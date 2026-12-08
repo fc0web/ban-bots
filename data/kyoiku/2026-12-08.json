@@ -1,0 +1,188 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 12,
+    "newly_added_this_run": 12,
+    "raw_fetched": 30,
+    "seen_previously": 18
+  },
+  "fetched_at": "2026-12-08T16:49:34+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Masahito Hayashi"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-05T15:57:58Z",
+      "id": "http://arxiv.org/abs/2612.08997v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.08997v1",
+      "source": "arxiv",
+      "title": "Readability of Mathematics Papers Written with AI Assistance",
+      "url": "https://arxiv.org/abs/2612.08997v1"
+    },
+    {
+      "authors": [
+        "Ashish K Srivastava"
+      ],
+      "category": "math.HO",
+      "date": "2026-11-28T05:57:37Z",
+      "id": "http://arxiv.org/abs/2611.38554v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2611.38554v2",
+      "source": "arxiv",
+      "title": "Truth, Beauty, and the Machine: Why Mathematicians Will Not Become Irrelevant",
+      "url": "https://arxiv.org/abs/2611.38554v2"
+    },
+    {
+      "authors": [
+        "Alfred, Sharon"
+      ],
+      "category": "Thesis",
+      "date": "2026-05-10",
+      "id": "24967059",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Die Bedeutung der Familie bei der Entstehung und Bewältigung von Lernschwierigkeiten. Eine systematische Untersuchung familiärer Bedingungen und heilpädagogischer Unterstützungsmöglichkeiten im familiären Kontext",
+      "url": "https://zenodo.org/records/24967059"
+    },
+    {
+      "authors": [
+        "Karomat Otaboevna Matnazarova",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24967169",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING STUDENTS' CREATIVE SKILLS THROUGH INDEPENDENT LEARNING",
+      "url": "https://zenodo.org/records/24967169"
+    },
+    {
+      "authors": [
+        "Qarshiboyeva Dildora Anvar qizi",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24967092",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "STEAM YONDASHUVI — O'QUVCHILARNI KASBGA YO'NALTIRISHNING ZAMONAVIY PEDAGOGIK IMKONIYATI",
+      "url": "https://zenodo.org/records/24967092"
+    },
+    {
+      "authors": [
+        "Krebs, Anya",
+        "Schmid, Leandra"
+      ],
+      "category": "Thesis",
+      "date": "2026-07-05",
+      "id": "24966782",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Autismus aus weiblichen Innenperspektiven. Eine qualitative Rekonstruktion autobiografischer Erfahrungs- und Deutungsmuster in sozialen Medien und ihre Implikationen für eine geschlechtersensible schulische Heilpädagogik",
+      "url": "https://zenodo.org/records/24966782"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-08",
+      "id": "24966951",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Evolution Hamiltonian, Two-Clock Quantum Bridge, and the Singularity of Infinity with Zero Error: Material Proper Time, Body–Vacuum Energy Records, and Coherent Reversal Across All Time",
+      "url": "https://zenodo.org/records/24966951"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-08",
+      "id": "24966930",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Empirical Euclidean matchings between separated squares do not converge to a transport map",
+      "url": "https://zenodo.org/records/24966930"
+    },
+    {
+      "authors": [
+        "Savriddinova Sitora O'ktam qizi",
+        "Xojiyeva Gulchexra Bahodir qizi",
+        "Choriyeva Shaxnoza Yo'ldosh qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24966884",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ZAMONAVIY PEDAGOGIKADA INTERFAOL O'QITISH METODLARINING O'RNI",
+      "url": "https://zenodo.org/records/24966884"
+    },
+    {
+      "authors": [
+        "Axatova Zulfiya Davron qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24966869",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "6–7 YOŞLI BOLALARDA IJODIY VA TANQIDIY TAFAKKURNI KOMMUNIKATIV FAOLIYAT VOSITASIDA RIVOJLANTIRIŞNING PEDAGOGIK IMKONIYATLARI",
+      "url": "https://zenodo.org/records/24966869"
+    },
+    {
+      "authors": [
+        "Qurashov Jayxun Shodmon o'g'li",
+        "Olloqulova Farzona Umidellayevna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24966681",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE CONTENT OF DEVELOPING SELF-REGULATION SKILLS IN PRIMARY SCHOOL STUDENTS",
+      "url": "https://zenodo.org/records/24966681"
+    },
+    {
+      "authors": [
+        "Yusufaliyeva Gulnora Abduraxmonovna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24966728",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEXNOLOGIYA TA'LIMI DARSLARI ORQALI BO'LAJAK BOSHLANG'ICH SINF O'QITUVCHILARINING KRITIK FIKRLASHINI RIVOJLANTIRISH",
+      "url": "https://zenodo.org/records/24966728"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

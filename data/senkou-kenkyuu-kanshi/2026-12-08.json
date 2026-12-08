@@ -1,0 +1,504 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 37,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 7,
+        "raw": 7
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 30,
+    "newly_added_this_run": 30,
+    "raw_fetched": 37,
+    "seen_previously": 7
+  },
+  "fetched_at": "2026-12-08T16:49:44+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Eduardo Skapinakis"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-07T17:39:39Z",
+      "id": "http://arxiv.org/abs/2612.11558v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11558v1",
+      "source": "arxiv",
+      "title": "The monotone polynomial-time hierarchy",
+      "url": "https://arxiv.org/abs/2612.11558v1"
+    },
+    {
+      "authors": [
+        "Likun Cai",
+        "Jun Chen",
+        "Ashish Khisti"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T16:58:37Z",
+      "id": "http://arxiv.org/abs/2612.11482v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11482v1",
+      "source": "arxiv",
+      "title": "Perception-Aware Structured Coding for Gaussian Source with Limited Common Randomness",
+      "url": "https://arxiv.org/abs/2612.11482v1"
+    },
+    {
+      "authors": [
+        "Reuven Hodges",
+        "Hanzhang Yin"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-07T16:44:40Z",
+      "id": "http://arxiv.org/abs/2612.11453v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11453v1",
+      "source": "arxiv",
+      "title": "A Schubert Sandwich: $\\#\\mathrm P$-Hardness and Conditional Completeness",
+      "url": "https://arxiv.org/abs/2612.11453v1"
+    },
+    {
+      "authors": [
+        "Fabian Egidy",
+        "Christian Glaßer",
+        "Linus Pleyer"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-07T16:42:51Z",
+      "id": "http://arxiv.org/abs/2612.11447v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11447v1",
+      "source": "arxiv",
+      "title": "Relativization Barrier for the Q versus Q' Question, whether the P-Separability of all Disjoint coNP Pairs implies TFNP=FP",
+      "url": "https://arxiv.org/abs/2612.11447v1"
+    },
+    {
+      "authors": [
+        "Chao Tian"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T16:38:36Z",
+      "id": "http://arxiv.org/abs/2612.11440v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11440v1",
+      "source": "arxiv",
+      "title": "Nested Lattice Coding for Gaussian Rate--Distortion--Perception with Limited Common Randomness",
+      "url": "https://arxiv.org/abs/2612.11440v1"
+    },
+    {
+      "authors": [
+        "Angela Wroblewski",
+        "Leopold Bertholet",
+        "Connor Davis",
+        "Hanah Goetz",
+        "Chloe Makdad",
+        "Carilyn Rumrill",
+        "Stephen Mackes",
+        "Daniel Chew",
+        "Matthew Robinson"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T16:25:58Z",
+      "id": "http://arxiv.org/abs/2612.11412v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11412v1",
+      "source": "arxiv",
+      "title": "Bombe Codes: Generalized Polar Codes Over $\\mathbb{Z}/r\\mathbb{Z}$",
+      "url": "https://arxiv.org/abs/2612.11412v1"
+    },
+    {
+      "authors": [
+        "Andriy Enttsel",
+        "Vincent Corlay"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T16:04:22Z",
+      "id": "http://arxiv.org/abs/2612.11365v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11365v1",
+      "source": "arxiv",
+      "title": "Model-Aware Rate-Distortion Benchmarks and Operating-Point Information Requirements for Task-Oriented Source Coding",
+      "url": "https://arxiv.org/abs/2612.11365v1"
+    },
+    {
+      "authors": [
+        "Zixuan Ye",
+        "Xuda Ye"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-07T15:57:54Z",
+      "id": "http://arxiv.org/abs/2612.11356v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11356v1",
+      "source": "arxiv",
+      "title": "Deterministic Enumeration of Primes in Linear Bit Time on Multitape Turing Machines",
+      "url": "https://arxiv.org/abs/2612.11356v1"
+    },
+    {
+      "authors": [
+        "Kitty Meeks"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-07T15:51:00Z",
+      "id": "http://arxiv.org/abs/2612.11340v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11340v1",
+      "source": "arxiv",
+      "title": "Techniques for taming temporal graphs",
+      "url": "https://arxiv.org/abs/2612.11340v1"
+    },
+    {
+      "authors": [
+        "Junmin An",
+        "Jon-Lark Kim",
+        "Hongwei Liu",
+        "Jinquan Luo"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T15:43:49Z",
+      "id": "http://arxiv.org/abs/2612.11326v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11326v1",
+      "source": "arxiv",
+      "title": "Minimal factorization of symmetric matrices over finite chain rings",
+      "url": "https://arxiv.org/abs/2612.11326v1"
+    },
+    {
+      "authors": [
+        "Max A. Deppert",
+        "David Fischer",
+        "Corinna Mathwieser",
+        "José Verschae"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-07T15:41:20Z",
+      "id": "http://arxiv.org/abs/2612.11324v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11324v1",
+      "source": "arxiv",
+      "title": "An Exponential Lower Bound on the Migration Factor for Online Makespan Scheduling",
+      "url": "https://arxiv.org/abs/2612.11324v1"
+    },
+    {
+      "authors": [
+        "Arpon Basu",
+        "Max Hopkins"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-07T15:27:12Z",
+      "id": "http://arxiv.org/abs/2612.11299v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11299v1",
+      "source": "arxiv",
+      "title": "Counting and Concentration on Pseudorandom Hypergraphs",
+      "url": "https://arxiv.org/abs/2612.11299v1"
+    },
+    {
+      "authors": [
+        "Frank Kammer",
+        "Johannes Meintrup"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-07T14:59:33Z",
+      "id": "http://arxiv.org/abs/2612.11241v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11241v1",
+      "source": "arxiv",
+      "title": "Buying Time in Temporal Graphs",
+      "url": "https://arxiv.org/abs/2612.11241v1"
+    },
+    {
+      "authors": [
+        "Bruno Cavalar",
+        "Boyang Chen",
+        "Matthew Gray",
+        "Zhengfeng Ji"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-07T14:19:59Z",
+      "id": "http://arxiv.org/abs/2612.11168v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11168v1",
+      "source": "arxiv",
+      "title": "The complexity of classical shadows and minimal quantum cryptography",
+      "url": "https://arxiv.org/abs/2612.11168v1"
+    },
+    {
+      "authors": [
+        "Onur Günlü",
+        "Matthieu Bloch"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T13:56:58Z",
+      "id": "http://arxiv.org/abs/2612.11132v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11132v1",
+      "source": "arxiv",
+      "title": "Selected-Sequence Simulation",
+      "url": "https://arxiv.org/abs/2612.11132v1"
+    },
+    {
+      "authors": [
+        "Congcong Zheng",
+        "Kun Wang",
+        "Xutao Yu",
+        "Zaichen Zhang"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-07T13:48:11Z",
+      "id": "http://arxiv.org/abs/2612.11096v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11096v1",
+      "source": "arxiv",
+      "title": "Quantum Memory Advantage for Nonadaptive Unitary Tomography",
+      "url": "https://arxiv.org/abs/2612.11096v1"
+    },
+    {
+      "authors": [
+        "Chan Shue Long"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-07T13:47:25Z",
+      "id": "http://arxiv.org/abs/2612.11089v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11089v1",
+      "source": "arxiv",
+      "title": "declarativeNetRequest is Turing-complete",
+      "url": "https://arxiv.org/abs/2612.11089v1"
+    },
+    {
+      "authors": [
+        "Carlos Galindo",
+        "Fernando Hernando",
+        "Raúl Sastriques-Guardiola"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-07T13:35:22Z",
+      "id": "http://arxiv.org/abs/2612.11065v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11065v1",
+      "source": "arxiv",
+      "title": "Steane-Like Enlargements Without Self-Orthogonality Via The Symplectic Product",
+      "url": "https://arxiv.org/abs/2612.11065v1"
+    },
+    {
+      "authors": [
+        "Anahí Gajardo",
+        "Ville Salo"
+      ],
+      "category": "math.DS",
+      "date": "2026-12-07T13:34:20Z",
+      "id": "http://arxiv.org/abs/2612.11063v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11063v1",
+      "source": "arxiv",
+      "title": "Time-symmetry is undecidable for one-dimensional cellular automata",
+      "url": "https://arxiv.org/abs/2612.11063v1"
+    },
+    {
+      "authors": [
+        "Lin Zhang",
+        "Mengxin Lai"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-07T13:07:02Z",
+      "id": "http://arxiv.org/abs/2612.11014v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11014v1",
+      "source": "arxiv",
+      "title": "Entropy Inequalities and Saturations",
+      "url": "https://arxiv.org/abs/2612.11014v1"
+    },
+    {
+      "authors": [
+        "Ochilova Mohina Rahmatjonovna, Zubaydova Nilufar Ne'matullayeva",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24967142",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "LINGUOCULTURAL AND PRAGMATIC FEATURES OF INTERNET MEMES IN THE ENGLISH LANGUAGE",
+      "url": "https://zenodo.org/records/24967142"
+    },
+    {
+      "authors": [
+        "Best, Stefan"
+      ],
+      "category": "Publication",
+      "date": "2026-12-08",
+      "id": "24967103",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Forensic Assessment of the RFNC-VNIIEF Sarov Explosion",
+      "url": "https://zenodo.org/records/24967103"
+    },
+    {
+      "authors": [
+        "Zhougeng Xu",
+        "hoptop",
+        "Cursor Agent",
+        "jarxunlai",
+        "Emberwhirl",
+        "Yu-Qiao-sjtu",
+        "Dinghow",
+        "Codex",
+        "Gaoyuan",
+        "XiaoChen",
+        "Johnny Chen",
+        "Arag Agrawal",
+        "Chris Lou",
+        "Peng",
+        "wsx",
+        "Zac-lzh",
+        "Mingjia Liu",
+        "George Pickett"
+      ],
+      "category": "Software",
+      "date": "2026-12-08",
+      "id": "24967200",
+      "license": "apgl-v3",
+      "source": "zenodo",
+      "title": "xuzhougeng/wisp-science: v1.28.0: Smoother Desktop UI · UI 体验优化",
+      "url": "https://zenodo.org/records/24967200"
+    },
+    {
+      "authors": [
+        "Cary, Alexandra"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-08",
+      "id": "24966919",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Conduct of Action: Carrying a Decision Through Changing Conditions",
+      "url": "https://zenodo.org/records/24966919"
+    },
+    {
+      "authors": [
+        "Zhao, guangqian"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-08",
+      "id": "24967109",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Finite-Chain Norms and Tail Exponents of Braided Central Limit Laws",
+      "url": "https://zenodo.org/records/24967109"
+    },
+    {
+      "authors": [
+        "Qarshiboyeva Dildora Anvar qizi",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-08",
+      "id": "24967092",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "STEAM YONDASHUVI — O'QUVCHILARNI KASBGA YO'NALTIRISHNING ZAMONAVIY PEDAGOGIK IMKONIYATI",
+      "url": "https://zenodo.org/records/24967092"
+    },
+    {
+      "authors": [
+        "Berdiyeva, Zebo Uralovna",
+        "Toshtemirova, Ozoda",
+        "Mamarejabova, Hilola"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-08",
+      "id": "24967119",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TIL VA TIBBIYOT INTEGRATSIYASI: SHIFOKOR VA BEMOR MULOQOTIDA TIL MADANIYATINING O'RNI",
+      "url": "https://zenodo.org/records/24967119"
+    },
+    {
+      "authors": [
+        "Ummah, Sofwatul",
+        "Supriyono, Supriyono",
+        "Aziz, Okta Qomaruddin"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "id": "24967026",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Financial table-to-text summarization of East Java government spreadsheets",
+      "url": "https://zenodo.org/records/24967026"
+    },
+    {
+      "authors": [
+        "Ataxanov, Atabek",
+        "Ruzmetova, Sayyoraxon Timurxanovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-08",
+      "id": "24967102",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ISHLAB CHIQARISH OPERATORLARINING EKSTREMAL VA FAVQULODDA VAZIYATLARDAGI EMOTSIONAL TURG'UNLIGI",
+      "url": "https://zenodo.org/records/24967102"
+    },
+    {
+      "authors": [
+        "Ayomide John Fajoye,",
+        "Juliet Ifedayo Ogunbode,",
+        "Maranatha Morenike Olanrewaju,",
+        "Felix Olajide Talabi,",
+        "Faith Tomisin Olabunmi,",
+        "Mercy Ayobami Olaleye,",
+        "Ezeakolam Amarachi Agatha,",
+        "Josephine Omotekoba Ufuoma,",
+        "Temiloluwa Oluwakemi Ibidunmoye,",
+        "Adelowo Adeyemi Adegoke"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-08",
+      "id": "24966489",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Influence of Celebrity Endorsement on Consumer Buying Behaviour in Osun State",
+      "url": "https://zenodo.org/records/24966489"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

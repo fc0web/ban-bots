@@ -1,12 +1,12 @@
 {
-  "alert": false,
-  "alert_count": 0,
-  "color": "green",
+  "alert": true,
+  "alert_count": 1,
+  "color": "red",
   "counts": {
     "fx-ban": {
       "after_filter": 4,
       "new": 0,
-      "raw": 93
+      "raw": 90
     },
     "game-ban": {
       "after_filter": 2,
@@ -14,9 +14,9 @@
       "raw": 15
     },
     "kokoku-ban": {
-      "after_filter": 1,
+      "after_filter": 0,
       "new": 0,
-      "raw": 176
+      "raw": 179
     },
     "kyoiku": {
       "after_filter": 30,
@@ -29,9 +29,9 @@
       "raw": 25
     },
     "news-ban": {
-      "after_filter": 176,
-      "new": 13,
-      "raw": 176
+      "after_filter": 179,
+      "new": 22,
+      "raw": 179
     },
     "puzzle-ban": {
       "after_filter": 4,
@@ -40,19 +40,27 @@
     },
     "senkou-kenkyuu-kanshi": {
       "after_filter": 37,
-      "new": 32,
+      "new": 30,
       "raw": 37
     },
     "uranai": {
       "after_filter": 7,
-      "new": 1,
-      "raw": 27
+      "new": 0,
+      "raw": 7
     }
   },
-  "generated_at": "2026-12-07T12:43:20+09:00",
-  "ng": 0,
-  "ok": 9,
-  "problems": [],
+  "generated_at": "2026-12-08T16:49:56+09:00",
+  "ng": 1,
+  "ok": 8,
+  "problems": [
+    {
+      "ban": "uranai",
+      "checked_at": "2026-12-08T16:49:47+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (rss:RuntimeError:https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 18, column 47)",
+      "status": "ng"
+    }
+  ],
   "problems_truncated": 0,
   "ran_today": 9,
   "stale": 0,
