@@ -2,8 +2,193 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-08T16:49:34+09:00",
+  "generated_at": "2026-12-09T15:57:28+09:00",
   "records": [
+    {
+      "authors": [
+        "Aravind Asok",
+        "Adrien Dubouloz",
+        "Matthias Wendt",
+        "Thor Wittich"
+      ],
+      "category": "math.AG",
+      "date": "2026-12-08T17:02:04Z",
+      "first_seen_date": "2026-12-09",
+      "id": "http://arxiv.org/abs/2612.13509v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13509v1",
+      "source": "arxiv",
+      "title": "On biregular cancellation: reconsidering the theorem economy",
+      "url": "https://arxiv.org/abs/2612.13509v1"
+    },
+    {
+      "authors": [
+        "Érika Roldán"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-08T10:50:41Z",
+      "first_seen_date": "2026-12-09",
+      "id": "http://arxiv.org/abs/2612.12915v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.12915v1",
+      "source": "arxiv",
+      "title": "The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds",
+      "url": "https://arxiv.org/abs/2612.12915v1"
+    },
+    {
+      "authors": [
+        "Fouad Zinoun"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-04T17:10:14Z",
+      "first_seen_date": "2026-12-09",
+      "id": "http://arxiv.org/abs/2612.11862v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11862v1",
+      "source": "arxiv",
+      "title": "100 years of Lotka-Volterra, van der Pol and... Metropolis!",
+      "url": "https://arxiv.org/abs/2612.11862v1"
+    },
+    {
+      "authors": [
+        "Sivaprasad, Kollati",
+        "Archana, R. A.",
+        "Muni, T. Vijay",
+        "Sankaram, Ramoju Bheema",
+        "Sarma, S. Subramanya",
+        "Stephen, D. Silas",
+        "Anilkumar, K. B.",
+        "Suriyakrishnaan, K."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-09",
+      "id": "24996381",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction",
+      "url": "https://zenodo.org/records/24996381"
+    },
+    {
+      "authors": [
+        "Nozima Akramova"
+      ],
+      "category": "Journal article",
+      "date": "2026-03-17",
+      "first_seen_date": "2026-12-09",
+      "id": "24997773",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CRITERIA AND INDICATORS FOR EVALUATING EDUCATIONAL SERVICE QUALITY IN MEDICAL HIGHER EDUCATION UNDER DIGITAL TRANSFORMATION",
+      "url": "https://zenodo.org/records/24997773"
+    },
+    {
+      "authors": [
+        "Pradhan, Sean",
+        "Yoon, Juha"
+      ],
+      "category": "Poster",
+      "date": "2026-11",
+      "first_seen_date": "2026-12-09",
+      "id": "24997612",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Integrating artificial intelligence into higher education curricula: Practical use cases in sport management",
+      "url": "https://zenodo.org/records/24997612"
+    },
+    {
+      "authors": [
+        "NWABUKO, Gloria Ehiaghe",
+        "Dagogo, LongJohn Alu"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "first_seen_date": "2026-12-09",
+      "id": "24997346",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Artificial Intelligence in Nigerian Higher Education: Prospects, Ethical Concerns and Implications for Educational Management",
+      "url": "https://zenodo.org/records/24997346"
+    },
+    {
+      "authors": [
+        "Mark Gerard D. Cristobal,",
+        "Nelita F. Belena, Phd.,"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "first_seen_date": "2026-12-09",
+      "id": "24997051",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Teacher's Classroom Strategies and the Behavioral Functioning of Mainstreamed Learners with Special Needs Education Needs: A Correlational Study",
+      "url": "https://zenodo.org/records/24997051"
+    },
+    {
+      "authors": [
+        "Eshchanova Dilzoda Rustamovna"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-09",
+      "first_seen_date": "2026-12-09",
+      "id": "24997242",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "D. I. MENDELEYEV DAVRIY SISTEMASIDA III–V GURUH KIMYOVIY ELEMENTLARINI FANLARARO INTEGRATSIYA ASOSIDA O'QITISHNING BESH KOMPONENTLI INNOVATSION MODELI VA UNING O'QUVCHILARDA KIMYOVIY TAFAKKURNI RIVOJLANTIRISHDAGI SAMARADORLIGI",
+      "url": "https://zenodo.org/records/24997242"
+    },
+    {
+      "authors": [
+        "Zhou, Xuekangping"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "first_seen_date": "2026-12-09",
+      "id": "24996471",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FOUNDATIONS OF p-ADIC QUANTUM MECHANICS AND THE ULTRAMETRIC HARMONIC OSCILLATOR",
+      "url": "https://zenodo.org/records/24996471"
+    },
+    {
+      "authors": [
+        "Srivastava, Poonam"
+      ],
+      "category": "Dataset",
+      "date": "2026-08-02",
+      "first_seen_date": "2026-12-09",
+      "id": "24996551",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Personalized Learning through AI and Analytics: The Emerging Landscape in Indian Higher Education",
+      "url": "https://zenodo.org/records/24996551"
+    },
+    {
+      "authors": [
+        "Srija Chakraborty"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "first_seen_date": "2026-12-09",
+      "id": "24996791",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Dilapidation of Traditional Social Institutions in Contemporary Indian Society: A Critical Sociological Examination of Continuity, Change and Cultural Disintegration",
+      "url": "https://zenodo.org/records/24996791"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "first_seen_date": "2026-12-09",
+      "id": "24996597",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Strict inequalities between connection probabilities of nearby vertices in planar bond percolation",
+      "url": "https://zenodo.org/records/24996597"
+    },
     {
       "authors": [
         "Masahito Hayashi"
@@ -552,189 +737,7 @@
       "source": "zenodo",
       "title": "A Sino-U.S. Dual-Degree Collaboration: Students' Perspectives and Experiences",
       "url": "https://zenodo.org/records/24852406"
-    },
-    {
-      "authors": [
-        "Purnamasari, Dian Neipa",
-        "Tahir, Muhlis",
-        "Pratama, Muhhammad Iyan Putra"
-      ],
-      "category": "Software",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24851400",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Reproducibility Package for Precision-Controlled Sequential Monte Carlo Estimation of Route-Failure Probability in Finite Wireless Sensor Networks",
-      "url": "https://zenodo.org/records/24851400"
-    },
-    {
-      "authors": [
-        "Yoonsu Lee"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24851445",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
-      "url": "https://zenodo.org/records/24851445"
-    },
-    {
-      "authors": [
-        "Cai, Chengen",
-        "Liao, Fangling",
-        "Chen, Jie",
-        "Liu, Deyi",
-        "Li, Ling",
-        "Peng, Yan",
-        "Ren, Suxia",
-        "Huang, Zengyi"
-      ],
-      "category": "Software",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24852078",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Reproducible Code and Processed Data Archive: Asymmetric Computational Triage of Missense VUS Across Polycystic Kidney Disease and 60 Autosomal ClinGen VCEP Genes",
-      "url": "https://zenodo.org/records/24852078"
-    },
-    {
-      "authors": [
-        "Yuan, Mingjing"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24852309",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Universal Self-Reference: An Axiomatic Metatheory",
-      "url": "https://zenodo.org/records/24852309"
-    },
-    {
-      "authors": [
-        "Matta, David (Daoud)"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24852288",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Known Without a Knower: AI and the Two Methods of Reason After the Human Monopoly",
-      "url": "https://zenodo.org/records/24852288"
-    },
-    {
-      "authors": [
-        "STORM, JEREMY"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24852188",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "4-Dimensional Spacetime, Its Coupled Coinvariant Quantum Dynamics, Spectral Planes, and Unitary Continuum",
-      "url": "https://zenodo.org/records/24852188"
-    },
-    {
-      "authors": [
-        "HAMZAH, SEYED RASOUL"
-      ],
-      "category": "Publication",
-      "date": "2026-12-05",
-      "first_seen_date": "2026-12-05",
-      "id": "24852057",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "New Conjectures in Postmodern Mathematics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.(1).",
-      "url": "https://zenodo.org/records/24852057"
-    },
-    {
-      "authors": [
-        "Shukhratjon SHAKIROV,",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-03",
-      "first_seen_date": "2026-12-04",
-      "id": "24800627",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "MILITARY RITUALS AS AN IMPORTANT FACTOR IN THE DEVELOPMENT OF A SERVICE MEMBER'S PERSONALITY",
-      "url": "https://zenodo.org/records/24800627"
-    },
-    {
-      "authors": [
-        "Picione, John"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-03",
-      "first_seen_date": "2026-12-04",
-      "id": "24799060",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Raw ORCA outputs for: Curved arrows, computed: intrinsic bond orbitals tracked along reaction paths for teaching organic mechanisms",
-      "url": "https://zenodo.org/records/24799060"
-    },
-    {
-      "authors": [
-        "He, Zixuan"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-03",
-      "first_seen_date": "2026-12-04",
-      "id": "24799325",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Rényi Extremality of the Weyl Mean Channel in Small Prime Dimensions",
-      "url": "https://zenodo.org/records/24799325"
-    },
-    {
-      "authors": [
-        "NAJARRO SALAZAR, ARIANA BEATRIZ",
-        "Casasola, Grethel",
-        "Ortiz Adrianzén, Joshua",
-        "Quispe Navarro, Samira"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-03",
-      "first_seen_date": "2026-12-04",
-      "id": "24798172",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Influence of Digital Competencies on Autonomous Learning among University Students at an Institution in Lima, 2026",
-      "url": "https://zenodo.org/records/24798172"
-    },
-    {
-      "authors": [
-        "Picione, John"
-      ],
-      "category": "Software",
-      "date": "2026-12-03",
-      "first_seen_date": "2026-12-04",
-      "id": "24798890",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Computed Mechanism Animations",
-      "url": "https://zenodo.org/records/24798890"
-    },
-    {
-      "authors": [
-        "AHAMAD, JARRAR"
-      ],
-      "category": "Journal article",
-      "date": "2026-08-07",
-      "first_seen_date": "2026-12-04",
-      "id": "24798374",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Re-imagining Digital Citizenship in Indian Higher Education From the Perspective of NEP 2020",
-      "url": "https://zenodo.org/records/24798374"
     }
   ],
-  "total_before_cap": 330
+  "total_before_cap": 343
 }

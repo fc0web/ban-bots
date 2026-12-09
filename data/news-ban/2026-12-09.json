@@ -1,0 +1,254 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 171,
+    "by_source": {
+      "rss": {
+        "after_filter": 171,
+        "raw": 171
+      }
+    },
+    "new_today": 16,
+    "newly_added_this_run": 16,
+    "raw_fetched": 171,
+    "seen_previously": 14
+  },
+  "fetched_at": "2026-12-09T15:57:34+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-09T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77940.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第24回匿名介護情報等の提供に関する専門委員会",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77940.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-09T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77896.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77896.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-09T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77886.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第141社会保障審議会介護保険部会の開催について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77886.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-09T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77815.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第279回社会保障審議会介護給付費分科会（Web会議）を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77815.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-09T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77744.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度地域雇用活性化推進事業経験交流会を開催しました。",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77744.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-09T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77889.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第217回労働政策審議会労働条件分科会（資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77889.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-08T20:37:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77937.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第６回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77937.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-08T17:40:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_77881.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第65回社会保障審議会生活保護基準部会 資料",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77881.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-09T15:08:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.cao.go.jp/consumer/iinkai/2026/503/shiryou/index.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第503回消費者委員会本会議【12月8日開催】",
+      "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/shiryou/index.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-09T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000606.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "情報通信審議会 情報通信政策部会 放送政策委員会（第7回）",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000606.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-09T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001033.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "電気通信事業報告規則の一部を改正する省令案に対する意見募集",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001033.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-09T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei05_02000258.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "「第11回JET地域国際化塾」の開催",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei05_02000258.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-09T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01tsushin07_02000009.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "太平洋島嶼国向けデジタルインフラ研修の開催結果",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01tsushin07_02000009.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-09T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000289.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "電気通信紛争処理委員会（第266回）",
+      "url": "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000289.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-09T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denki_tsusin/02tsushin04_04000272.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "情報通信審議会 情報通信技術分科会 ITU部会 電気通信システム委員会（第23回） 会議資料",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denki_tsusin/02tsushin04_04000272.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-08T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00988.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年度地方財政審議会（12月4日）議事要旨",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00988.html"
+    }
+  ],
+  "source": "rss"
+}

@@ -1,0 +1,206 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
+  },
+  "fetched_at": "2026-12-09T15:57:28+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Aravind Asok",
+        "Adrien Dubouloz",
+        "Matthias Wendt",
+        "Thor Wittich"
+      ],
+      "category": "math.AG",
+      "date": "2026-12-08T17:02:04Z",
+      "id": "http://arxiv.org/abs/2612.13509v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13509v1",
+      "source": "arxiv",
+      "title": "On biregular cancellation: reconsidering the theorem economy",
+      "url": "https://arxiv.org/abs/2612.13509v1"
+    },
+    {
+      "authors": [
+        "Érika Roldán"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-08T10:50:41Z",
+      "id": "http://arxiv.org/abs/2612.12915v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.12915v1",
+      "source": "arxiv",
+      "title": "The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds",
+      "url": "https://arxiv.org/abs/2612.12915v1"
+    },
+    {
+      "authors": [
+        "Fouad Zinoun"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-04T17:10:14Z",
+      "id": "http://arxiv.org/abs/2612.11862v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11862v1",
+      "source": "arxiv",
+      "title": "100 years of Lotka-Volterra, van der Pol and... Metropolis!",
+      "url": "https://arxiv.org/abs/2612.11862v1"
+    },
+    {
+      "authors": [
+        "Sivaprasad, Kollati",
+        "Archana, R. A.",
+        "Muni, T. Vijay",
+        "Sankaram, Ramoju Bheema",
+        "Sarma, S. Subramanya",
+        "Stephen, D. Silas",
+        "Anilkumar, K. B.",
+        "Suriyakrishnaan, K."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "id": "24996381",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction",
+      "url": "https://zenodo.org/records/24996381"
+    },
+    {
+      "authors": [
+        "Nozima Akramova"
+      ],
+      "category": "Journal article",
+      "date": "2026-03-17",
+      "id": "24997773",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CRITERIA AND INDICATORS FOR EVALUATING EDUCATIONAL SERVICE QUALITY IN MEDICAL HIGHER EDUCATION UNDER DIGITAL TRANSFORMATION",
+      "url": "https://zenodo.org/records/24997773"
+    },
+    {
+      "authors": [
+        "Pradhan, Sean",
+        "Yoon, Juha"
+      ],
+      "category": "Poster",
+      "date": "2026-11",
+      "id": "24997612",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Integrating artificial intelligence into higher education curricula: Practical use cases in sport management",
+      "url": "https://zenodo.org/records/24997612"
+    },
+    {
+      "authors": [
+        "NWABUKO, Gloria Ehiaghe",
+        "Dagogo, LongJohn Alu"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "id": "24997346",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Artificial Intelligence in Nigerian Higher Education: Prospects, Ethical Concerns and Implications for Educational Management",
+      "url": "https://zenodo.org/records/24997346"
+    },
+    {
+      "authors": [
+        "Mark Gerard D. Cristobal,",
+        "Nelita F. Belena, Phd.,"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "id": "24997051",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Teacher's Classroom Strategies and the Behavioral Functioning of Mainstreamed Learners with Special Needs Education Needs: A Correlational Study",
+      "url": "https://zenodo.org/records/24997051"
+    },
+    {
+      "authors": [
+        "Eshchanova Dilzoda Rustamovna"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-09",
+      "id": "24997242",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "D. I. MENDELEYEV DAVRIY SISTEMASIDA III–V GURUH KIMYOVIY ELEMENTLARINI FANLARARO INTEGRATSIYA ASOSIDA O'QITISHNING BESH KOMPONENTLI INNOVATSION MODELI VA UNING O'QUVCHILARDA KIMYOVIY TAFAKKURNI RIVOJLANTIRISHDAGI SAMARADORLIGI",
+      "url": "https://zenodo.org/records/24997242"
+    },
+    {
+      "authors": [
+        "Zhou, Xuekangping"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "id": "24996471",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FOUNDATIONS OF p-ADIC QUANTUM MECHANICS AND THE ULTRAMETRIC HARMONIC OSCILLATOR",
+      "url": "https://zenodo.org/records/24996471"
+    },
+    {
+      "authors": [
+        "Srivastava, Poonam"
+      ],
+      "category": "Dataset",
+      "date": "2026-08-02",
+      "id": "24996551",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Personalized Learning through AI and Analytics: The Emerging Landscape in Indian Higher Education",
+      "url": "https://zenodo.org/records/24996551"
+    },
+    {
+      "authors": [
+        "Srija Chakraborty"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "id": "24996791",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Dilapidation of Traditional Social Institutions in Contemporary Indian Society: A Critical Sociological Examination of Continuity, Change and Cultural Disintegration",
+      "url": "https://zenodo.org/records/24996791"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "id": "24996597",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Strict inequalities between connection probabilities of nearby vertices in planar bond percolation",
+      "url": "https://zenodo.org/records/24996597"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

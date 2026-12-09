@@ -1,0 +1,556 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 43,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 13,
+        "raw": 13
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 36,
+    "newly_added_this_run": 36,
+    "raw_fetched": 43,
+    "seen_previously": 7
+  },
+  "fetched_at": "2026-12-09T15:57:40+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Yoji Uchiyama",
+        "Kenta Kasai"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-08T18:45:48Z",
+      "id": "http://arxiv.org/abs/2612.13664v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13664v1",
+      "source": "arxiv",
+      "title": "A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes",
+      "url": "https://arxiv.org/abs/2612.13664v1"
+    },
+    {
+      "authors": [
+        "Shu Chi"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-08T18:25:52Z",
+      "id": "http://arxiv.org/abs/2612.13640v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13640v1",
+      "source": "arxiv",
+      "title": "Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables",
+      "url": "https://arxiv.org/abs/2612.13640v1"
+    },
+    {
+      "authors": [
+        "Manjeet Singh"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-08T18:14:05Z",
+      "id": "http://arxiv.org/abs/2612.13627v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13627v1",
+      "source": "arxiv",
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "url": "https://arxiv.org/abs/2612.13627v1"
+    },
+    {
+      "authors": [
+        "Lucas Gretta",
+        "Malvika Raj Joshi"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-08T17:44:54Z",
+      "id": "http://arxiv.org/abs/2612.13584v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13584v1",
+      "source": "arxiv",
+      "title": "The Source of the Power and Limitations of QAC$^0$",
+      "url": "https://arxiv.org/abs/2612.13584v1"
+    },
+    {
+      "authors": [
+        "Noor Athamnah",
+        "Prahladh Harsha",
+        "Sanjeev Khanna",
+        "Aaron Putterman",
+        "Ashutosh Shankar",
+        "Madhu Sudan"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-08T17:27:15Z",
+      "id": "http://arxiv.org/abs/2612.13557v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13557v1",
+      "source": "arxiv",
+      "title": "Expander Extraction and Local Testing of Interleaved Codes",
+      "url": "https://arxiv.org/abs/2612.13557v1"
+    },
+    {
+      "authors": [
+        "Ryan Williams"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-08T17:08:32Z",
+      "id": "http://arxiv.org/abs/2612.13519v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13519v1",
+      "source": "arxiv",
+      "title": "Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph",
+      "url": "https://arxiv.org/abs/2612.13519v1"
+    },
+    {
+      "authors": [
+        "Ryan Williams"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-08T16:57:13Z",
+      "id": "http://arxiv.org/abs/2612.13498v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13498v1",
+      "source": "arxiv",
+      "title": "Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries",
+      "url": "https://arxiv.org/abs/2612.13498v1"
+    },
+    {
+      "authors": [
+        "Luyao Fan",
+        "Jiayang Zou",
+        "Jiayang Gao",
+        "Jia Wang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T16:46:42Z",
+      "id": "http://arxiv.org/abs/2612.13487v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13487v1",
+      "source": "arxiv",
+      "title": "Universality of Support Transitions and Counting Laws for Sibson Mutual Information over the Peak-Constrained Scalar Gaussian Channel",
+      "url": "https://arxiv.org/abs/2612.13487v1"
+    },
+    {
+      "authors": [
+        "Bozhi Wang",
+        "Min Lin"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T16:34:33Z",
+      "id": "http://arxiv.org/abs/2612.13477v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13477v1",
+      "source": "arxiv",
+      "title": "Node-Level Selection of Write-Back Candidates for Column-Layered Non-Binary LDPC Decoding",
+      "url": "https://arxiv.org/abs/2612.13477v1"
+    },
+    {
+      "authors": [
+        "Linhan Xiong",
+        "Hongwei Liu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T16:10:13Z",
+      "id": "http://arxiv.org/abs/2612.13439v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13439v1",
+      "source": "arxiv",
+      "title": "Counting Linear Codes with Prescribed Rosenbloom--Tsfasman Type and Hull Dimension",
+      "url": "https://arxiv.org/abs/2612.13439v1"
+    },
+    {
+      "authors": [
+        "Huazhong Lü",
+        "Kai Deng",
+        "Tingzeng Wu"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-08T15:58:07Z",
+      "id": "http://arxiv.org/abs/2612.13418v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13418v1",
+      "source": "arxiv",
+      "title": "On the Complexity of Forcing and Anti-Forcing Parameters of Graphs",
+      "url": "https://arxiv.org/abs/2612.13418v1"
+    },
+    {
+      "authors": [
+        "Zihao Liao",
+        "Katerina Sotiraki",
+        "Manolis Zampetakis"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-08T15:56:16Z",
+      "id": "http://arxiv.org/abs/2612.13413v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13413v1",
+      "source": "arxiv",
+      "title": "On the Complexity of Low-Depth Total Search Problems",
+      "url": "https://arxiv.org/abs/2612.13413v1"
+    },
+    {
+      "authors": [
+        "Kazunori Ueda"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-08T15:01:31Z",
+      "id": "http://arxiv.org/abs/2612.13324v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13324v1",
+      "source": "arxiv",
+      "title": "Hierarchical Port Hypergraphs: Two Decades Toward a Unifying Structure for Declarative Languages",
+      "url": "https://arxiv.org/abs/2612.13324v1"
+    },
+    {
+      "authors": [
+        "Qin Zhou",
+        "Fang-Wei Fu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T13:12:52Z",
+      "id": "http://arxiv.org/abs/2612.13139v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13139v1",
+      "source": "arxiv",
+      "title": "Coding Bounds for Robust Network Function Computation",
+      "url": "https://arxiv.org/abs/2612.13139v1"
+    },
+    {
+      "authors": [
+        "Jun Chen",
+        "Shun Watanabe",
+        "Lei Yu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T13:01:19Z",
+      "id": "http://arxiv.org/abs/2612.13118v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13118v1",
+      "source": "arxiv",
+      "title": "Symmetric Noise Stability on the Hypercube: Order $1/2$",
+      "url": "https://arxiv.org/abs/2612.13118v1"
+    },
+    {
+      "authors": [
+        "Abheek Ghosh",
+        "Paul W. Goldberg",
+        "Alexandros Hollender"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-08T12:58:51Z",
+      "id": "http://arxiv.org/abs/2612.13114v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13114v1",
+      "source": "arxiv",
+      "title": "The Complexity of Computing a Unique Nash Equilibrium",
+      "url": "https://arxiv.org/abs/2612.13114v1"
+    },
+    {
+      "authors": [
+        "Quentin Japhet",
+        "Dimitri Watel",
+        "Dominique Barth",
+        "Marc-Antoine Weisser"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-08T12:32:20Z",
+      "id": "http://arxiv.org/abs/2612.13075v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13075v1",
+      "source": "arxiv",
+      "title": "Complexity of editing in line-digraphs",
+      "url": "https://arxiv.org/abs/2612.13075v1"
+    },
+    {
+      "authors": [
+        "Daniel Grier",
+        "Jackson Morris",
+        "Francisca Vasconcelos"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-08T12:12:34Z",
+      "id": "http://arxiv.org/abs/2612.13040v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13040v1",
+      "source": "arxiv",
+      "title": "How OpenAI Proved Parity $\\notin$ QAC$^0$ and the State of Quantum Circuit Complexity",
+      "url": "https://arxiv.org/abs/2612.13040v1"
+    },
+    {
+      "authors": [
+        "Shigeichi Hirasawa",
+        "Gendo Kumoi",
+        "Hideki Yagi",
+        "Manabu Kobayashi",
+        "Toshiyasu Matsushima"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T12:06:37Z",
+      "id": "http://arxiv.org/abs/2612.13037v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.13037v1",
+      "source": "arxiv",
+      "title": "New Results on Codes Derived from $n$ vs. the Rest-Type Binary Classifiers Used for ECOC Methods",
+      "url": "https://arxiv.org/abs/2612.13037v1"
+    },
+    {
+      "authors": [
+        "Minhan Gao",
+        "Kenneth W. Shum"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-08T11:12:20Z",
+      "id": "http://arxiv.org/abs/2612.12948v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.12948v1",
+      "source": "arxiv",
+      "title": "Access-optimal Functional-repair Regenerating Codes",
+      "url": "https://arxiv.org/abs/2612.12948v1"
+    },
+    {
+      "authors": [
+        "Sivaprasad, Kollati",
+        "Archana, R. A.",
+        "Muni, T. Vijay",
+        "Sankaram, Ramoju Bheema",
+        "Sarma, S. Subramanya",
+        "Stephen, D. Silas",
+        "Anilkumar, K. B.",
+        "Suriyakrishnaan, K."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "id": "24996381",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction",
+      "url": "https://zenodo.org/records/24996381"
+    },
+    {
+      "authors": [
+        "HAMZAH, SEYED RASOUL"
+      ],
+      "category": "Publication",
+      "date": "2026-12-09",
+      "id": "24997722",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "New Conjectures in Postmodern Computer Science and Post-AI to HQI Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (7).",
+      "url": "https://zenodo.org/records/24997722"
+    },
+    {
+      "authors": [
+        "Sikder, Kawser"
+      ],
+      "category": "Software",
+      "date": "2026-12-09",
+      "id": "24997663",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "NHL-DLBCL: Leakage-Safe Prognostic Modelling in Diffuse Large B-Cell Lymphoma",
+      "url": "https://zenodo.org/records/24997663"
+    },
+    {
+      "authors": [
+        "Correia, Tomás"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "id": "24997443",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Brauer degree-square bounds for finite groups at three and faithful defining-characteristic sectors: a computer-assisted proof",
+      "url": "https://zenodo.org/records/24997443"
+    },
+    {
+      "authors": [
+        "Hillebrand, Fabian"
+      ],
+      "category": "Software",
+      "date": "2026-12-09",
+      "id": "24996683",
+      "license": "gpl-3.0-or-later",
+      "source": "zenodo",
+      "title": "A (Galerkin) Spectral Method for Rigid Spheroids under Flow",
+      "url": "https://zenodo.org/records/24996683"
+    },
+    {
+      "authors": [
+        "Sandeep Kaur Gill"
+      ],
+      "category": "Journal article",
+      "date": "2025-05-09",
+      "id": "24997377",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "COMPUTER NETWORKING: ARCHITECTURE, PROTOCOLS, SECURITY, CHALLENGES, AND FUTURE TRENDS",
+      "url": "https://zenodo.org/records/24997377"
+    },
+    {
+      "authors": [
+        "Mark Gerard D. Cristobal,",
+        "Nelita F. Belena, Phd.,"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-09",
+      "id": "24997051",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Teacher's Classroom Strategies and the Behavioral Functioning of Mainstreamed Learners with Special Needs Education Needs: A Correlational Study",
+      "url": "https://zenodo.org/records/24997051"
+    },
+    {
+      "authors": [
+        "Fischetti, Matteo"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "id": "24997291",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A proof of the optimal covering of the unit square by ten equal disks and its uniqueness",
+      "url": "https://zenodo.org/records/24997291"
+    },
+    {
+      "authors": [
+        "Hilola M. Satillayeva",
+        "Muhriddin B. Ostonov,",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-09",
+      "id": "24996923",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE ROLE OF TAX POLICY IN REDUCING THE SHADOW ECONOMY",
+      "url": "https://zenodo.org/records/24996923"
+    },
+    {
+      "authors": [
+        "Fischetti, Matteo"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-09",
+      "id": "24997086",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A proof of the optimal covering of a regular hexagon by nine equal disks and its uniqueness",
+      "url": "https://zenodo.org/records/24997086"
+    },
+    {
+      "authors": [
+        "Google DeepMind"
+      ],
+      "category": "Logic, programming, and type systems",
+      "date": "2026-12-02",
+      "id": "https://openalex.org/W7247834114",
+      "license": "",
+      "phrase": "agreement theorem",
+      "source": "openalex",
+      "title": "Lean 4 formalization of \"Delta-Epsilon-Common Knowledge and Quantitative Agreement Theorems\" (arXiv:2606.11902)",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2606.11902"
+    },
+    {
+      "authors": [
+        "Google DeepMind"
+      ],
+      "category": "Logic, programming, and type systems",
+      "date": "2026-12-02",
+      "id": "https://openalex.org/W7247900760",
+      "license": "",
+      "phrase": "non-termination",
+      "source": "openalex",
+      "title": "Lean 4 formalization of \"Non-Termination Sets of Simple Linear Loops\" (arXiv:1206.0232v1)",
+      "url": "https://github.com/google-deepmind/formal-papers-2012/tree/main/arxiv/1206.0232"
+    },
+    {
+      "authors": [
+        "Google DeepMind"
+      ],
+      "category": "Logic, programming, and type systems",
+      "date": "2026-12-02",
+      "id": "https://openalex.org/W7247937931",
+      "license": "",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "Lean 4 formalization of \"Interpolation Learning With Minimum Description Length\" (arXiv:2302.07263)",
+      "url": "https://github.com/google-deepmind/formal-papers-2023/tree/main/arxiv/2302.07263"
+    },
+    {
+      "authors": [
+        "Google DeepMind"
+      ],
+      "category": "Logic, programming, and type systems",
+      "date": "2026-12-02",
+      "id": "https://openalex.org/W7248267469",
+      "license": "",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "Lean 4 formalization of \"Revisiting minimum description length complexity in overparameterized models\" (arxiv:2006.10189)",
+      "url": "https://github.com/google-deepmind/formal-papers-2020/tree/main/arxiv/2006.10189"
+    },
+    {
+      "authors": [
+        "Google DeepMind"
+      ],
+      "category": "Logic, programming, and type systems",
+      "date": "2026-12-02",
+      "id": "https://openalex.org/W7248360253",
+      "license": "",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "Lean 4 formalization of \"Minimum Description Length and Generalization Guarantees for Representation Learning\" (arXiv:2402.03254)",
+      "url": "https://github.com/google-deepmind/formal-papers-2024/tree/main/arxiv/2402.03254"
+    },
+    {
+      "authors": [
+        "Google DeepMind"
+      ],
+      "category": "Logic, programming, and type systems",
+      "date": "2026-12-02",
+      "id": "https://openalex.org/W7248742509",
+      "license": "",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "Lean 4 formalization of \"Curvature-Weighted Capacity Allocation: A Minimum Description Length Framework for Layer-Adaptive Large Language Model Optimization\" (arXiv:2603.00910)",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2603.00910"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}
