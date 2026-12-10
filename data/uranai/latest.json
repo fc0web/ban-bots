@@ -1,9 +1,24 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 33,
-  "generated_at": "2026-12-09T15:57:42+09:00",
+  "count": 34,
+  "generated_at": "2026-12-10T19:37:42+09:00",
   "records": [
+    {
+      "authors": [
+        "Adair A"
+      ],
+      "category": "PloS one",
+      "date": "2026",
+      "first_seen_date": "2026-12-10",
+      "id": "pubmed:43159376",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "The Raglan hero pattern: Psychometric analysis and cultural diffusion.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159376/"
+    },
     {
       "authors": [
         "Wróbel MJ",
@@ -644,5 +659,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 33
+  "total_before_cap": 34
 }

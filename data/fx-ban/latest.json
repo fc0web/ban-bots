@@ -1,9 +1,22 @@
 {
   "ban": "fx-ban",
   "cap": 50,
-  "count": 7,
-  "generated_at": "2026-12-09T15:57:21+09:00",
+  "count": 8,
+  "generated_at": "2026-12-10T19:37:22+09:00",
   "records": [
+    {
+      "authors": [],
+      "category": "",
+      "date": "Thu, 10 Dec 2026 16:00:00 JST",
+      "feed": "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+      "first_seen_date": "2026-12-10",
+      "id": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
+    },
     {
       "authors": [],
       "category": "",
@@ -104,5 +117,5 @@
       "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2611.htm"
     }
   ],
-  "total_before_cap": 7
+  "total_before_cap": 8
 }

@@ -1,0 +1,211 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 12,
+    "newly_added_this_run": 12,
+    "raw_fetched": 30,
+    "seen_previously": 18
+  },
+  "fetched_at": "2026-12-10T19:37:29+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Carlo Gasbarri"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-09T14:32:49Z",
+      "id": "http://arxiv.org/abs/2612.15070v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.15070v1",
+      "source": "arxiv",
+      "title": "The risk of an AI religion in mathematics",
+      "url": "https://arxiv.org/abs/2612.15070v1"
+    },
+    {
+      "authors": [
+        "Marco Panza"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-09T08:12:22Z",
+      "id": "http://arxiv.org/abs/2612.14540v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.14540v1",
+      "source": "arxiv",
+      "title": "Frege's Definition of Real Numbers is Consistent",
+      "url": "https://arxiv.org/abs/2612.14540v1"
+    },
+    {
+      "authors": [
+        "Saunders, Gabrielle H.",
+        "Vercammen, Charlotte",
+        "Timmer, Barbra H. B.",
+        "Singh, Gurjit",
+        "Pelosi, Angela",
+        "Meis, Marcus",
+        "Launer, Stefan",
+        "Kramer, Sophia E.",
+        "Gagné, Jean-Pierre",
+        "Bott, Anthea"
+      ],
+      "category": "Journal article",
+      "date": "2021-04-01",
+      "id": "25046763",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "Changing the narrative for hearing health in the broader context of healthy living: a call to action",
+      "url": "https://zenodo.org/records/25046763"
+    },
+    {
+      "authors": [
+        "Kinnear, George",
+        "Kontorovich, Igor'"
+      ],
+      "category": "Conference proceeding",
+      "date": "2026-10-22",
+      "id": "25046393",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exploring undergraduate students' problem situation image for an example-generation e-assessment task",
+      "url": "https://zenodo.org/records/25046393"
+    },
+    {
+      "authors": [
+        "Pérez Izaguirre, Elizabeth",
+        "CHATEAUREYNAUD, Marie-Anne",
+        "van der Worp, Karin"
+      ],
+      "category": "Book chapter",
+      "date": "2025-01-01",
+      "id": "25046309",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Basque and Occitan in the new global context Some reflections on language coexistence in multilingual education",
+      "url": "https://zenodo.org/records/25046309"
+    },
+    {
+      "authors": [
+        "Mirzayeva, Nodirabegim A'zamjon qizi"
+      ],
+      "category": "Annotation collection",
+      "date": "2026-11-15",
+      "id": "25046430",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "SHAXS VA SUN'IY INTELLEKTNING PSIXOLOGIK JIHATLARI",
+      "url": "https://zenodo.org/records/25046430"
+    },
+    {
+      "authors": [
+        "Ekebuisi, Ada Chinwendu",
+        "Ekwe, Michael Chidiebele",
+        "Alpheaus, Ogechi Eberechi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-10",
+      "id": "25045724",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Public Revenue and Government Expenditure on Nigeria's National Security: An Empirical Investigation",
+      "url": "https://zenodo.org/records/25045724"
+    },
+    {
+      "authors": [
+        "Sekulić Kelhar, Stella"
+      ],
+      "category": "Other",
+      "date": "2026-12-10",
+      "id": "25046442",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Supplementary Results Tables for the article \"Oral health promoters' perspectives on implementing Slovenia's national preventive program for children and adolescents\"",
+      "url": "https://zenodo.org/records/25046442"
+    },
+    {
+      "authors": [
+        "Hu, Xia",
+        "Zhang, Li-Jie",
+        "Zhang, Bing-Lan",
+        "Lin, Mei-Ying"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-10",
+      "id": "25045864",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Some new localities of Chinese longhorn beetles, part 3 (Coleoptera, Cerambycidae)",
+      "url": "https://zenodo.org/records/25045864"
+    },
+    {
+      "authors": [
+        "Saidaliyeva, Zarina",
+        "Yapiyev, Vadim",
+        "Ongdas, Nurlan",
+        "Zhiyenbek, Abdikaiym",
+        "Koriche, Sifan A.",
+        "Prikaziuk, Egor",
+        "Kozhikov, Didar",
+        "Kongrat, Yerulan",
+        "Zhanabayeva, Naziya",
+        "Nurmanova, Aruzhan",
+        "Abdrakhmanova, Madina"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-10",
+      "id": "25045271",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Recent changes and trends in climate and streamflow across Kazakhstan",
+      "url": "https://zenodo.org/records/25045271"
+    },
+    {
+      "authors": [
+        "Lazarev, Maxim"
+      ],
+      "category": "Journal",
+      "date": "2026-12-10",
+      "id": "25044869",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Humanity space. International almanac. Vol. 15, No 9",
+      "url": "https://zenodo.org/records/25044869"
+    },
+    {
+      "authors": [
+        "Andriyani, Yanti",
+        "Meitarice, Sonya",
+        "Husnah, Mirdatul",
+        "Saputra SY, Yandiko",
+        "Mahdiyah, Evfi"
+      ],
+      "category": "Other",
+      "date": "2026-12-10",
+      "id": "25045385",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Supplementary Material for Conference Paper: \"Digital Innovation Hubs as Regional Innovation Orchestrators: Strengthening Collaborative Governance in Pekanbaru's Regional Innovation Ecosystem\"",
+      "url": "https://zenodo.org/records/25045385"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

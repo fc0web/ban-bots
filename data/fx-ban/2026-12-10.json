@@ -1,0 +1,72 @@
+{
+  "ban": "fx-ban",
+  "fetch_stats": {
+    "after_filter": 5,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 4,
+        "raw": 15
+      },
+      "rss": {
+        "after_filter": 1,
+        "raw": 79
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 94,
+    "seen_previously": 4
+  },
+  "fetched_at": "2026-12-10T19:37:22+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ],
+      "keywords": [
+        "foreign exchange",
+        "exchange rate",
+        "FX market",
+        "currency pair",
+        "carry trade"
+      ],
+      "limit": 15,
+      "reldate": 180
+    },
+    "rss": {
+      "exclude_keywords": [
+        "基準外国為替相場",
+        "裁定外国為替相場"
+      ],
+      "feeds": [
+        "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+        "https://www.boj.or.jp/rss/whatsnew.xml"
+      ],
+      "include_keywords": [
+        "FX",
+        "外国為替",
+        "為替",
+        "証拠金",
+        "相場"
+      ],
+      "limit_per_feed": 15
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [],
+      "category": "",
+      "date": "Thu, 10 Dec 2026 16:00:00 JST",
+      "feed": "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+      "id": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
+    }
+  ],
+  "source": "arxiv+rss"
+}
