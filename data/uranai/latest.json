@@ -1,9 +1,24 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 34,
-  "generated_at": "2026-12-10T19:37:42+09:00",
+  "count": 35,
+  "generated_at": "2026-12-11T20:41:25+09:00",
   "records": [
+    {
+      "authors": [
+        "Zanetti C"
+      ],
+      "category": "Studies in history and philosophy of science",
+      "date": "2026 Dec 10",
+      "first_seen_date": "2026-12-11",
+      "id": "pubmed:43166276",
+      "license": "",
+      "mark": "未測",
+      "query": "astrology",
+      "source": "pubmed",
+      "title": "Contextualizing cosmomorphic automata: The most complex renaissance machines at the service of prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166276/"
+    },
     {
       "authors": [
         "Adair A"
@@ -659,5 +674,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 34
+  "total_before_cap": 35
 }

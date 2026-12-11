@@ -2,8 +2,147 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-10T19:37:29+09:00",
+  "generated_at": "2026-12-11T20:41:13+09:00",
   "records": [
+    {
+      "authors": [
+        "Mamajanova Muslimaxon Baxtiyor qizi",
+        "Annakulova  Dildora  Baymuratovna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25088801",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "O'ZBEK MILLIY MUSIQA USLUBLARINI O'RGATISH ORQALI BO'LAJAK MUSIQA O'QITUVCHILARINING METODIK MAHORATINI TAKOMILLASHTIRISH JARAYONLARI.",
+      "url": "https://zenodo.org/records/25088801"
+    },
+    {
+      "authors": [
+        "Saurabh Srivastava"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25088627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Government Expenditure on Poverty Reduction and Income Inequality in India: A State-Level Empirical Research Framework",
+      "url": "https://zenodo.org/records/25088627"
+    },
+    {
+      "authors": [
+        "Tejada Garitano, Eneko",
+        "Garay Ruiz, Urtza",
+        "Bilbao-Quintana, Naiara",
+        "López de la Serna, Arantzazu"
+      ],
+      "category": "Journal article",
+      "date": "2026-03-02",
+      "first_seen_date": "2026-12-11",
+      "id": "25088404",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Intervening in LGBT+ bullying: what shapes primary teachers' perceptions and responses?",
+      "url": "https://zenodo.org/records/25088404"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25088366",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Indecomposable polytopes whose decomposable faces are exactly the three-faces",
+      "url": "https://zenodo.org/records/25088366"
+    },
+    {
+      "authors": [
+        "Wittek, Doris",
+        "Keller-Schneider, Manuela"
+      ],
+      "category": "Book chapter",
+      "date": "2026-12-03",
+      "first_seen_date": "2026-12-11",
+      "id": "25088160",
+      "license": "cc-by-nd-4.0",
+      "source": "zenodo",
+      "title": "Der Berufseinstieg von Lehrkräften in Deutschland: Entwicklungslinien und Spannungsfelder zwischen Forschung und Bildungspolitik",
+      "url": "https://zenodo.org/records/25088160"
+    },
+    {
+      "authors": [
+        "Abdirakhmonova, Ra'no Eshqobilovna",
+        "Laylo, Abdivayetova"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25088332",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CERTAIN PROPERTIES OF SETS OF TYPE FΣ AND GΔ IN METRIC AND TOPOLOGICAL SPACES",
+      "url": "https://zenodo.org/records/25088332"
+    },
+    {
+      "authors": [
+        "Daughton, Christian"
+      ],
+      "category": "Report",
+      "date": "2026-12-10",
+      "first_seen_date": "2026-12-11",
+      "id": "25073040",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Shingles 101: The Virus That Outlives Its Rash",
+      "url": "https://zenodo.org/records/25073040"
+    },
+    {
+      "authors": [
+        "Dr. Mahesh. K.M"
+      ],
+      "category": "Journal",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25087663",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Poornaprajna International Journal of Teaching & Research Case Studies (PIJTRCS)- Vol.III. No.I",
+      "url": "https://zenodo.org/records/25087663"
+    },
+    {
+      "authors": [
+        "El-Naggar, Ahmed G.",
+        "Abdel-Hamed, Enas Mohamed Wagdi",
+        "Alnaimy, Manal A."
+      ],
+      "category": "Dataset",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25087936",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for: Soil salinity in relation to a shallow water table in a hyper-arid oasis, and the fitness of global soil maps for irrigation management",
+      "url": "https://zenodo.org/records/25087936"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-11",
+      "first_seen_date": "2026-12-11",
+      "id": "25087617",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Uniform approximation with two outputs needs width n+2",
+      "url": "https://zenodo.org/records/25087617"
+    },
     {
       "authors": [
         "Carlo Gasbarri"
@@ -584,176 +723,7 @@
       "source": "zenodo",
       "title": "Uncovering the Challenges of Learning Pancasila Education on the Topics of Ethnic Diversity and Classroom Rules in Third-Grade Elementary School",
       "url": "https://zenodo.org/records/24913971"
-    },
-    {
-      "authors": [
-        "Ishmurodova Nilufar Abdusamiyevna",
-        "O. R. Avezov",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913800",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "ENHANCING STUDENT ENGAGEMENT AND LEARNING OUTCOMES THROUGH PEDAGOGICALLY ALIGNED GAMIFICATION",
-      "url": "https://zenodo.org/records/24913800"
-    },
-    {
-      "authors": [
-        "Lebrun-Grandie, Damien",
-        "Trott, Christian",
-        "Arndt, Daniel",
-        "Arnst, Marteen",
-        "Bludau, Jakob",
-        "Chevalier, Cedric",
-        "Ciesko, Jan",
-        "Clevenger, Conrad",
-        "Ellingwood, Nathan",
-        "Gannay, Paul",
-        "Gayatri, Rahulkumar",
-        "Harvey, Evan",
-        "Ibanez, Dan",
-        "Junghans, Christoph",
-        "Lee, DongHun",
-        "Lee, Seyong",
-        "Liber, Nevin",
-        "Morales, Nicolas",
-        "Morvany, Trevis",
-        "Padioleau, Thomas",
-        "Pearson, Carl",
-        "Prokopenko, Andrey",
-        "Rizzi, Francesco",
-        "Simberg, Mikael",
-        "Skrzyński, Cezary",
-        "Szczepkowicz, Arkadiusz",
-        "Taberner, Adrien",
-        "Tomasetti, Romin",
-        "Turcksin, Bruno",
-        "Zhener, Paul"
-      ],
-      "category": "Software",
-      "date": "2026-12-02",
-      "first_seen_date": "2026-12-07",
-      "id": "24913681",
-      "license": "",
-      "source": "zenodo",
-      "title": "Kokkos 5.3.1",
-      "url": "https://zenodo.org/records/24913681"
-    },
-    {
-      "authors": [
-        "Falkner, Leon",
-        "Bhosale, Mahesh"
-      ],
-      "category": "Report",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913645",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Is the 30 Million Word Gap Real? 24 Studies, Only 2 Print Group Means",
-      "url": "https://zenodo.org/records/24913645"
-    },
-    {
-      "authors": [
-        "Kurbanov Sanjar Rajabboyevich",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913522",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "DEVELOPING CREATIVE SKILLS OF PRIMARY EDUCATION TEACHERS IN THE PROCESS OF IMPROVING THEIR PEDAGOGICAL SKILLS",
-      "url": "https://zenodo.org/records/24913522"
-    },
-    {
-      "authors": [
-        "Qurbonova, Nozimabonu Nurbek qizi",
-        "Odilova, Roziyaxon Shavkatbek qizi"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913545",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "KASBIY TA'LIM TURLARI VA TIZIMI",
-      "url": "https://zenodo.org/records/24913545"
-    },
-    {
-      "authors": [
-        "Ean Mom",
-        "Hem Vattanak"
-      ],
-      "category": "Poster",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913396",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Poster Tuberculosis (TB)",
-      "url": "https://zenodo.org/records/24913396"
-    },
-    {
-      "authors": [
-        "Maulana Saud, Ilham",
-        "Imam, Ghozali",
-        "R.R. Sri Handayani"
-      ],
-      "category": "Other",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913054",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Supplementary material for: Management Control and Financial Sustainability: Examining the Explanatory Role of Risk Orientation in Private Higher Education",
-      "url": "https://zenodo.org/records/24913054"
-    },
-    {
-      "authors": [
-        "Qadamova, Nafisa Baxrom qizi",
-        "Duschanova, Rohatoy Yo`ldoshevna"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913418",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "2-TUR QANDLI DIABETDA JIGAR INSULIN REZISTENTLIGI VA METABOLIK YALLIG'LANISH O'RTASIDAGI BOG'LIQLIKNING PATOGENETIK VA MORFOLOGIK JIHATLARI",
-      "url": "https://zenodo.org/records/24913418"
-    },
-    {
-      "authors": [
-        "Yusupova Sanobar Odil qizi",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913373",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "SERVICE-LEARNING AND REFLECTIVE PRACTICE AS MEANS OF PREPARING UNIVERSITY STUDENTS FOR SPIRITUAL AND EDUCATIONAL ACTIVITY: AN ANALYSIS OF INTERNATIONAL EXPERIENCE",
-      "url": "https://zenodo.org/records/24913373"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-06",
-      "first_seen_date": "2026-12-06",
-      "id": "24884527",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Geodesic spanning trees of planar graphs and the homesick random walk",
-      "url": "https://zenodo.org/records/24884527"
     }
   ],
-  "total_before_cap": 355
+  "total_before_cap": 365
 }

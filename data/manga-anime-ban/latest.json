@@ -1,9 +1,24 @@
 {
   "ban": "manga-anime-ban",
   "cap": 50,
-  "count": 9,
-  "generated_at": "2026-12-10T19:37:32+09:00",
+  "count": 10,
+  "generated_at": "2026-12-11T20:41:15+09:00",
   "records": [
+    {
+      "authors": [
+        "aja_senda"
+      ],
+      "category": "Info",
+      "date": "Thu, 10 Dec 2026 11:20:09 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "first_seen_date": "2026-12-11",
+      "id": "https://aja.gr.jp/?p=2825",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "「アニメ産業レポート2026」発売日・刊行記念セミナー開催のお知らせ",
+      "url": "https://aja.gr.jp/info/2825"
+    },
     {
       "authors": [
         "wakamatsu"
@@ -140,5 +155,5 @@
       "url": "https://aja.gr.jp/info/2779"
     }
   ],
-  "total_before_cap": 9
+  "total_before_cap": 10
 }

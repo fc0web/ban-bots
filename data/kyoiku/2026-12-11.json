@@ -1,0 +1,163 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-11T20:41:13+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Mamajanova Muslimaxon Baxtiyor qizi",
+        "Annakulova  Dildora  Baymuratovna",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-11",
+      "id": "25088801",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "O'ZBEK MILLIY MUSIQA USLUBLARINI O'RGATISH ORQALI BO'LAJAK MUSIQA O'QITUVCHILARINING METODIK MAHORATINI TAKOMILLASHTIRISH JARAYONLARI.",
+      "url": "https://zenodo.org/records/25088801"
+    },
+    {
+      "authors": [
+        "Saurabh Srivastava"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-11",
+      "id": "25088627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Government Expenditure on Poverty Reduction and Income Inequality in India: A State-Level Empirical Research Framework",
+      "url": "https://zenodo.org/records/25088627"
+    },
+    {
+      "authors": [
+        "Tejada Garitano, Eneko",
+        "Garay Ruiz, Urtza",
+        "Bilbao-Quintana, Naiara",
+        "López de la Serna, Arantzazu"
+      ],
+      "category": "Journal article",
+      "date": "2026-03-02",
+      "id": "25088404",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Intervening in LGBT+ bullying: what shapes primary teachers' perceptions and responses?",
+      "url": "https://zenodo.org/records/25088404"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-11",
+      "id": "25088366",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Indecomposable polytopes whose decomposable faces are exactly the three-faces",
+      "url": "https://zenodo.org/records/25088366"
+    },
+    {
+      "authors": [
+        "Wittek, Doris",
+        "Keller-Schneider, Manuela"
+      ],
+      "category": "Book chapter",
+      "date": "2026-12-03",
+      "id": "25088160",
+      "license": "cc-by-nd-4.0",
+      "source": "zenodo",
+      "title": "Der Berufseinstieg von Lehrkräften in Deutschland: Entwicklungslinien und Spannungsfelder zwischen Forschung und Bildungspolitik",
+      "url": "https://zenodo.org/records/25088160"
+    },
+    {
+      "authors": [
+        "Abdirakhmonova, Ra'no Eshqobilovna",
+        "Laylo, Abdivayetova"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-11",
+      "id": "25088332",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CERTAIN PROPERTIES OF SETS OF TYPE FΣ AND GΔ IN METRIC AND TOPOLOGICAL SPACES",
+      "url": "https://zenodo.org/records/25088332"
+    },
+    {
+      "authors": [
+        "Daughton, Christian"
+      ],
+      "category": "Report",
+      "date": "2026-12-10",
+      "id": "25073040",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Shingles 101: The Virus That Outlives Its Rash",
+      "url": "https://zenodo.org/records/25073040"
+    },
+    {
+      "authors": [
+        "Dr. Mahesh. K.M"
+      ],
+      "category": "Journal",
+      "date": "2026-12-11",
+      "id": "25087663",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Poornaprajna International Journal of Teaching & Research Case Studies (PIJTRCS)- Vol.III. No.I",
+      "url": "https://zenodo.org/records/25087663"
+    },
+    {
+      "authors": [
+        "El-Naggar, Ahmed G.",
+        "Abdel-Hamed, Enas Mohamed Wagdi",
+        "Alnaimy, Manal A."
+      ],
+      "category": "Dataset",
+      "date": "2026-12-11",
+      "id": "25087936",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for: Soil salinity in relation to a shallow water table in a hyper-arid oasis, and the fitness of global soil maps for irrigation management",
+      "url": "https://zenodo.org/records/25087936"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-11",
+      "id": "25087617",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Uniform approximation with two outputs needs width n+2",
+      "url": "https://zenodo.org/records/25087617"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

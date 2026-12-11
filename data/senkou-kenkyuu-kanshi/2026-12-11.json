@@ -1,0 +1,495 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 44,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 14,
+        "raw": 14
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 32,
+    "newly_added_this_run": 32,
+    "raw_fetched": 44,
+    "seen_previously": 12
+  },
+  "fetched_at": "2026-12-11T20:41:22+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Leopold Bertholet",
+        "Hanah Goetz",
+        "Angela Wroblewski",
+        "Matthew Robinson"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T18:27:55Z",
+      "id": "http://arxiv.org/abs/2612.17250v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17250v1",
+      "source": "arxiv",
+      "title": "Fast Polar Decoding: An Algebraic Approach",
+      "url": "https://arxiv.org/abs/2612.17250v1"
+    },
+    {
+      "authors": [
+        "Tom Yates",
+        "Yuzhou Cheng",
+        "Pedro A. M. Mediano",
+        "Andrew J. Davison"
+      ],
+      "category": "cs.RO",
+      "date": "2026-12-10T16:57:50Z",
+      "id": "http://arxiv.org/abs/2612.17096v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17096v1",
+      "source": "arxiv",
+      "title": "Quantised GBP: Information Theoretic Compression For Multi-Robot Communication",
+      "url": "https://arxiv.org/abs/2612.17096v1"
+    },
+    {
+      "authors": [
+        "Karuna Grewal",
+        "P. Brighten Godfrey",
+        "Justin Hsu",
+        "Umang Mathur"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-10T16:54:38Z",
+      "id": "http://arxiv.org/abs/2612.17087v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17087v1",
+      "source": "arxiv",
+      "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "url": "https://arxiv.org/abs/2612.17087v1"
+    },
+    {
+      "authors": [
+        "Sepehr Jahangiri"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-10T16:35:15Z",
+      "id": "http://arxiv.org/abs/2612.17059v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17059v1",
+      "source": "arxiv",
+      "title": "A Tilted Entropy Lemma for Union-Closed Families",
+      "url": "https://arxiv.org/abs/2612.17059v1"
+    },
+    {
+      "authors": [
+        "Chaoyang Qin",
+        "Xiaoming Sun"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-10T16:32:57Z",
+      "id": "http://arxiv.org/abs/2612.17054v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17054v1",
+      "source": "arxiv",
+      "title": "Deterministic Primality Testing in Nearly Cubic Time under GRH",
+      "url": "https://arxiv.org/abs/2612.17054v1"
+    },
+    {
+      "authors": [
+        "Pablo Castellanos-García",
+        "Ignacio Cascudo",
+        "Dario Fiore",
+        "Niki Vazou"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-10T15:46:32Z",
+      "id": "http://arxiv.org/abs/2612.16964v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16964v1",
+      "source": "arxiv",
+      "title": "PLINK: Verified Constraint Generation for the PLONK zkSNARK",
+      "url": "https://arxiv.org/abs/2612.16964v1"
+    },
+    {
+      "authors": [
+        "Daniel Seifert",
+        "Rafael F. Schaefer",
+        "Onur Günlü"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T14:57:53Z",
+      "id": "http://arxiv.org/abs/2612.16876v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16876v1",
+      "source": "arxiv",
+      "title": "Learned Codes for Secure Integrated Sensing and Communications Systems",
+      "url": "https://arxiv.org/abs/2612.16876v1"
+    },
+    {
+      "authors": [
+        "Victor Lagerkvist",
+        "Mohamed Maizia",
+        "Johannes Schmidt"
+      ],
+      "category": "cs.AI",
+      "date": "2026-12-10T14:14:44Z",
+      "id": "http://arxiv.org/abs/2612.16815v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16815v1",
+      "source": "arxiv",
+      "title": "Beating Exhaustive Search for Degree-Bounded Abductive Reasoning",
+      "url": "https://arxiv.org/abs/2612.16815v1"
+    },
+    {
+      "authors": [
+        "Foivos Fioravantes",
+        "Fionn Mc Inerney"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-10T13:03:39Z",
+      "id": "http://arxiv.org/abs/2612.16707v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16707v1",
+      "source": "arxiv",
+      "title": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+      "url": "https://arxiv.org/abs/2612.16707v1"
+    },
+    {
+      "authors": [
+        "Kengo Hashimoto"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-10T12:50:19Z",
+      "id": "http://arxiv.org/abs/2612.16682v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16682v1",
+      "source": "arxiv",
+      "title": "Blue-Red Hackenbush is PSPACE-complete",
+      "url": "https://arxiv.org/abs/2612.16682v1"
+    },
+    {
+      "authors": [
+        "Hans L. Bodlaender",
+        "Tesshu Hanaka",
+        "Yota Otachi"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-10T12:09:44Z",
+      "id": "http://arxiv.org/abs/2612.16622v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16622v1",
+      "source": "arxiv",
+      "title": "Hardness proofs for XNLP and XALP using Generalized Unary Bin Packing",
+      "url": "https://arxiv.org/abs/2612.16622v1"
+    },
+    {
+      "authors": [
+        "Nail Akar",
+        "Miklos Telek"
+      ],
+      "category": "cs.PF",
+      "date": "2026-12-10T11:25:31Z",
+      "id": "http://arxiv.org/abs/2612.16565v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16565v1",
+      "source": "arxiv",
+      "title": "Age of Processed Information in Age-Threshold Edge/Cloud Offloading with Task Buffering: A Fredholm Integral Equation Approach",
+      "url": "https://arxiv.org/abs/2612.16565v1"
+    },
+    {
+      "authors": [
+        "Chris Brolin",
+        "Jun Chen",
+        "Yi Liu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T09:32:15Z",
+      "id": "http://arxiv.org/abs/2612.16425v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16425v1",
+      "source": "arxiv",
+      "title": "On the Tightness of the Zhang--Berger Region for Two-Description Coding",
+      "url": "https://arxiv.org/abs/2612.16425v1"
+    },
+    {
+      "authors": [
+        "Ruze Zhang",
+        "Jihang Yang",
+        "Xuan Guang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T09:18:42Z",
+      "id": "http://arxiv.org/abs/2612.16398v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16398v1",
+      "source": "arxiv",
+      "title": "Asymmetric Zero-Error Distributed Function Compression: A Set-Theoretic Approach",
+      "url": "https://arxiv.org/abs/2612.16398v1"
+    },
+    {
+      "authors": [
+        "Chenkun Xie",
+        "Ziling Heng"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T09:18:11Z",
+      "id": "http://arxiv.org/abs/2612.16397v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16397v1",
+      "source": "arxiv",
+      "title": "Construction of complex codebooks from linear codes",
+      "url": "https://arxiv.org/abs/2612.16397v1"
+    },
+    {
+      "authors": [
+        "Anqi Li"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T08:04:12Z",
+      "id": "http://arxiv.org/abs/2612.16305v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16305v1",
+      "source": "arxiv",
+      "title": "Good Multiplicative Locally Testable Codes from Coset Complexes over Matrix Algebras",
+      "url": "https://arxiv.org/abs/2612.16305v1"
+    },
+    {
+      "authors": [
+        "Lihao Xu"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-10T07:37:00Z",
+      "id": "http://arxiv.org/abs/2612.16272v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16272v1",
+      "source": "arxiv",
+      "title": "Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions",
+      "url": "https://arxiv.org/abs/2612.16272v1"
+    },
+    {
+      "authors": [
+        "Yuyang Huang",
+        "Yuhan Liu",
+        "Rui Zhang",
+        "Junchen Jiang"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-10T07:06:27Z",
+      "id": "http://arxiv.org/abs/2612.16243v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16243v1",
+      "source": "arxiv",
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "url": "https://arxiv.org/abs/2612.16243v1"
+    },
+    {
+      "authors": [
+        "Enzo Tartaglione"
+      ],
+      "category": "cs.CV",
+      "date": "2026-12-10T06:38:00Z",
+      "id": "http://arxiv.org/abs/2612.16217v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16217v1",
+      "source": "arxiv",
+      "title": "Uncertainty as an Underconstrained Axis in Lossy Compression",
+      "url": "https://arxiv.org/abs/2612.16217v1"
+    },
+    {
+      "authors": [
+        "Jae Oh Woo"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-10T04:11:43Z",
+      "id": "http://arxiv.org/abs/2612.16082v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16082v1",
+      "source": "arxiv",
+      "title": "The Geometry of Correspondence Entropy in Poisson Displacement Channels",
+      "url": "https://arxiv.org/abs/2612.16082v1"
+    },
+    {
+      "authors": [
+        "Abdullayeva, Maxliyoxon Aliyevna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088884",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "RAQAMLI MUHITDA YOSHLAR QADRIYAT TANLOVINING AVTONOMIYASI",
+      "url": "https://zenodo.org/records/25088884"
+    },
+    {
+      "authors": [
+        "Abdullayeva, Maxliyoxon Aliyevna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088875",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "O'ZARO E'TIROF VA YOSHLAR FUQAROLIK SUBYEKTLIGINING SHAKLLANISHI",
+      "url": "https://zenodo.org/records/25088875"
+    },
+    {
+      "authors": [
+        "Abdullayeva, Maxliyoxon Aliyevna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088866",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INDIVIDUALIZM VA IJTIMOIY BIRDAMLIKNING AKSIOLOGIK MUTANOSIBLIGI",
+      "url": "https://zenodo.org/records/25088866"
+    },
+    {
+      "authors": [
+        "Shavkatov, Musojon Nosirovich"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088860",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MADANIYATLARARO MULOQOTNING KONSENSUSGA ERISHISHDAGI GERMENEVTIK SHARTLARI",
+      "url": "https://zenodo.org/records/25088860"
+    },
+    {
+      "authors": [
+        "Shavkatov, Musojon Nosirovich"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088848",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ADOLAT VA ETNIK TENGLIKNING IJTIMOIY XAVFSIZLIKDAGI O'RNI",
+      "url": "https://zenodo.org/records/25088848"
+    },
+    {
+      "authors": [
+        "Aliyeva, Ro'zixon Abdusamadxon qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-11",
+      "id": "25088838",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TURKIY XALQLAR ADABIYOTIDA ERK VA MATONAT TALQINI. MUSA JALIL VA USMON NOSIR IJODI MISOLIDA",
+      "url": "https://zenodo.org/records/25088838"
+    },
+    {
+      "authors": [
+        "Karimjonova, Shahlo",
+        "Mo'minova, Gulnoza Akram qizi"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088830",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "RUS TILI ORQALI KIRGAN INGLIZ TILIDAN O'ZBEK TILIGA O'ZLASHGAN SO'ZLARDA UNLI TOVUSHLARNING FONETIK MOSLASHUVI",
+      "url": "https://zenodo.org/records/25088830"
+    },
+    {
+      "authors": [
+        "Karimjonova, Shahlo",
+        "Karimova, Rayhona Rasuljon qizi"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-11",
+      "id": "25088824",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INGLIZCHA O'ZLASHMA SO'ZLARDA UNDOSH FONEMALARNING O'ZBEK TILI TIZIMIDA QIYOSIY TAHLILI",
+      "url": "https://zenodo.org/records/25088824"
+    },
+    {
+      "authors": [
+        "Saurabh Srivastava"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-11",
+      "id": "25088627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Government Expenditure on Poverty Reduction and Income Inequality in India: A State-Level Empirical Research Framework",
+      "url": "https://zenodo.org/records/25088627"
+    },
+    {
+      "authors": [
+        "Gaza Carumna, Iskadrenda"
+      ],
+      "category": "Publication",
+      "date": "2026-12-11",
+      "id": "25088643",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "he Other Side of Pretrial Object Expansion through Rechtsvinding in Corruption Case (Case Study: Verdict Number 24/Pid/Pra/2018/Pn.Jkt.Sel.)",
+      "url": "https://zenodo.org/records/25088643"
+    },
+    {
+      "authors": [
+        "Beatriz Felício"
+      ],
+      "category": "Advanced Neural Network Applications",
+      "date": "2026-12-07",
+      "id": "https://openalex.org/W7248879052",
+      "license": "",
+      "phrase": "non-termination",
+      "source": "openalex",
+      "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
+      "url": "https://arxiv.org/abs/2612.11997"
+    },
+    {
+      "authors": [
+        "Frédéric Galland",
+        "Loïc Le Goff"
+      ],
+      "category": "Cell Image Analysis Techniques",
+      "date": "2026-11-11",
+      "id": "https://openalex.org/W7164723906",
+      "license": "",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "A Minimum Description Length Approach to Estimate Biological Surfaces From a Sparse Acquisition in Fluorescence Microscopy",
+      "url": "https://doi.org/10.1109/tci.2026.3752403"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}
