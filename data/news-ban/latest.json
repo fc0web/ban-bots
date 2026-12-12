@@ -2,8 +2,38 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-11T20:41:16+09:00",
+  "generated_at": "2026-12-12T20:55:59+09:00",
   "records": [
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-12T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "first_seen_date": "2026-12-12",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "日本からCEPI（セピ）に対する新たな拠出について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78018.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-12T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2026-12-12",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年度地方財政審議会（10月27日）議事要旨",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html"
+    },
     {
       "authors": [
         "厚生労働省"
@@ -723,37 +753,7 @@
       "source": "rss",
       "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
       "url": "https://www.mhlw.go.jp/stf/newpage_77896.html"
-    },
-    {
-      "authors": [
-        "厚生労働省"
-      ],
-      "category": "",
-      "date": "2026-12-09T14:00:00+09:00",
-      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
-      "first_seen_date": "2026-12-09",
-      "id": "https://www.mhlw.go.jp/stf/newpage_77886.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "第141社会保障審議会介護保険部会の開催について",
-      "url": "https://www.mhlw.go.jp/stf/newpage_77886.html"
-    },
-    {
-      "authors": [
-        "厚生労働省"
-      ],
-      "category": "",
-      "date": "2026-12-09T14:00:00+09:00",
-      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
-      "first_seen_date": "2026-12-09",
-      "id": "https://www.mhlw.go.jp/stf/newpage_77815.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "第279回社会保障審議会介護給付費分科会（Web会議）を開催します",
-      "url": "https://www.mhlw.go.jp/stf/newpage_77815.html"
     }
   ],
-  "total_before_cap": 450
+  "total_before_cap": 452
 }

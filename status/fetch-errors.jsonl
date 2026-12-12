@@ -24,3 +24,4 @@
 {"ban": "senkou-kenkyuu-kanshi", "error": "HTTPError: HTTP Error 429: Too Many Requests (Retry-After=31s > cap 30s, not retrying)", "phrase": "", "source": "openalex", "time": "2026-12-10T19:37:40+09:00"}
 {"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 90, column 47", "phrase": "", "source": "rss", "time": "2026-12-10T19:37:42+09:00"}
 {"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 47", "phrase": "", "source": "rss", "time": "2026-12-11T20:41:25+09:00"}
+{"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 47", "phrase": "", "source": "rss", "time": "2026-12-12T20:56:07+09:00"}

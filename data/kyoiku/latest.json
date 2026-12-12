@@ -2,8 +2,149 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-11T20:41:13+09:00",
+  "generated_at": "2026-12-12T20:55:54+09:00",
   "records": [
+    {
+      "authors": [
+        "Barrientos, Danise Aizel T."
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122521",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Perceived Efficacy of 'The Physics Classroom Interactive Modules' in Addressing Physics Misconceptions among Pre-Service Science Teachers",
+      "url": "https://zenodo.org/records/25122521"
+    },
+    {
+      "authors": [
+        "Estrella, Hannah Ruth I."
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122519",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Generative Artificial Intelligence Utilization and Academic Integrity Orientation Among Pre-service Secondary Educators",
+      "url": "https://zenodo.org/records/25122519"
+    },
+    {
+      "authors": [
+        "Jovmirzayeva Nargiza Kuvondikovna"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122679",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Direktorlarning metakognitiv kompetensiyasini rivojlantirishning xorijiy va milliy tajribasi hamda konseptual yondashuvlari",
+      "url": "https://zenodo.org/records/25122679"
+    },
+    {
+      "authors": [
+        "Zeng, Xianpeng",
+        "Gou, Yongxun",
+        "He, Xin",
+        "Liu, Yaling"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122315",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Gradual habitat loss simulations: 19,800 spatially explicit trophic community simulations",
+      "url": "https://zenodo.org/records/25122315"
+    },
+    {
+      "authors": [
+        "Labiano, Lyka"
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122006",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Laboratory Equipment Quality on the Resourcefulness and Practical Skill Acquisition of BSE Science Students of Cavite State University – CCAT Campus",
+      "url": "https://zenodo.org/records/25122006"
+    },
+    {
+      "authors": [
+        "Taghiyev, Abulfaz",
+        "Gadirzade, Firuza",
+        "Mammadov, Arzu",
+        "Muradova, Elmira",
+        "Matsyura, Alex V."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25093595",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Wintering birds at Heydar Aliyev international airport: a preliminary faunal inventory and operational monitoring report, with a proposed avian hazard-ranking protocol for future application",
+      "url": "https://zenodo.org/records/25093595"
+    },
+    {
+      "authors": [
+        "Attokurov, U",
+        "Mamadalieva, K",
+        "Abdyrakmanova, K"
+      ],
+      "category": "Journal",
+      "date": "2026-06-15",
+      "first_seen_date": "2026-12-12",
+      "id": "25122355",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Artificial Intelligence as a Factor of Sustainable Development in Central Asia",
+      "url": "https://zenodo.org/records/25122355"
+    },
+    {
+      "authors": [
+        "Voronkin, Oleksii",
+        "Lushchin, Sergiy"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122388",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Code and verification scripts for the numerical illustration in \"The epistemic functions framework for computer simulations in physics education\"",
+      "url": "https://zenodo.org/records/25122388"
+    },
+    {
+      "authors": [
+        "Ding, Ryan"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122379",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Improved bounds for van der Waerden numbers W(r,3), the chromatic number of R^10 and Game of Sloanes packings: certificates and checkers",
+      "url": "https://zenodo.org/records/25122379"
+    },
+    {
+      "authors": [
+        "Baghirov, Vusal",
+        "Asadova, Minakhanim"
+      ],
+      "category": "Journal article",
+      "date": "2027",
+      "first_seen_date": "2026-12-12",
+      "id": "25122177",
+      "license": "cc-by-nc-sa-4.0",
+      "source": "zenodo",
+      "title": "The role of symbols as a means of communication in turkish folk culture",
+      "url": "https://zenodo.org/records/25122177"
+    },
     {
       "authors": [
         "Mamajanova Muslimaxon Baxtiyor qizi",
@@ -585,145 +726,7 @@
       "source": "zenodo",
       "title": "STEAM YONDASHUVI — O'QUVCHILARNI KASBGA YO'NALTIRISHNING ZAMONAVIY PEDAGOGIK IMKONIYATI",
       "url": "https://zenodo.org/records/24967092"
-    },
-    {
-      "authors": [
-        "Krebs, Anya",
-        "Schmid, Leandra"
-      ],
-      "category": "Thesis",
-      "date": "2026-07-05",
-      "first_seen_date": "2026-12-08",
-      "id": "24966782",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Autismus aus weiblichen Innenperspektiven. Eine qualitative Rekonstruktion autobiografischer Erfahrungs- und Deutungsmuster in sozialen Medien und ihre Implikationen für eine geschlechtersensible schulische Heilpädagogik",
-      "url": "https://zenodo.org/records/24966782"
-    },
-    {
-      "authors": [
-        "STORM, JEREMY"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-08",
-      "id": "24966951",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Evolution Hamiltonian, Two-Clock Quantum Bridge, and the Singularity of Infinity with Zero Error: Material Proper Time, Body–Vacuum Energy Records, and Coherent Reversal Across All Time",
-      "url": "https://zenodo.org/records/24966951"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-08",
-      "id": "24966930",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Empirical Euclidean matchings between separated squares do not converge to a transport map",
-      "url": "https://zenodo.org/records/24966930"
-    },
-    {
-      "authors": [
-        "Savriddinova Sitora O'ktam qizi",
-        "Xojiyeva Gulchexra Bahodir qizi",
-        "Choriyeva Shaxnoza Yo'ldosh qizi"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-08",
-      "id": "24966884",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "ZAMONAVIY PEDAGOGIKADA INTERFAOL O'QITISH METODLARINING O'RNI",
-      "url": "https://zenodo.org/records/24966884"
-    },
-    {
-      "authors": [
-        "Axatova Zulfiya Davron qizi"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-08",
-      "id": "24966869",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "6–7 YOŞLI BOLALARDA IJODIY VA TANQIDIY TAFAKKURNI KOMMUNIKATIV FAOLIYAT VOSITASIDA RIVOJLANTIRIŞNING PEDAGOGIK IMKONIYATLARI",
-      "url": "https://zenodo.org/records/24966869"
-    },
-    {
-      "authors": [
-        "Qurashov Jayxun Shodmon o'g'li",
-        "Olloqulova Farzona Umidellayevna",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-08",
-      "id": "24966681",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THE CONTENT OF DEVELOPING SELF-REGULATION SKILLS IN PRIMARY SCHOOL STUDENTS",
-      "url": "https://zenodo.org/records/24966681"
-    },
-    {
-      "authors": [
-        "Yusufaliyeva Gulnora Abduraxmonovna",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-08",
-      "id": "24966728",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "TEXNOLOGIYA TA'LIMI DARSLARI ORQALI BO'LAJAK BOSHLANG'ICH SINF O'QITUVCHILARINING KRITIK FIKRLASHINI RIVOJLANTIRISH",
-      "url": "https://zenodo.org/records/24966728"
-    },
-    {
-      "authors": [
-        "Andrei Okounkov"
-      ],
-      "category": "math.HO",
-      "date": "2026-11-26T20:36:27Z",
-      "first_seen_date": "2026-12-07",
-      "id": "http://arxiv.org/abs/2612.06355v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.06355v1",
-      "source": "arxiv",
-      "title": "Unfolding the charts",
-      "url": "https://arxiv.org/abs/2612.06355v1"
-    },
-    {
-      "authors": [
-        "Juan B. Gutiérrez"
-      ],
-      "category": "stat.AP",
-      "date": "2026-11-21T20:39:44Z",
-      "first_seen_date": "2026-12-07",
-      "id": "http://arxiv.org/abs/2611.29032v2",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.29032v2",
-      "source": "arxiv",
-      "title": "Before the Pandemic and Generative AI: Child Poverty, Mathematics Preparation and First-Year College Performance. A Baseline",
-      "url": "https://arxiv.org/abs/2611.29032v2"
-    },
-    {
-      "authors": [
-        "Eling Widyaningtyas, Jenni Rizqi Permata W, Susilo Tri Widodo"
-      ],
-      "category": "Publication",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-07",
-      "id": "24913971",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Uncovering the Challenges of Learning Pancasila Education on the Topics of Ethnic Diversity and Classroom Rules in Third-Grade Elementary School",
-      "url": "https://zenodo.org/records/24913971"
     }
   ],
-  "total_before_cap": 365
+  "total_before_cap": 375
 }

@@ -1,0 +1,181 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 43,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 13,
+        "raw": 13
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 43,
+    "seen_previously": 33
+  },
+  "fetched_at": "2026-12-12T20:56:05+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Tian, Yulin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-12",
+      "id": "24786785",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Level 1 Reproduction Data and Code for \"Connected-Vehicle Penetration and Signal-Timing Transfer in Probabilistic Queue Forecasting: A Three-Intersection Case Study\"",
+      "url": "https://zenodo.org/records/24786785"
+    },
+    {
+      "authors": [
+        "Kumar, Arun",
+        "Juliet, Sujitha",
+        "M. M, Anishin Raj"
+      ],
+      "category": "Figure",
+      "date": "2026-12-12",
+      "id": "25122800",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figure 2. Proposed pipeline for extracting a relevant patch image to be used as input to MBRP Swin Transformer model. - https://doi.org/10.70594/brain/17.4/20",
+      "url": "https://zenodo.org/records/25122800"
+    },
+    {
+      "authors": [
+        "Barrientos, Danise Aizel T."
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "id": "25122521",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Perceived Efficacy of 'The Physics Classroom Interactive Modules' in Addressing Physics Misconceptions among Pre-Service Science Teachers",
+      "url": "https://zenodo.org/records/25122521"
+    },
+    {
+      "authors": [
+        "Estrella, Hannah Ruth I."
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "id": "25122519",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Generative Artificial Intelligence Utilization and Academic Integrity Orientation Among Pre-service Secondary Educators",
+      "url": "https://zenodo.org/records/25122519"
+    },
+    {
+      "authors": [
+        "Bocquet, Gwenolé"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-12",
+      "id": "25122943",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Foundations II: Prelocal OT–GKSL as a Common Quantum Framework for Emergent Spacetime, Gravity, Dirac Matter and Gauge Interactions — Rigidity and Optimal Accuracy of Geometric Descent — Tensor Spectral Geometry, Symmetry-Selected Temporal Directions and Reconstruction of Hidden Quantum Correlations — Collective Fermionic Order and Dynamical Generation of Composite Mass Scales — Emergent Colour-Singlet Propagation — Conditional Recovery of Einstein and Yang–Mills Dynamics — SPARC and Cosmological Tests (BAO, Planck, DESI, DES)",
+      "url": "https://zenodo.org/records/25122943"
+    },
+    {
+      "authors": [
+        "Haensch, Anna-Carolina"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "id": "25122840",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Silicon Sample Benchmark — Tier 1 (individual simulation) submission (team 20)",
+      "url": "https://zenodo.org/records/25122840"
+    },
+    {
+      "authors": [
+        "Kumar, Arun",
+        "Juliet, Sujitha",
+        "M. M, Anishin Raj"
+      ],
+      "category": "Figure",
+      "date": "2026-12-12",
+      "id": "25122675",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figure 1. Diagram of diabetic retinopathy lesion features. - https://doi.org/10.70594/brain/17.4/20",
+      "url": "https://zenodo.org/records/25122675"
+    },
+    {
+      "authors": [
+        "Kim, Dong Hyun"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "id": "25122729",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Donghyunwar (동현워): a single-player medieval turn-based tactics laboratory against the computer, set up through the esoteric language Donghyun-lang",
+      "url": "https://zenodo.org/records/25122729"
+    },
+    {
+      "authors": [
+        "Kim, Dong Hyun"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "id": "25122727",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Donghyunjeon (동현전): a single-player turn-based strategy simulation laboratory against the computer, set up through the esoteric language Donghyun-lang",
+      "url": "https://zenodo.org/records/25122727"
+    },
+    {
+      "authors": [
+        "Labiano, Lyka"
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "id": "25122006",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Laboratory Equipment Quality on the Resourcefulness and Practical Skill Acquisition of BSE Science Students of Cavite State University – CCAT Campus",
+      "url": "https://zenodo.org/records/25122006"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

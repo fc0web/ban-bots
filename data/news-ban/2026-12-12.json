@@ -1,0 +1,58 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 151,
+    "by_source": {
+      "rss": {
+        "after_filter": 151,
+        "raw": 151
+      }
+    },
+    "new_today": 2,
+    "newly_added_this_run": 2,
+    "raw_fetched": 151,
+    "seen_previously": 28
+  },
+  "fetched_at": "2026-12-12T20:55:59+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-12T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "日本からCEPI（セピ）に対する新たな拠出について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78018.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-12T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年度地方財政審議会（10月27日）議事要旨",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html"
+    }
+  ],
+  "source": "rss"
+}

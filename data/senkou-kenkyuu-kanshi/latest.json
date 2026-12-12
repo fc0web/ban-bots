@@ -2,8 +2,142 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-11T20:41:22+09:00",
+  "generated_at": "2026-12-12T20:56:05+09:00",
   "records": [
+    {
+      "authors": [
+        "Tian, Yulin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "24786785",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Level 1 Reproduction Data and Code for \"Connected-Vehicle Penetration and Signal-Timing Transfer in Probabilistic Queue Forecasting: A Three-Intersection Case Study\"",
+      "url": "https://zenodo.org/records/24786785"
+    },
+    {
+      "authors": [
+        "Kumar, Arun",
+        "Juliet, Sujitha",
+        "M. M, Anishin Raj"
+      ],
+      "category": "Figure",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122800",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figure 2. Proposed pipeline for extracting a relevant patch image to be used as input to MBRP Swin Transformer model. - https://doi.org/10.70594/brain/17.4/20",
+      "url": "https://zenodo.org/records/25122800"
+    },
+    {
+      "authors": [
+        "Barrientos, Danise Aizel T."
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122521",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Perceived Efficacy of 'The Physics Classroom Interactive Modules' in Addressing Physics Misconceptions among Pre-Service Science Teachers",
+      "url": "https://zenodo.org/records/25122521"
+    },
+    {
+      "authors": [
+        "Estrella, Hannah Ruth I."
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122519",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Generative Artificial Intelligence Utilization and Academic Integrity Orientation Among Pre-service Secondary Educators",
+      "url": "https://zenodo.org/records/25122519"
+    },
+    {
+      "authors": [
+        "Bocquet, Gwenolé"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122943",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Foundations II: Prelocal OT–GKSL as a Common Quantum Framework for Emergent Spacetime, Gravity, Dirac Matter and Gauge Interactions — Rigidity and Optimal Accuracy of Geometric Descent — Tensor Spectral Geometry, Symmetry-Selected Temporal Directions and Reconstruction of Hidden Quantum Correlations — Collective Fermionic Order and Dynamical Generation of Composite Mass Scales — Emergent Colour-Singlet Propagation — Conditional Recovery of Einstein and Yang–Mills Dynamics — SPARC and Cosmological Tests (BAO, Planck, DESI, DES)",
+      "url": "https://zenodo.org/records/25122943"
+    },
+    {
+      "authors": [
+        "Haensch, Anna-Carolina"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122840",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Silicon Sample Benchmark — Tier 1 (individual simulation) submission (team 20)",
+      "url": "https://zenodo.org/records/25122840"
+    },
+    {
+      "authors": [
+        "Kumar, Arun",
+        "Juliet, Sujitha",
+        "M. M, Anishin Raj"
+      ],
+      "category": "Figure",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122675",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figure 1. Diagram of diabetic retinopathy lesion features. - https://doi.org/10.70594/brain/17.4/20",
+      "url": "https://zenodo.org/records/25122675"
+    },
+    {
+      "authors": [
+        "Kim, Dong Hyun"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122729",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Donghyunwar (동현워): a single-player medieval turn-based tactics laboratory against the computer, set up through the esoteric language Donghyun-lang",
+      "url": "https://zenodo.org/records/25122729"
+    },
+    {
+      "authors": [
+        "Kim, Dong Hyun"
+      ],
+      "category": "Software",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122727",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Donghyunjeon (동현전): a single-player turn-based strategy simulation laboratory against the computer, set up through the esoteric language Donghyun-lang",
+      "url": "https://zenodo.org/records/25122727"
+    },
+    {
+      "authors": [
+        "Labiano, Lyka"
+      ],
+      "category": "Publication",
+      "date": "2026-12-12",
+      "first_seen_date": "2026-12-12",
+      "id": "25122006",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Impact of Laboratory Equipment Quality on the Resourcefulness and Practical Skill Acquisition of BSE Science Students of Cavite State University – CCAT Campus",
+      "url": "https://zenodo.org/records/25122006"
+    },
     {
       "authors": [
         "Leopold Bertholet",
@@ -599,168 +733,7 @@
       "source": "arxiv",
       "title": "Unsafe Higher-Order Recursion Schemes Can Generate Non-Context-Sensitive Word Languages",
       "url": "https://arxiv.org/abs/2612.15314v1"
-    },
-    {
-      "authors": [
-        "Yifeng He",
-        "Yinzhe Zhao",
-        "Hao Chen"
-      ],
-      "category": "cs.SE",
-      "date": "2026-12-09T16:06:50Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15219v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15219v1",
-      "source": "arxiv",
-      "title": "Diffo: Differential Auditing of Formalizations of Code",
-      "url": "https://arxiv.org/abs/2612.15219v1"
-    },
-    {
-      "authors": [
-        "Rodrigo San-José"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-09T14:38:04Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15073v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15073v1",
-      "source": "arxiv",
-      "title": "The weight hierarchy of projective Reed-Muller codes",
-      "url": "https://arxiv.org/abs/2612.15073v1"
-    },
-    {
-      "authors": [
-        "Zhuoran Li",
-        "Wei Kong",
-        "Xuxiao Yang",
-        "Zhuohang Bian",
-        "Yibo Zhao",
-        "Ling Liang",
-        "Guangyu Sun",
-        "Teng Ma",
-        "Youwei Zhuo"
-      ],
-      "category": "cs.PL",
-      "date": "2026-12-09T14:21:07Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15049v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15049v1",
-      "source": "arxiv",
-      "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
-      "url": "https://arxiv.org/abs/2612.15049v1"
-    },
-    {
-      "authors": [
-        "Norihide Tokushige"
-      ],
-      "category": "math.CO",
-      "date": "2026-12-09T14:01:27Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15013v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15013v1",
-      "source": "arxiv",
-      "title": "Counterexamples to Füredi's exponent conjecture",
-      "url": "https://arxiv.org/abs/2612.15013v1"
-    },
-    {
-      "authors": [
-        "Junwei Su",
-        "Xingyu Xia",
-        "Shan Wu"
-      ],
-      "category": "cs.AI",
-      "date": "2026-12-09T13:09:40Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.14941v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.14941v1",
-      "source": "arxiv",
-      "title": "From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion",
-      "url": "https://arxiv.org/abs/2612.14941v1"
-    },
-    {
-      "authors": [
-        "Kirill Osipov"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-09T11:36:47Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.14818v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.14818v1",
-      "source": "arxiv",
-      "title": "Step Recursion: Exact Oracle Degrees, Clock Capacity and Adaptive Query Lower Bounds",
-      "url": "https://arxiv.org/abs/2612.14818v1"
-    },
-    {
-      "authors": [
-        "Zhuoya Jia"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-09T11:36:33Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.14817v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.14817v1",
-      "source": "arxiv",
-      "title": "SRNLJSCC: Adaptive Deep Joint Source-Channel Coding with Self-Referential Nested Learning",
-      "url": "https://arxiv.org/abs/2612.14817v1"
-    },
-    {
-      "authors": [
-        "Martin Andersson",
-        "Anubhab Chowdhury",
-        "Erik G. Larsson"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-09T11:16:21Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.14796v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.14796v1",
-      "source": "arxiv",
-      "title": "On Channel Estimation in Repeater-Assisted MIMO",
-      "url": "https://arxiv.org/abs/2612.14796v1"
-    },
-    {
-      "authors": [
-        "Hwei-Shin Harriman",
-        "Quyen Tran",
-        "Sam Estep",
-        "Sally Lee",
-        "Dominik Moritz",
-        "Joshua Sunshine"
-      ],
-      "category": "cs.PL",
-      "date": "2026-12-09T10:45:34Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.14757v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.14757v1",
-      "source": "arxiv",
-      "title": "Ghost: A Formal DSL for Secondary School Geometric Proof",
-      "url": "https://arxiv.org/abs/2612.14757v1"
-    },
-    {
-      "authors": [
-        "Arthur Michon",
-        "Charly Poulliat",
-        "Antonio Maria Cipriano"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-09T10:21:00Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.14726v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.14726v1",
-      "source": "arxiv",
-      "title": "Message Passing GNN for Graph Based Wireless Communication Models",
-      "url": "https://arxiv.org/abs/2612.14726v1"
     }
   ],
-  "total_before_cap": 612
+  "total_before_cap": 622
 }

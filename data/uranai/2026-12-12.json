@@ -1,0 +1,79 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 8,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 8,
+        "raw": 8
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 0
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 8,
+    "seen_previously": 7
+  },
+  "fetched_at": "2026-12-12T20:56:07+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Decyk A",
+        "Özkan AR",
+        "Rogowska A",
+        "Kot B",
+        "Charuta A",
+        "Dinçoğlu AH",
+        "Kiliszczyk A",
+        "Paziewska A"
+      ],
+      "category": "Nutrients",
+      "date": "2026 Dec 7",
+      "id": "pubmed:43175082",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Diet and Colorectal Cancer: Risk, Prognosis and Nutritional Management-A Narrative Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175082/"
+    }
+  ],
+  "source": "pubmed+rss"
+}

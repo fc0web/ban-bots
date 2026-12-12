@@ -1,9 +1,31 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 35,
-  "generated_at": "2026-12-11T20:41:25+09:00",
+  "count": 36,
+  "generated_at": "2026-12-12T20:56:07+09:00",
   "records": [
+    {
+      "authors": [
+        "Decyk A",
+        "Özkan AR",
+        "Rogowska A",
+        "Kot B",
+        "Charuta A",
+        "Dinçoğlu AH",
+        "Kiliszczyk A",
+        "Paziewska A"
+      ],
+      "category": "Nutrients",
+      "date": "2026 Dec 7",
+      "first_seen_date": "2026-12-12",
+      "id": "pubmed:43175082",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Diet and Colorectal Cancer: Risk, Prognosis and Nutritional Management-A Narrative Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175082/"
+    },
     {
       "authors": [
         "Zanetti C"
@@ -674,5 +696,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 35
+  "total_before_cap": 36
 }
