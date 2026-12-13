@@ -1,0 +1,167 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-13T18:44:12+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Eshiev, Asylbek Kayimovich",
+        "Gulomzhonov, Odiljon Rakhimjan ugli",
+        "Raimova, Ainura Bolotbekovna",
+        "Zhutanova, Gulmira Atanbekovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-13",
+      "id": "25150002",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE SYMBOLIC SPHERE AS A FACTOR OF CULTURAL VIOLENCE IN SOCIETY",
+      "url": "https://zenodo.org/records/25150002"
+    },
+    {
+      "authors": [
+        "Shao, Zehui",
+        "Zhu, Enqiang",
+        "Wang, Shaohui"
+      ],
+      "category": "Software",
+      "date": "2026-12-13",
+      "id": "25149556",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Verification software and data for \"Exact planar Turán numbers for two quasi-double stars\"",
+      "url": "https://zenodo.org/records/25149556"
+    },
+    {
+      "authors": [
+        "Mehmonova, Shohsanam Bahtiyor qizi"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-13",
+      "id": "25149644",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MAKTABGACHA TA'LIM TASHKILOTLARIDA BADIIY ADABIYOT VOSITASIDA AXLOQIY TARBIYA BERISHNING PEDAGOGIK-PSIXOLOGIK ASOSLARI",
+      "url": "https://zenodo.org/records/25149644"
+    },
+    {
+      "authors": [
+        "Normatova, Diyoraxon",
+        "Kadirova, G."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-13",
+      "id": "25149614",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "GERMANIYA KASBIY TA'LIM TIZIMINING O'ZIGA XOS XUSUSIYATLARI",
+      "url": "https://zenodo.org/records/25149614"
+    },
+    {
+      "authors": [
+        "Jamiluddin1*, Zarkiani hasyim2, Maf'ulah3 & Fadhilah Zamzam4"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-13",
+      "id": "25149542",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "PORTRAIT OF COGNITIVE ANXIETY IN ENGLISH WRITING OF STUDENTS OF ENGLISH EDUCATION STUDY PROGRAM AT TADULAKO UNIVERSITY",
+      "url": "https://zenodo.org/records/25149542"
+    },
+    {
+      "authors": [
+        "Al Naffakh, Hussein Ali Hussein",
+        "Obaid, Sarah M.",
+        "Majeed, Fouad A.",
+        "Khattak, Umar Farooq"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-11",
+      "id": "25149461",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Supplementary material 1 from: Al Naffakh HAH, Obaid SM, Majeed FA, Khattak UF (2026) Physics-guided machine learning for heavy-ion fusion cross sections: reliability under extrapolation and calibration limits of uncertainty quantification. Nuclear Energy and Technology 12(4): 307-323. https://doi.org/10.3897/nucet.12.204176",
+      "url": "https://zenodo.org/records/25149461"
+    },
+    {
+      "authors": [
+        "Wang, Jia-Xin",
+        "Han, Hui-Lin"
+      ],
+      "category": "Figure",
+      "date": "2026-12-11",
+      "id": "25149210",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figures 22- 23 from: Wang J-X, Han H-L (2026) Review of the Conisania arida species group (Lepidoptera, Noctuidae, Hadeninae), with descriptions of a new species from China and a new combination. ZooKeys 1299: 237-254. https://doi.org/10.3897/zookeys.1299.215512",
+      "url": "https://zenodo.org/records/25149210"
+    },
+    {
+      "authors": [
+        "Wang, Jia-Xin",
+        "Han, Hui-Lin"
+      ],
+      "category": "Figure",
+      "date": "2026-12-11",
+      "id": "25149208",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figures 19-21 from: Wang J-X, Han H-L (2026) Review of the Conisania arida species group (Lepidoptera, Noctuidae, Hadeninae), with descriptions of a new species from China and a new combination. ZooKeys 1299: 237-254. https://doi.org/10.3897/zookeys.1299.215512",
+      "url": "https://zenodo.org/records/25149208"
+    },
+    {
+      "authors": [
+        "Wang, Jia-Xin",
+        "Han, Hui-Lin"
+      ],
+      "category": "Figure",
+      "date": "2026-12-11",
+      "id": "25149206",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figure 18 from: Wang J-X, Han H-L (2026) Review of the Conisania arida species group (Lepidoptera, Noctuidae, Hadeninae), with descriptions of a new species from China and a new combination. ZooKeys 1299: 237-254. https://doi.org/10.3897/zookeys.1299.215512",
+      "url": "https://zenodo.org/records/25149206"
+    },
+    {
+      "authors": [
+        "Wang, Jia-Xin",
+        "Han, Hui-Lin"
+      ],
+      "category": "Figure",
+      "date": "2026-12-11",
+      "id": "25149202",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Figures 15-17 from: Wang J-X, Han H-L (2026) Review of the Conisania arida species group (Lepidoptera, Noctuidae, Hadeninae), with descriptions of a new species from China and a new combination. ZooKeys 1299: 237-254. https://doi.org/10.3897/zookeys.1299.215512",
+      "url": "https://zenodo.org/records/25149202"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

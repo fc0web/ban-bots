@@ -1,9 +1,44 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 36,
-  "generated_at": "2026-12-12T20:56:07+09:00",
+  "count": 38,
+  "generated_at": "2026-12-13T18:44:25+09:00",
   "records": [
+    {
+      "authors": [
+        "Nakidde G",
+        "Kamoga R",
+        "Kumakech E",
+        "Mugisha JF"
+      ],
+      "category": "International journal of women's health",
+      "date": "2026",
+      "first_seen_date": "2026-12-13",
+      "id": "pubmed:43178939",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Beyond the Hospital: Therapeutic Pluralism and Complementary and Alternative Medicine Use as Healing Pathways for Maternal Mental Illness in Southwestern Uganda.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178939/"
+    },
+    {
+      "authors": [
+        "Alkouatli C",
+        "Prieto-González P",
+        "Tulbah S"
+      ],
+      "category": "Frontiers in global women's health",
+      "date": "2026",
+      "first_seen_date": "2026-12-13",
+      "id": "pubmed:43178518",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Advances and aspirations: undergraduate women's descriptions of their physical activity in Saudi Arabia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178518/"
+    },
     {
       "authors": [
         "Decyk A",
@@ -696,5 +731,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 36
+  "total_before_cap": 38
 }

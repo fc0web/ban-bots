@@ -2,8 +2,147 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-12T20:56:05+09:00",
+  "generated_at": "2026-12-13T18:44:22+09:00",
   "records": [
+    {
+      "authors": [
+        "Eshiev, Asylbek Kayimovich",
+        "Gulomzhonov, Odiljon Rakhimjan ugli",
+        "Raimova, Ainura Bolotbekovna",
+        "Zhutanova, Gulmira Atanbekovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25150013",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ECONOMIC ABUSE WITHIN THE FAMILY AS A FORM OF DOMESTIC VIOLENCE",
+      "url": "https://zenodo.org/records/25150013"
+    },
+    {
+      "authors": [
+        "Yu, Yi"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25149652",
+      "license": "",
+      "source": "zenodo",
+      "title": "Abrikosov ratio on compatible triangular magnetic tori: manuscript and verification files",
+      "url": "https://zenodo.org/records/25149652"
+    },
+    {
+      "authors": [
+        "Eshiev, Asylbek Kayimovich",
+        "Gulomzhonov, Odiljon Rakhimjan ugli",
+        "Raimova, Ainura Bolotbekovna",
+        "Zhutanova, Gulmira Atanbekovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25150002",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE SYMBOLIC SPHERE AS A FACTOR OF CULTURAL VIOLENCE IN SOCIETY",
+      "url": "https://zenodo.org/records/25150002"
+    },
+    {
+      "authors": [
+        "KHODAR, Ayoub"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25149139",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Settled by Omission: question set, model answers and coding data",
+      "url": "https://zenodo.org/records/25149139"
+    },
+    {
+      "authors": [
+        "Sachin S Chinchorkar1, Dr. Mala.C. Patil2*, Dr. M. Ramasamy3 and Dr. P. Kohila4"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25149896",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Artificial Intelligence and Precision Livestock Farming: Technologies for Sustainable Animal Production",
+      "url": "https://zenodo.org/records/25149896"
+    },
+    {
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "category": "Lesson",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25144972",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CNNs, Object Detection & Segmentation: From ResNet to YOLO and SAM",
+      "url": "https://zenodo.org/records/25144972"
+    },
+    {
+      "authors": [
+        "Nyandwi, Vedaste",
+        "Twagirayezu, Edmond"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25147162",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Variation of water physicochemical properties, nutrients, and potentially toxic elements across short rainy and short dry seasons in Nyabugogo and Nyabarongo tropical wetlands in Rwanda",
+      "url": "https://zenodo.org/records/25147162"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25149684",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE GEOMETRIC INVARIANCE OF CRANIOFACIAL TOPOGRAPHY AND METROLOGICAL CASCADE PARADOX",
+      "url": "https://zenodo.org/records/25149684"
+    },
+    {
+      "authors": [
+        "de Mattos Nascimento, Daniel Luiz"
+      ],
+      "category": "Software documentation",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25149171",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "An OWL Ontology Linking European Interoperability Principles to ReSOLVE Strategies for Circular Operations and Supply Chain Management",
+      "url": "https://zenodo.org/records/25149171"
+    },
+    {
+      "authors": [
+        "Shao, Zehui",
+        "Zhu, Enqiang",
+        "Wang, Shaohui"
+      ],
+      "category": "Software",
+      "date": "2026-12-13",
+      "first_seen_date": "2026-12-13",
+      "id": "25149556",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Verification software and data for \"Exact planar Turán numbers for two quasi-double stars\"",
+      "url": "https://zenodo.org/records/25149556"
+    },
     {
       "authors": [
         "Tian, Yulin"
@@ -578,162 +717,7 @@
       "source": "zenodo",
       "title": "he Other Side of Pretrial Object Expansion through Rechtsvinding in Corruption Case (Case Study: Verdict Number 24/Pid/Pra/2018/Pn.Jkt.Sel.)",
       "url": "https://zenodo.org/records/25088643"
-    },
-    {
-      "authors": [
-        "Beatriz Felício"
-      ],
-      "category": "Advanced Neural Network Applications",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-11",
-      "id": "https://openalex.org/W7248879052",
-      "license": "",
-      "phrase": "non-termination",
-      "source": "openalex",
-      "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
-      "url": "https://arxiv.org/abs/2612.11997"
-    },
-    {
-      "authors": [
-        "Frédéric Galland",
-        "Loïc Le Goff"
-      ],
-      "category": "Cell Image Analysis Techniques",
-      "date": "2026-11-11",
-      "first_seen_date": "2026-12-11",
-      "id": "https://openalex.org/W7164723906",
-      "license": "",
-      "phrase": "minimum description length",
-      "source": "openalex",
-      "title": "A Minimum Description Length Approach to Estimate Biological Surfaces From a Sparse Acquisition in Fluorescence Microscopy",
-      "url": "https://doi.org/10.1109/tci.2026.3752403"
-    },
-    {
-      "authors": [
-        "Marshall Ball",
-        "Vladimir Podolskii",
-        "Morgan Prior"
-      ],
-      "category": "cs.CR",
-      "date": "2026-12-09T18:57:30Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15483v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15483v1",
-      "source": "arxiv",
-      "title": "Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC",
-      "url": "https://arxiv.org/abs/2612.15483v1"
-    },
-    {
-      "authors": [
-        "Klara Jacobsen",
-        "Klaus Jansen",
-        "Lis Pirotton",
-        "Björn Schumacher"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-09T18:48:17Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15461v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15461v1",
-      "source": "arxiv",
-      "title": "Parameterized Complexity of Cutwidth and Imbalance",
-      "url": "https://arxiv.org/abs/2612.15461v1"
-    },
-    {
-      "authors": [
-        "Libor Caha",
-        "Xavier Coiteux-Roy"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-09T18:45:03Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15452v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15452v1",
-      "source": "arxiv",
-      "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
-      "url": "https://arxiv.org/abs/2612.15452v1"
-    },
-    {
-      "authors": [
-        "Mohamed Seif",
-        "Radwa Sultan"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-09T18:13:21Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15405v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15405v1",
-      "source": "arxiv",
-      "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
-      "url": "https://arxiv.org/abs/2612.15405v1"
-    },
-    {
-      "authors": [
-        "Luyao Fan",
-        "Jiayang Zou",
-        "Jiayang Gao",
-        "Jun Chen",
-        "Jia Wang"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-09T17:41:41Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15358v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15358v1",
-      "source": "arxiv",
-      "title": "Capacity, Optimal Inputs, and Support Transitions for the Peak-Constrained Discrete-Time Poisson Channel",
-      "url": "https://arxiv.org/abs/2612.15358v1"
-    },
-    {
-      "authors": [
-        "Piergiulio Tempesta"
-      ],
-      "category": "math-ph",
-      "date": "2026-12-09T17:40:33Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15356v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15356v1",
-      "source": "arxiv",
-      "title": "A Group Entropy for Factorially Growing Systems via the Inverse of the Gamma Function",
-      "url": "https://arxiv.org/abs/2612.15356v1"
-    },
-    {
-      "authors": [
-        "Kevin Zelaya",
-        "Rasool Keshavarz",
-        "Negin Shariati",
-        "Mohammad-Ali Miri"
-      ],
-      "category": "physics.app-ph",
-      "date": "2026-12-09T17:33:10Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15349v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15349v1",
-      "source": "arxiv",
-      "title": "Robust Phase Retrieval via Programmable Unitary Projections",
-      "url": "https://arxiv.org/abs/2612.15349v1"
-    },
-    {
-      "authors": [
-        "Yuya Uezato"
-      ],
-      "category": "cs.FL",
-      "date": "2026-12-09T17:07:35Z",
-      "first_seen_date": "2026-12-10",
-      "id": "http://arxiv.org/abs/2612.15314v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.15314v1",
-      "source": "arxiv",
-      "title": "Unsafe Higher-Order Recursion Schemes Can Generate Non-Context-Sensitive Word Languages",
-      "url": "https://arxiv.org/abs/2612.15314v1"
     }
   ],
-  "total_before_cap": 622
+  "total_before_cap": 632
 }

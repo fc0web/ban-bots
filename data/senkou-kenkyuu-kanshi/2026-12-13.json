@@ -1,0 +1,186 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 0,
+        "raw": 0
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-13T18:44:22+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Eshiev, Asylbek Kayimovich",
+        "Gulomzhonov, Odiljon Rakhimjan ugli",
+        "Raimova, Ainura Bolotbekovna",
+        "Zhutanova, Gulmira Atanbekovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-13",
+      "id": "25150013",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ECONOMIC ABUSE WITHIN THE FAMILY AS A FORM OF DOMESTIC VIOLENCE",
+      "url": "https://zenodo.org/records/25150013"
+    },
+    {
+      "authors": [
+        "Yu, Yi"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-13",
+      "id": "25149652",
+      "license": "",
+      "source": "zenodo",
+      "title": "Abrikosov ratio on compatible triangular magnetic tori: manuscript and verification files",
+      "url": "https://zenodo.org/records/25149652"
+    },
+    {
+      "authors": [
+        "Eshiev, Asylbek Kayimovich",
+        "Gulomzhonov, Odiljon Rakhimjan ugli",
+        "Raimova, Ainura Bolotbekovna",
+        "Zhutanova, Gulmira Atanbekovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-13",
+      "id": "25150002",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE SYMBOLIC SPHERE AS A FACTOR OF CULTURAL VIOLENCE IN SOCIETY",
+      "url": "https://zenodo.org/records/25150002"
+    },
+    {
+      "authors": [
+        "KHODAR, Ayoub"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-13",
+      "id": "25149139",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Settled by Omission: question set, model answers and coding data",
+      "url": "https://zenodo.org/records/25149139"
+    },
+    {
+      "authors": [
+        "Sachin S Chinchorkar1, Dr. Mala.C. Patil2*, Dr. M. Ramasamy3 and Dr. P. Kohila4"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-13",
+      "id": "25149896",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Artificial Intelligence and Precision Livestock Farming: Technologies for Sustainable Animal Production",
+      "url": "https://zenodo.org/records/25149896"
+    },
+    {
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "category": "Lesson",
+      "date": "2026-12-13",
+      "id": "25144972",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CNNs, Object Detection & Segmentation: From ResNet to YOLO and SAM",
+      "url": "https://zenodo.org/records/25144972"
+    },
+    {
+      "authors": [
+        "Nyandwi, Vedaste",
+        "Twagirayezu, Edmond"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-13",
+      "id": "25147162",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Variation of water physicochemical properties, nutrients, and potentially toxic elements across short rainy and short dry seasons in Nyabugogo and Nyabarongo tropical wetlands in Rwanda",
+      "url": "https://zenodo.org/records/25147162"
+    },
+    {
+      "authors": [
+        "Shan, Shamiul Hoque"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-13",
+      "id": "25149684",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "THE GEOMETRIC INVARIANCE OF CRANIOFACIAL TOPOGRAPHY AND METROLOGICAL CASCADE PARADOX",
+      "url": "https://zenodo.org/records/25149684"
+    },
+    {
+      "authors": [
+        "de Mattos Nascimento, Daniel Luiz"
+      ],
+      "category": "Software documentation",
+      "date": "2026-12-13",
+      "id": "25149171",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "An OWL Ontology Linking European Interoperability Principles to ReSOLVE Strategies for Circular Operations and Supply Chain Management",
+      "url": "https://zenodo.org/records/25149171"
+    },
+    {
+      "authors": [
+        "Shao, Zehui",
+        "Zhu, Enqiang",
+        "Wang, Shaohui"
+      ],
+      "category": "Software",
+      "date": "2026-12-13",
+      "id": "25149556",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Verification software and data for \"Exact planar Turán numbers for two quasi-double stars\"",
+      "url": "https://zenodo.org/records/25149556"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

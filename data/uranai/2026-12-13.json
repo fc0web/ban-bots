@@ -1,0 +1,91 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 8,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 8,
+        "raw": 8
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 0
+      }
+    },
+    "new_today": 2,
+    "newly_added_this_run": 2,
+    "raw_fetched": 8,
+    "seen_previously": 6
+  },
+  "fetched_at": "2026-12-13T18:44:25+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Nakidde G",
+        "Kamoga R",
+        "Kumakech E",
+        "Mugisha JF"
+      ],
+      "category": "International journal of women's health",
+      "date": "2026",
+      "id": "pubmed:43178939",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Beyond the Hospital: Therapeutic Pluralism and Complementary and Alternative Medicine Use as Healing Pathways for Maternal Mental Illness in Southwestern Uganda.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178939/"
+    },
+    {
+      "authors": [
+        "Alkouatli C",
+        "Prieto-González P",
+        "Tulbah S"
+      ],
+      "category": "Frontiers in global women's health",
+      "date": "2026",
+      "id": "pubmed:43178518",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Advances and aspirations: undergraduate women's descriptions of their physical activity in Saudi Arabia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178518/"
+    }
+  ],
+  "source": "pubmed+rss"
+}
