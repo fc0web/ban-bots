@@ -1,0 +1,488 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 42,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 12,
+        "raw": 12
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 30,
+    "newly_added_this_run": 30,
+    "raw_fetched": 42,
+    "seen_previously": 12
+  },
+  "fetched_at": "2026-12-14T19:06:57+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Jop Briët",
+        "Davi Castro-Silva",
+        "Arkopal Dutt",
+        "Tom Gur"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-11T18:48:05Z",
+      "id": "http://arxiv.org/abs/2612.18993v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18993v1",
+      "source": "arxiv",
+      "title": "Additive Combinatorics and Quantum Information Theory",
+      "url": "https://arxiv.org/abs/2612.18993v1"
+    },
+    {
+      "authors": [
+        "Adeel Mahmood",
+        "Aaron B. Wagner",
+        "Mark M. Wilde"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-11T18:31:35Z",
+      "id": "http://arxiv.org/abs/2612.18969v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18969v1",
+      "source": "arxiv",
+      "title": "Photon-number fluctuations and exact capacity corrections for quantum optical communication",
+      "url": "https://arxiv.org/abs/2612.18969v1"
+    },
+    {
+      "authors": [
+        "Lukas Grätz",
+        "Reiner Hähnle"
+      ],
+      "category": "cs.SE",
+      "date": "2026-12-11T17:27:38Z",
+      "id": "http://arxiv.org/abs/2612.18879v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18879v1",
+      "source": "arxiv",
+      "title": "Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)",
+      "url": "https://arxiv.org/abs/2612.18879v1"
+    },
+    {
+      "authors": [
+        "Joseph Rowan",
+        "Ashish J. Khisti"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T17:16:32Z",
+      "id": "http://arxiv.org/abs/2612.18863v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18863v1",
+      "source": "arxiv",
+      "title": "Polar-Coded Importance Sampling for Scalable Approximate Channel Simulation",
+      "url": "https://arxiv.org/abs/2612.18863v1"
+    },
+    {
+      "authors": [
+        "Xinyu Chen",
+        "Yiming Ma"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T16:57:52Z",
+      "id": "http://arxiv.org/abs/2612.18822v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18822v1",
+      "source": "arxiv",
+      "title": "When Do Unlabeled States Improve Markov Prediction?",
+      "url": "https://arxiv.org/abs/2612.18822v1"
+    },
+    {
+      "authors": [
+        "Aananth Venkatesh",
+        "Saurabh Agarwal",
+        "Yoga Sri Varshan Varadharajan",
+        "Aditya Akella"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-11T16:32:14Z",
+      "id": "http://arxiv.org/abs/2612.18795v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18795v1",
+      "source": "arxiv",
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "url": "https://arxiv.org/abs/2612.18795v1"
+    },
+    {
+      "authors": [
+        "Guillaume Baudart",
+        "Louis Mandel",
+        "Christine Tasson"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-11T15:49:42Z",
+      "id": "http://arxiv.org/abs/2612.18722v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18722v1",
+      "source": "arxiv",
+      "title": "Mutual Recursion on Values in a First-Order Probabilistic Language",
+      "url": "https://arxiv.org/abs/2612.18722v1"
+    },
+    {
+      "authors": [
+        "Olivier Massicot",
+        "Giulia Cervia",
+        "Maël Le Treust"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T15:29:09Z",
+      "id": "http://arxiv.org/abs/2612.18691v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18691v1",
+      "source": "arxiv",
+      "title": "A converse result for empirical coordination in the finite-blocklength regime---Extended version",
+      "url": "https://arxiv.org/abs/2612.18691v1"
+    },
+    {
+      "authors": [
+        "Vladislav Grauman",
+        "Ivan Sobolev"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T15:23:23Z",
+      "id": "http://arxiv.org/abs/2612.18678v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18678v1",
+      "source": "arxiv",
+      "title": "Binary distance-five codes via affine-fiber extensions of quadratic APN graphs",
+      "url": "https://arxiv.org/abs/2612.18678v1"
+    },
+    {
+      "authors": [
+        "Bo-Syun Pan",
+        "Zhihan Zhang",
+        "Senrui Chen",
+        "John Preskill"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-11T15:17:56Z",
+      "id": "http://arxiv.org/abs/2612.18669v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18669v1",
+      "source": "arxiv",
+      "title": "Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning",
+      "url": "https://arxiv.org/abs/2612.18669v1"
+    },
+    {
+      "authors": [
+        "Stefan Mengel",
+        "Harry Vinall-Smeeth"
+      ],
+      "category": "cs.DB",
+      "date": "2026-12-11T14:59:22Z",
+      "id": "http://arxiv.org/abs/2612.18629v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18629v1",
+      "source": "arxiv",
+      "title": "New Compilation Lower Bounds for Lineages",
+      "url": "https://arxiv.org/abs/2612.18629v1"
+    },
+    {
+      "authors": [
+        "Torben Amtoft",
+        "Anindya Banerjee"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-11T13:38:43Z",
+      "id": "http://arxiv.org/abs/2612.18508v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18508v1",
+      "source": "arxiv",
+      "title": "Semantic Reasoning About Probabilistic Correlations",
+      "url": "https://arxiv.org/abs/2612.18508v1"
+    },
+    {
+      "authors": [
+        "Setareh Harfi",
+        "Hadi Shafei"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-11T13:09:53Z",
+      "id": "http://arxiv.org/abs/2612.18470v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18470v1",
+      "source": "arxiv",
+      "title": "Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions",
+      "url": "https://arxiv.org/abs/2612.18470v1"
+    },
+    {
+      "authors": [
+        "Ferdinando Zullo"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T11:37:56Z",
+      "id": "http://arxiv.org/abs/2612.18372v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18372v1",
+      "source": "arxiv",
+      "title": "Random Puncturings of MRD Codes and the Ultimate GM-MRD Conjecture",
+      "url": "https://arxiv.org/abs/2612.18372v1"
+    },
+    {
+      "authors": [
+        "Atsuki Nagao",
+        "Hirotaka Ono",
+        "Kazuhisa Seto",
+        "Karin Umebayashi"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-11T11:28:09Z",
+      "id": "http://arxiv.org/abs/2612.18364v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18364v1",
+      "source": "arxiv",
+      "title": "Pre-assignment Problem for a Unique Hamiltonian Cycle",
+      "url": "https://arxiv.org/abs/2612.18364v1"
+    },
+    {
+      "authors": [
+        "Recep Can Yavas",
+        "Vincent Y. F. Tan"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T11:18:36Z",
+      "id": "http://arxiv.org/abs/2612.18352v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18352v1",
+      "source": "arxiv",
+      "title": "Second-Order Asymptotics of the Maximum Weighted Sum Rate for Discrete Memoryless Multiple-Access Channels",
+      "url": "https://arxiv.org/abs/2612.18352v1"
+    },
+    {
+      "authors": [
+        "Javad Haghighat",
+        "Tolga M. Duman"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T11:18:08Z",
+      "id": "http://arxiv.org/abs/2612.18351v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18351v1",
+      "source": "arxiv",
+      "title": "Error Rate Analysis of Coded Transmission over Deletion Channels with Applications to DNA Storage",
+      "url": "https://arxiv.org/abs/2612.18351v1"
+    },
+    {
+      "authors": [
+        "Gaoyuan Zhang",
+        "Xinyao Tang",
+        "Weiguang Wang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-11T09:34:20Z",
+      "id": "http://arxiv.org/abs/2612.18224v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18224v1",
+      "source": "arxiv",
+      "title": "An Information-Theoretic Approach to Constellation Rotation for Secure Communication in MIMO Networks",
+      "url": "https://arxiv.org/abs/2612.18224v1"
+    },
+    {
+      "authors": [
+        "Siyuan Tao",
+        "Chungong Yu",
+        "Dongbo Bu"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-11T09:27:54Z",
+      "id": "http://arxiv.org/abs/2612.18218v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18218v1",
+      "source": "arxiv",
+      "title": "NP-Completeness of Recognizing Planar B_2-CPG Graphs",
+      "url": "https://arxiv.org/abs/2612.18218v1"
+    },
+    {
+      "authors": [
+        "Kimon Antonios Provatas",
+        "Ilias Georgakopoulos-Soares",
+        "Samuel-Karim Elyes Benhamou"
+      ],
+      "category": "cs.CR",
+      "date": "2026-12-11T09:12:37Z",
+      "id": "http://arxiv.org/abs/2612.18194v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18194v1",
+      "source": "arxiv",
+      "title": "CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs",
+      "url": "https://arxiv.org/abs/2612.18194v1"
+    },
+    {
+      "authors": [
+        "Bakiyeva Xilolova Sapoyevna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "id": "25186158",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MUSTAQILLIK YILLARIDA BOLALAR KITOBXONLIGINI RIVOJLANTIRISHNING PEDAGOGIK ASOSLARI",
+      "url": "https://zenodo.org/records/25186158"
+    },
+    {
+      "authors": [
+        "AGYAT AGYANI, VEDANTA 2.0 AGYAT AGYA NI"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-14",
+      "id": "25185619",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "VEDANTA 2.0 - PHILOSOPHICAL SCIENCE: THE BROADER DEFINITION OF SCIENCE AND THE LANGUAGE OF EXISTENCE - A Systematic Study of the Language of Existence, Love, and Subtle Signals",
+      "url": "https://zenodo.org/records/25185619"
+    },
+    {
+      "authors": [
+        "Truong, Khanh Duy",
+        "Le, Manh Thanh",
+        "Dang, Tri Nguyen",
+        "Nguyen, Dinh Hoa Cuong",
+        "Mai, Xuan Van",
+        "Nguyen, Ngoc Thanh",
+        "Nguyen, Tuong Tri"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-14",
+      "id": "25184651",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code and simulation data for: Candidate-Plan PPO for Relay Scheduling in a Buffered Agricultural Networked Control System",
+      "url": "https://zenodo.org/records/25184651"
+    },
+    {
+      "authors": [
+        "Xakimova, Ozoda Abduvahob qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "id": "25185835",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KIMYO YÖNALIŞI TALABALARINING NAZARIY BILIM VA ILMIY-TADQIQOT KÖNIKMALARINI INTEGRATSIYALAŞ METODIKASI",
+      "url": "https://zenodo.org/records/25185835"
+    },
+    {
+      "authors": [
+        "Deb, Sanyukta"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-14",
+      "id": "25185646",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Global Hydraulic Injection Molding Machine Market: Servo-Hydraulic Innovation, Energy-Efficient Manufacturing, and Growth Opportunities",
+      "url": "https://zenodo.org/records/25185646"
+    },
+    {
+      "authors": [
+        "Allen, Liz",
+        "Barbour, Virginia",
+        "Cobey, Kelly",
+        "Borrell-Damián, Lidia",
+        "Firth, Catriona",
+        "Lawrence, Rebecca",
+        "Lima, Giovanna",
+        "McGuirk, Shawn",
+        "Morris, James",
+        "Trinh, Anh-Khoi",
+        "Uwineza, Joséphine",
+        "Dube, Nosisa"
+      ],
+      "category": "Publication",
+      "date": "2026-12-14",
+      "id": "20758689",
+      "license": "cc-by-nc-4.0",
+      "source": "zenodo",
+      "title": "研究資金配分機関における責任ある研究評価(RRA)実践ガイド",
+      "url": "https://zenodo.org/records/20758689"
+    },
+    {
+      "authors": [
+        "Dusqobilova, Asila",
+        "Ilmiy, rahbar: Avazova Dilfuza Ravshanovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-14",
+      "id": "25185631",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "XVI ASR BOSHLARIDAGI SIYOSIY JARAYONLARNING \"BOBURNOMA\", \"SHAYBONIYNOMA\" VA \"YULDUZLI TUNLAR\" ASARLARIDA AKS ETISHI: QIYOSIY-POETIK TAHLIL",
+      "url": "https://zenodo.org/records/25185631"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-14",
+      "id": "25185617",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "fbc_curation: Reproducibility of constraint-based models",
+      "url": "https://zenodo.org/records/25185617"
+    },
+    {
+      "authors": [
+        "Tate, John R."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "id": "25185549",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "An Ultimate from Immanence: Lotus Buddhism Redefined for a Secular Worldview",
+      "url": "https://zenodo.org/records/25185549"
+    },
+    {
+      "authors": [
+        "Nguyen Thi Ngoc Tu"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "id": "25185532",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exploring Vietnamese EFL Teachers' Attitudes Toward Well-Being and Factors Influencing their Well-Being in Online Teaching Environments",
+      "url": "https://zenodo.org/records/25185532"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

@@ -1,0 +1,236 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 15,
+    "newly_added_this_run": 15,
+    "raw_fetched": 30,
+    "seen_previously": 15
+  },
+  "fetched_at": "2026-12-14T19:06:42+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Oleg N. Kirillov"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T18:39:04Z",
+      "id": "http://arxiv.org/abs/2612.18982v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18982v1",
+      "source": "arxiv",
+      "title": "Why $\\sqrt{2}$ has no Ford circle",
+      "url": "https://arxiv.org/abs/2612.18982v1"
+    },
+    {
+      "authors": [
+        "Chlo{é} Brismontier"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T10:17:35Z",
+      "id": "http://arxiv.org/abs/2612.18272v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18272v1",
+      "source": "arxiv",
+      "title": "Implicit Mechanisms in Mathematics Assessment: A Gendered Didactic Analysis through an approach of mathematical affect",
+      "url": "https://arxiv.org/abs/2612.18272v1"
+    },
+    {
+      "authors": [
+        "Changjian Xie"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T02:45:38Z",
+      "id": "http://arxiv.org/abs/2612.17890v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17890v1",
+      "source": "arxiv",
+      "title": "The Fast-Fooding of Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.17890v1"
+    },
+    {
+      "authors": [
+        "Michael Beeson"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-10T17:44:19Z",
+      "id": "http://arxiv.org/abs/2612.17518v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17518v1",
+      "source": "arxiv",
+      "title": "Euclid's Circles: The Case of the Missing Axioms",
+      "url": "https://arxiv.org/abs/2612.17518v1"
+    },
+    {
+      "authors": [
+        "Alexis Gautreau",
+        "Dominique Heguiaphal"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-08T08:45:22Z",
+      "id": "http://arxiv.org/abs/2612.17717v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17717v1",
+      "source": "arxiv",
+      "title": "Doubling the square with Plato",
+      "url": "https://arxiv.org/abs/2612.17717v1"
+    },
+    {
+      "authors": [
+        "Jurayeva Feruza Ilxamovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "id": "25186066",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "RAQAMLI MEDIAMUHITDA O'QUVCHILARNING TANQIDIY FIKRLASH KOMPETENSIYASINI RIVOJLANTIRISH TEXNOLOGIYASI",
+      "url": "https://zenodo.org/records/25186066"
+    },
+    {
+      "authors": [
+        "Truong, Khanh Duy",
+        "Le, Manh Thanh",
+        "Dang, Tri Nguyen",
+        "Nguyen, Dinh Hoa Cuong",
+        "Mai, Xuan Van",
+        "Nguyen, Ngoc Thanh",
+        "Nguyen, Tuong Tri"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-14",
+      "id": "25184651",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code and simulation data for: Candidate-Plan PPO for Relay Scheduling in a Buffered Agricultural Networked Control System",
+      "url": "https://zenodo.org/records/25184651"
+    },
+    {
+      "authors": [
+        "Kızılay, Ömer Can",
+        "Pektaş, Muhammet Yasin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-14",
+      "id": "25185011",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "3D-printable mandibular and individual tooth models for a reusable, low-cost tooth extraction simulator",
+      "url": "https://zenodo.org/records/25185011"
+    },
+    {
+      "authors": [
+        "Zakaria, Othmane"
+      ],
+      "category": "Journal article",
+      "date": "2025-06-30",
+      "id": "25185552",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exploring Artificial Intelligence in EFL Writing Students' Perceptions of Benefit Limitation at ENS-FEZ",
+      "url": "https://zenodo.org/records/25185552"
+    },
+    {
+      "authors": [
+        "Xakimova, Ozoda Abduvahob qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "id": "25185835",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KIMYO YÖNALIŞI TALABALARINING NAZARIY BILIM VA ILMIY-TADQIQOT KÖNIKMALARINI INTEGRATSIYALAŞ METODIKASI",
+      "url": "https://zenodo.org/records/25185835"
+    },
+    {
+      "authors": [
+        "Öztürk, Zeynep",
+        "Windrich, Julia",
+        "Sigalla, Laure",
+        "Kaiser, Jonas",
+        "Jilg, Hannah M. S.",
+        "Rodriguez Grillo, Sabrina",
+        "Franz, Simone",
+        "Ommert, Eva",
+        "Vidic, Roberta",
+        "Kollmann, Stefanie"
+      ],
+      "category": "Event",
+      "date": "2026-11-23",
+      "id": "24462464",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NFDI4Memory Summer School 2026: Poster Session",
+      "url": "https://zenodo.org/records/24462464"
+    },
+    {
+      "authors": [
+        "O'sanov Ikromjon Ibrohimjon o`g`li"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "id": "25185661",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UMUMTA'LIM MAKTABLARIDA MAQOM ASOSIDA O'QUVCHILARNING MUSIQIY MADANIYATINI RAQAMLI MUHITDA RIVOJLANTIRISH METODIKASI",
+      "url": "https://zenodo.org/records/25185661"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-14",
+      "id": "25185617",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "fbc_curation: Reproducibility of constraint-based models",
+      "url": "https://zenodo.org/records/25185617"
+    },
+    {
+      "authors": [
+        "Tate, John R."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "id": "25185549",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "An Ultimate from Immanence: Lotus Buddhism Redefined for a Secular Worldview",
+      "url": "https://zenodo.org/records/25185549"
+    },
+    {
+      "authors": [
+        "O'sanov Ikromjon Ibrohimjon o`g`li"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "id": "25185431",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UMUMTA'LIM MAKTABLARIDA MAQOM ASOSIDA O'QUVCHILARNING MUSIQIY MADANIYATINI RAQAMLI MUHITDA RIVOJLANTIRISH METODIKASI",
+      "url": "https://zenodo.org/records/25185431"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

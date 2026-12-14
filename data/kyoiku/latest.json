@@ -2,8 +2,225 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-13T18:44:12+09:00",
+  "generated_at": "2026-12-14T19:06:42+09:00",
   "records": [
+    {
+      "authors": [
+        "Oleg N. Kirillov"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T18:39:04Z",
+      "first_seen_date": "2026-12-14",
+      "id": "http://arxiv.org/abs/2612.18982v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18982v1",
+      "source": "arxiv",
+      "title": "Why $\\sqrt{2}$ has no Ford circle",
+      "url": "https://arxiv.org/abs/2612.18982v1"
+    },
+    {
+      "authors": [
+        "Chlo{é} Brismontier"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T10:17:35Z",
+      "first_seen_date": "2026-12-14",
+      "id": "http://arxiv.org/abs/2612.18272v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18272v1",
+      "source": "arxiv",
+      "title": "Implicit Mechanisms in Mathematics Assessment: A Gendered Didactic Analysis through an approach of mathematical affect",
+      "url": "https://arxiv.org/abs/2612.18272v1"
+    },
+    {
+      "authors": [
+        "Changjian Xie"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T02:45:38Z",
+      "first_seen_date": "2026-12-14",
+      "id": "http://arxiv.org/abs/2612.17890v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17890v1",
+      "source": "arxiv",
+      "title": "The Fast-Fooding of Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.17890v1"
+    },
+    {
+      "authors": [
+        "Michael Beeson"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-10T17:44:19Z",
+      "first_seen_date": "2026-12-14",
+      "id": "http://arxiv.org/abs/2612.17518v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17518v1",
+      "source": "arxiv",
+      "title": "Euclid's Circles: The Case of the Missing Axioms",
+      "url": "https://arxiv.org/abs/2612.17518v1"
+    },
+    {
+      "authors": [
+        "Alexis Gautreau",
+        "Dominique Heguiaphal"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-08T08:45:22Z",
+      "first_seen_date": "2026-12-14",
+      "id": "http://arxiv.org/abs/2612.17717v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17717v1",
+      "source": "arxiv",
+      "title": "Doubling the square with Plato",
+      "url": "https://arxiv.org/abs/2612.17717v1"
+    },
+    {
+      "authors": [
+        "Jurayeva Feruza Ilxamovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "first_seen_date": "2026-12-14",
+      "id": "25186066",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "RAQAMLI MEDIAMUHITDA O'QUVCHILARNING TANQIDIY FIKRLASH KOMPETENSIYASINI RIVOJLANTIRISH TEXNOLOGIYASI",
+      "url": "https://zenodo.org/records/25186066"
+    },
+    {
+      "authors": [
+        "Truong, Khanh Duy",
+        "Le, Manh Thanh",
+        "Dang, Tri Nguyen",
+        "Nguyen, Dinh Hoa Cuong",
+        "Mai, Xuan Van",
+        "Nguyen, Ngoc Thanh",
+        "Nguyen, Tuong Tri"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-14",
+      "first_seen_date": "2026-12-14",
+      "id": "25184651",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code and simulation data for: Candidate-Plan PPO for Relay Scheduling in a Buffered Agricultural Networked Control System",
+      "url": "https://zenodo.org/records/25184651"
+    },
+    {
+      "authors": [
+        "Kızılay, Ömer Can",
+        "Pektaş, Muhammet Yasin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-14",
+      "first_seen_date": "2026-12-14",
+      "id": "25185011",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "3D-printable mandibular and individual tooth models for a reusable, low-cost tooth extraction simulator",
+      "url": "https://zenodo.org/records/25185011"
+    },
+    {
+      "authors": [
+        "Zakaria, Othmane"
+      ],
+      "category": "Journal article",
+      "date": "2025-06-30",
+      "first_seen_date": "2026-12-14",
+      "id": "25185552",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exploring Artificial Intelligence in EFL Writing Students' Perceptions of Benefit Limitation at ENS-FEZ",
+      "url": "https://zenodo.org/records/25185552"
+    },
+    {
+      "authors": [
+        "Xakimova, Ozoda Abduvahob qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "first_seen_date": "2026-12-14",
+      "id": "25185835",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KIMYO YÖNALIŞI TALABALARINING NAZARIY BILIM VA ILMIY-TADQIQOT KÖNIKMALARINI INTEGRATSIYALAŞ METODIKASI",
+      "url": "https://zenodo.org/records/25185835"
+    },
+    {
+      "authors": [
+        "Öztürk, Zeynep",
+        "Windrich, Julia",
+        "Sigalla, Laure",
+        "Kaiser, Jonas",
+        "Jilg, Hannah M. S.",
+        "Rodriguez Grillo, Sabrina",
+        "Franz, Simone",
+        "Ommert, Eva",
+        "Vidic, Roberta",
+        "Kollmann, Stefanie"
+      ],
+      "category": "Event",
+      "date": "2026-11-23",
+      "first_seen_date": "2026-12-14",
+      "id": "24462464",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NFDI4Memory Summer School 2026: Poster Session",
+      "url": "https://zenodo.org/records/24462464"
+    },
+    {
+      "authors": [
+        "O'sanov Ikromjon Ibrohimjon o`g`li"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "first_seen_date": "2026-12-14",
+      "id": "25185661",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UMUMTA'LIM MAKTABLARIDA MAQOM ASOSIDA O'QUVCHILARNING MUSIQIY MADANIYATINI RAQAMLI MUHITDA RIVOJLANTIRISH METODIKASI",
+      "url": "https://zenodo.org/records/25185661"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-14",
+      "first_seen_date": "2026-12-14",
+      "id": "25185617",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "fbc_curation: Reproducibility of constraint-based models",
+      "url": "https://zenodo.org/records/25185617"
+    },
+    {
+      "authors": [
+        "Tate, John R."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-14",
+      "first_seen_date": "2026-12-14",
+      "id": "25185549",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "An Ultimate from Immanence: Lotus Buddhism Redefined for a Secular Worldview",
+      "url": "https://zenodo.org/records/25185549"
+    },
+    {
+      "authors": [
+        "O'sanov Ikromjon Ibrohimjon o`g`li"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-04",
+      "first_seen_date": "2026-12-14",
+      "id": "25185431",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UMUMTA'LIM MAKTABLARIDA MAQOM ASOSIDA O'QUVCHILARNING MUSIQIY MADANIYATINI RAQAMLI MUHITDA RIVOJLANTIRISH METODIKASI",
+      "url": "https://zenodo.org/records/25185431"
+    },
     {
       "authors": [
         "Eshiev, Asylbek Kayimovich",
@@ -505,237 +722,7 @@
       "source": "zenodo",
       "title": "Basque and Occitan in the new global context Some reflections on language coexistence in multilingual education",
       "url": "https://zenodo.org/records/25046309"
-    },
-    {
-      "authors": [
-        "Mirzayeva, Nodirabegim A'zamjon qizi"
-      ],
-      "category": "Annotation collection",
-      "date": "2026-11-15",
-      "first_seen_date": "2026-12-10",
-      "id": "25046430",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "SHAXS VA SUN'IY INTELLEKTNING PSIXOLOGIK JIHATLARI",
-      "url": "https://zenodo.org/records/25046430"
-    },
-    {
-      "authors": [
-        "Ekebuisi, Ada Chinwendu",
-        "Ekwe, Michael Chidiebele",
-        "Alpheaus, Ogechi Eberechi"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-10",
-      "first_seen_date": "2026-12-10",
-      "id": "25045724",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Public Revenue and Government Expenditure on Nigeria's National Security: An Empirical Investigation",
-      "url": "https://zenodo.org/records/25045724"
-    },
-    {
-      "authors": [
-        "Sekulić Kelhar, Stella"
-      ],
-      "category": "Other",
-      "date": "2026-12-10",
-      "first_seen_date": "2026-12-10",
-      "id": "25046442",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Supplementary Results Tables for the article \"Oral health promoters' perspectives on implementing Slovenia's national preventive program for children and adolescents\"",
-      "url": "https://zenodo.org/records/25046442"
-    },
-    {
-      "authors": [
-        "Hu, Xia",
-        "Zhang, Li-Jie",
-        "Zhang, Bing-Lan",
-        "Lin, Mei-Ying"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-10",
-      "first_seen_date": "2026-12-10",
-      "id": "25045864",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Some new localities of Chinese longhorn beetles, part 3 (Coleoptera, Cerambycidae)",
-      "url": "https://zenodo.org/records/25045864"
-    },
-    {
-      "authors": [
-        "Saidaliyeva, Zarina",
-        "Yapiyev, Vadim",
-        "Ongdas, Nurlan",
-        "Zhiyenbek, Abdikaiym",
-        "Koriche, Sifan A.",
-        "Prikaziuk, Egor",
-        "Kozhikov, Didar",
-        "Kongrat, Yerulan",
-        "Zhanabayeva, Naziya",
-        "Nurmanova, Aruzhan",
-        "Abdrakhmanova, Madina"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-10",
-      "first_seen_date": "2026-12-10",
-      "id": "25045271",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Recent changes and trends in climate and streamflow across Kazakhstan",
-      "url": "https://zenodo.org/records/25045271"
-    },
-    {
-      "authors": [
-        "Lazarev, Maxim"
-      ],
-      "category": "Journal",
-      "date": "2026-12-10",
-      "first_seen_date": "2026-12-10",
-      "id": "25044869",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Humanity space. International almanac. Vol. 15, No 9",
-      "url": "https://zenodo.org/records/25044869"
-    },
-    {
-      "authors": [
-        "Andriyani, Yanti",
-        "Meitarice, Sonya",
-        "Husnah, Mirdatul",
-        "Saputra SY, Yandiko",
-        "Mahdiyah, Evfi"
-      ],
-      "category": "Other",
-      "date": "2026-12-10",
-      "first_seen_date": "2026-12-10",
-      "id": "25045385",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Supplementary Material for Conference Paper: \"Digital Innovation Hubs as Regional Innovation Orchestrators: Strengthening Collaborative Governance in Pekanbaru's Regional Innovation Ecosystem\"",
-      "url": "https://zenodo.org/records/25045385"
-    },
-    {
-      "authors": [
-        "Aravind Asok",
-        "Adrien Dubouloz",
-        "Matthias Wendt",
-        "Thor Wittich"
-      ],
-      "category": "math.AG",
-      "date": "2026-12-08T17:02:04Z",
-      "first_seen_date": "2026-12-09",
-      "id": "http://arxiv.org/abs/2612.13509v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.13509v1",
-      "source": "arxiv",
-      "title": "On biregular cancellation: reconsidering the theorem economy",
-      "url": "https://arxiv.org/abs/2612.13509v1"
-    },
-    {
-      "authors": [
-        "Érika Roldán"
-      ],
-      "category": "math.CO",
-      "date": "2026-12-08T10:50:41Z",
-      "first_seen_date": "2026-12-09",
-      "id": "http://arxiv.org/abs/2612.12915v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.12915v1",
-      "source": "arxiv",
-      "title": "The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds",
-      "url": "https://arxiv.org/abs/2612.12915v1"
-    },
-    {
-      "authors": [
-        "Fouad Zinoun"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-04T17:10:14Z",
-      "first_seen_date": "2026-12-09",
-      "id": "http://arxiv.org/abs/2612.11862v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.11862v1",
-      "source": "arxiv",
-      "title": "100 years of Lotka-Volterra, van der Pol and... Metropolis!",
-      "url": "https://arxiv.org/abs/2612.11862v1"
-    },
-    {
-      "authors": [
-        "Sivaprasad, Kollati",
-        "Archana, R. A.",
-        "Muni, T. Vijay",
-        "Sankaram, Ramoju Bheema",
-        "Sarma, S. Subramanya",
-        "Stephen, D. Silas",
-        "Anilkumar, K. B.",
-        "Suriyakrishnaan, K."
-      ],
-      "category": "Journal article",
-      "date": "2026-12-01",
-      "first_seen_date": "2026-12-09",
-      "id": "24996381",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "AI-assisted design and control of a landsman converter for electric vehicle charging applications with advanced power factor correction",
-      "url": "https://zenodo.org/records/24996381"
-    },
-    {
-      "authors": [
-        "Nozima Akramova"
-      ],
-      "category": "Journal article",
-      "date": "2026-03-17",
-      "first_seen_date": "2026-12-09",
-      "id": "24997773",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "CRITERIA AND INDICATORS FOR EVALUATING EDUCATIONAL SERVICE QUALITY IN MEDICAL HIGHER EDUCATION UNDER DIGITAL TRANSFORMATION",
-      "url": "https://zenodo.org/records/24997773"
-    },
-    {
-      "authors": [
-        "Pradhan, Sean",
-        "Yoon, Juha"
-      ],
-      "category": "Poster",
-      "date": "2026-11",
-      "first_seen_date": "2026-12-09",
-      "id": "24997612",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Integrating artificial intelligence into higher education curricula: Practical use cases in sport management",
-      "url": "https://zenodo.org/records/24997612"
-    },
-    {
-      "authors": [
-        "NWABUKO, Gloria Ehiaghe",
-        "Dagogo, LongJohn Alu"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-09",
-      "first_seen_date": "2026-12-09",
-      "id": "24997346",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Artificial Intelligence in Nigerian Higher Education: Prospects, Ethical Concerns and Implications for Educational Management",
-      "url": "https://zenodo.org/records/24997346"
-    },
-    {
-      "authors": [
-        "Mark Gerard D. Cristobal,",
-        "Nelita F. Belena, Phd.,"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-09",
-      "first_seen_date": "2026-12-09",
-      "id": "24997051",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Teacher's Classroom Strategies and the Behavioral Functioning of Mainstreamed Learners with Special Needs Education Needs: A Correlational Study",
-      "url": "https://zenodo.org/records/24997051"
     }
   ],
-  "total_before_cap": 385
+  "total_before_cap": 400
 }
