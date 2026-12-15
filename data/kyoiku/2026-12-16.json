@@ -1,0 +1,164 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 10,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 0,
+        "raw": 0
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 10,
+    "seen_previously": 0
+  },
+  "fetched_at": "2026-12-16T01:10:01+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Baur, John"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-15",
+      "id": "25244208",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A ten-color certificate for the van der Waerden lower bound W(10,3) > 950",
+      "url": "https://zenodo.org/records/25244208"
+    },
+    {
+      "authors": [
+        "Bouso Rivas, Tamara"
+      ],
+      "category": "Poster",
+      "date": "2026-12-11",
+      "id": "25098639",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Filoloxía: linguas, literaturas e culturas nun mundo global. Cartel de orientación universitaria da Facultade de Filoloxía da USC",
+      "url": "https://zenodo.org/records/25098639"
+    },
+    {
+      "authors": [
+        "Abrosimov, Nikolay",
+        "Ogarko, Vitaliy"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-15",
+      "id": "25245646",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Volume maxima and irrational dihedral angles for ideal polyhedra with eight to twelve vertices",
+      "url": "https://zenodo.org/records/25245646"
+    },
+    {
+      "authors": [
+        "Pajo, Paul"
+      ],
+      "category": "Publication",
+      "date": "2026-12-16",
+      "id": "25245650",
+      "license": "cc-by-nc-sa-4.0",
+      "source": "zenodo",
+      "title": "Auditing AI-generated Lean 4 formalizations: the audit bundle",
+      "url": "https://zenodo.org/records/25245650"
+    },
+    {
+      "authors": [
+        "Morado, Jhayzen Tristan S."
+      ],
+      "category": "Book",
+      "date": "2026-12-16",
+      "id": "23503595",
+      "license": "cc-by-nc-4.0",
+      "source": "zenodo",
+      "title": "Optics over Outcomes: How the Sangguniang Kabataan Is Built to Perform",
+      "url": "https://zenodo.org/records/23503595"
+    },
+    {
+      "authors": [
+        "Carrera Herrera, Xiomara Paola",
+        "Serrano Cueva, Víctor Manuel",
+        "Santacruz Moncayo, Samuel Benedetto"
+      ],
+      "category": "Book",
+      "date": "2026-12-15",
+      "id": "25245027",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "Educar para convivir: Ética, ciudadanía y cultura de paz",
+      "url": "https://zenodo.org/records/25245027"
+    },
+    {
+      "authors": [
+        "Ede, Lawrence Ibeabuchi",
+        "Onu, Hillary Chinedu"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-15",
+      "id": "25235829",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Household Education Opportunity Index (HEOI) Dataset for Nigeria from the 2023/2024 National Household Survey (Wave 5)",
+      "url": "https://zenodo.org/records/25235829"
+    },
+    {
+      "authors": [
+        "Ansuwar Yesuf",
+        "Zeru Bekele",
+        "Aschenaki Taddese",
+        "Dessalegn Wase",
+        "Zemikael Getu"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-15",
+      "id": "25244668",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Administrators' Self-Efficacy and Human Resource Management Practices in Ethiopian National Sport Federations: Job Satisfaction as an Indirect Link",
+      "url": "https://zenodo.org/records/25244668"
+    },
+    {
+      "authors": [
+        "Maksudova Gulnoz Olimovna"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-15",
+      "id": "25245583",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING INTERCULTURAL COMMUNICATIVE COMPETENCE IN ESP COURSES FOR STUDENTS OF NON-PHILOLOGICAL FIELDS",
+      "url": "https://zenodo.org/records/25245583"
+    },
+    {
+      "authors": [
+        "Carter, Helena",
+        "Roberts, Milan",
+        "Becker, Anders"
+      ],
+      "category": "Journal article",
+      "date": "2002-03-01",
+      "id": "25245471",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Poland under pressure: a postdoctoral study of assessment feedback quality",
+      "url": "https://zenodo.org/records/25245471"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

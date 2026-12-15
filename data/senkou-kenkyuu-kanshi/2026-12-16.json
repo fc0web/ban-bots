@@ -1,0 +1,220 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 23,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 0,
+        "raw": 0
+      },
+      "openalex": {
+        "after_filter": 13,
+        "raw": 13
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 11,
+    "newly_added_this_run": 11,
+    "raw_fetched": 23,
+    "seen_previously": 12
+  },
+  "fetched_at": "2026-12-16T01:11:23+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Sari, Rismita",
+        "Crayn, Darren M.",
+        "Dillon, Natalie L.",
+        "Gadek, Paul A.",
+        "Abell, Sandra"
+      ],
+      "category": "Figure",
+      "date": "2026-05-01",
+      "id": "25246089",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 4 in Garcinia cylindrocarpa sp. nov. and Garcinia morotaiensis sp. nov. (Clusiaceae), new species from Indonesia",
+      "url": "https://zenodo.org/records/25246089"
+    },
+    {
+      "authors": [
+        "Sari, Rismita",
+        "Crayn, Darren M.",
+        "Dillon, Natalie L.",
+        "Gadek, Paul A.",
+        "Abell, Sandra"
+      ],
+      "category": "Figure",
+      "date": "2026-05-01",
+      "id": "25246071",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 3 in Garcinia cylindrocarpa sp. nov. and Garcinia morotaiensis sp. nov. (Clusiaceae), new species from Indonesia",
+      "url": "https://zenodo.org/records/25246071"
+    },
+    {
+      "authors": [
+        "Sari, Rismita",
+        "Crayn, Darren M.",
+        "Dillon, Natalie L.",
+        "Gadek, Paul A.",
+        "Abell, Sandra"
+      ],
+      "category": "Figure",
+      "date": "2026-05-01",
+      "id": "25246057",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 2 in Garcinia cylindrocarpa sp. nov. and Garcinia morotaiensis sp. nov. (Clusiaceae), new species from Indonesia",
+      "url": "https://zenodo.org/records/25246057"
+    },
+    {
+      "authors": [
+        "Xiang, Chucheng"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-15",
+      "id": "25246007",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Five-part Borsuk partitions in four dimensions at small and large circumradius",
+      "url": "https://zenodo.org/records/25246007"
+    },
+    {
+      "authors": [
+        "Sari, Rismita",
+        "Crayn, Darren M.",
+        "Dillon, Natalie L.",
+        "Gadek, Paul A.",
+        "Abell, Sandra"
+      ],
+      "category": "Figure",
+      "date": "2026-05-01",
+      "id": "25246044",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 1 in Garcinia cylindrocarpa sp. nov. and Garcinia morotaiensis sp. nov. (Clusiaceae), new species from Indonesia",
+      "url": "https://zenodo.org/records/25246044"
+    },
+    {
+      "authors": [
+        "Sari, Rismita",
+        "Crayn, Darren M.",
+        "Dillon, Natalie L.",
+        "Gadek, Paul A.",
+        "Abell, Sandra"
+      ],
+      "category": "Journal article",
+      "date": "2026-05-01",
+      "id": "25245998",
+      "license": "",
+      "source": "zenodo",
+      "title": "Garcinia cylindrocarpa sp. nov. and Garcinia morotaiensis sp. nov. (Clusiaceae), new species from Indonesia",
+      "url": "https://zenodo.org/records/25245998"
+    },
+    {
+      "authors": [
+        "Guardamagna, Matteo",
+        "Hermansen, Erik",
+        "Carpenter, Jordan",
+        "Lykken, Christine M.",
+        "Dunn, Benjamin A.",
+        "Moser, Edvard I.",
+        "Moser, May-Britt"
+      ],
+      "category": "Software",
+      "date": "2026-12-15",
+      "id": "25245975",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "Code for: Toroidal topology of grid-cell activity precedes spatial navigation during development",
+      "url": "https://zenodo.org/records/25245975"
+    },
+    {
+      "authors": [
+        "Zhang, Minxuan"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-15",
+      "id": "25245299",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Increasing Compound Tropical Cyclone–Heat Extremes Despite Declining Cyclone Activity in the Greater Bay Area, China",
+      "url": "https://zenodo.org/records/25245299"
+    },
+    {
+      "authors": [
+        "Morado, Jhayzen Tristan S."
+      ],
+      "category": "Book",
+      "date": "2026-12-16",
+      "id": "23503595",
+      "license": "cc-by-nc-4.0",
+      "source": "zenodo",
+      "title": "Optics over Outcomes: How the Sangguniang Kabataan Is Built to Perform",
+      "url": "https://zenodo.org/records/23503595"
+    },
+    {
+      "authors": [
+        "Bouso Rivas, Tamara"
+      ],
+      "category": "Poster",
+      "date": "2026-12-11",
+      "id": "25100429",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Que segredos agochan as linguas? Investigación e transferencia en Filoloxía. Feira Educativa de Ribeira 2026",
+      "url": "https://zenodo.org/records/25100429"
+    },
+    {
+      "authors": [
+        "Ravindra Metta",
+        "Hrishikesh Karmarkar",
+        "Kumar Madhukar",
+        "Supratik Chakraborty",
+        "Samarjit Chakraborty"
+      ],
+      "category": "Software Testing and Debugging Techniques",
+      "date": "2026-12-15",
+      "id": "https://openalex.org/W7252215808",
+      "license": "",
+      "phrase": "non-termination",
+      "source": "openalex",
+      "title": "Recurrence-Seeking Tests for Non-Termination",
+      "url": "https://doi.org/10.1007/978-3-032-35638-3_5"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

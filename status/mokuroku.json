@@ -1,47 +1,47 @@
 {
   "alert": true,
-  "alert_count": 1,
+  "alert_count": 6,
   "color": "red",
   "counts": {
     "fx-ban": {
-      "after_filter": 5,
+      "after_filter": 4,
       "new": 0,
-      "raw": 87
+      "raw": 88
     },
     "game-ban": {
-      "after_filter": 2,
+      "after_filter": 0,
       "new": 0,
-      "raw": 15
+      "raw": 0
     },
     "kokoku-ban": {
       "after_filter": 0,
       "new": 0,
-      "raw": 163
+      "raw": 167
     },
     "kyoiku": {
-      "after_filter": 30,
-      "new": 15,
-      "raw": 30
+      "after_filter": 10,
+      "new": 10,
+      "raw": 10
     },
     "manga-anime-ban": {
-      "after_filter": 8,
+      "after_filter": 6,
       "new": 0,
-      "raw": 25
+      "raw": 10
     },
     "news-ban": {
-      "after_filter": 163,
-      "new": 18,
-      "raw": 163
+      "after_filter": 167,
+      "new": 21,
+      "raw": 167
     },
     "puzzle-ban": {
-      "after_filter": 4,
+      "after_filter": 0,
       "new": 0,
-      "raw": 20
+      "raw": 0
     },
     "senkou-kenkyuu-kanshi": {
-      "after_filter": 42,
-      "new": 30,
-      "raw": 42
+      "after_filter": 23,
+      "new": 11,
+      "raw": 23
     },
     "uranai": {
       "after_filter": 8,
@@ -49,22 +49,57 @@
       "raw": 8
     }
   },
-  "generated_at": "2026-12-14T19:07:11+09:00",
-  "ng": 1,
-  "ok": 7,
+  "generated_at": "2026-12-16T01:11:39+09:00",
+  "ng": 6,
+  "ok": 2,
   "problems": [
     {
-      "ban": "kokoku-ban",
-      "checked_at": "2026-12-14T19:06:40+09:00",
+      "ban": "game-ban",
+      "checked_at": "2026-12-16T01:09:57+09:00",
       "freq": "daily",
-      "reason": "after_filter=0 for 5 workdays",
+      "reason": "source_ok=false (arxiv:TimeoutError:The read operation timed out)",
+      "status": "ng"
+    },
+    {
+      "ban": "kokoku-ban",
+      "checked_at": "2026-12-16T01:10:00+09:00",
+      "freq": "daily",
+      "reason": "after_filter=0 for 6 workdays",
       "status": "warn"
     },
     {
-      "ban": "uranai",
-      "checked_at": "2026-12-14T19:07:00+09:00",
+      "ban": "kyoiku",
+      "checked_at": "2026-12-16T01:10:01+09:00",
       "freq": "daily",
-      "reason": "source_ok=false (rss:RuntimeError:https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 135, column 47)",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "manga-anime-ban",
+      "checked_at": "2026-12-16T01:10:29+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "puzzle-ban",
+      "checked_at": "2026-12-16T01:11:01+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:TimeoutError:The read operation timed out)",
+      "status": "ng"
+    },
+    {
+      "ban": "senkou-kenkyuu-kanshi",
+      "checked_at": "2026-12-16T01:11:23+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (arxiv:HTTPError:HTTP Error 429: Unknown Error)",
+      "status": "ng"
+    },
+    {
+      "ban": "uranai",
+      "checked_at": "2026-12-16T01:11:26+09:00",
+      "freq": "daily",
+      "reason": "source_ok=false (rss:RuntimeError:https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 162, column 47)",
       "status": "ng"
     }
   ],
