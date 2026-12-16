@@ -1,23 +1,23 @@
 {
   "ban": "uranai",
   "fetch_stats": {
-    "after_filter": 8,
+    "after_filter": 9,
     "by_source": {
       "pubmed": {
-        "after_filter": 8,
-        "raw": 8
+        "after_filter": 9,
+        "raw": 9
       },
       "rss": {
         "after_filter": 0,
-        "raw": 0
+        "raw": 20
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
-    "raw_fetched": 8,
-    "seen_previously": 8
+    "new_today": 2,
+    "newly_added_this_run": 2,
+    "raw_fetched": 29,
+    "seen_previously": 7
   },
-  "fetched_at": "2026-12-16T01:11:26+09:00",
+  "fetched_at": "2026-12-16T18:56:05+09:00",
   "params": {
     "pubmed": {
       "queries": [
@@ -52,6 +52,37 @@
     },
     "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "Liang M",
+        "Liu J",
+        "Barnum S"
+      ],
+      "category": "Journal of osteopathic medicine",
+      "date": "2026 Dec 16",
+      "id": "pubmed:43191131",
+      "license": "",
+      "mark": "未測",
+      "query": "Barnum effect",
+      "source": "pubmed",
+      "title": "The relationships between COMAT self-evaluation osteopathic principles and practice (OPP) and Clinical OPP examination performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191131/"
+    },
+    {
+      "authors": [
+        "Yavuz M"
+      ],
+      "category": "Journal of the history of biology",
+      "date": "2026 Dec 15",
+      "id": "pubmed:43190698",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Naming Life and Warranting Biological Laws: From Linnaeus' Biologi (1736) to Treviranus' Biologie (1802).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190698/"
+    }
+  ],
   "source": "pubmed+rss"
 }

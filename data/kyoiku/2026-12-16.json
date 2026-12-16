@@ -1,23 +1,23 @@
 {
   "ban": "kyoiku",
   "fetch_stats": {
-    "after_filter": 10,
+    "after_filter": 30,
     "by_source": {
       "arxiv": {
-        "after_filter": 0,
-        "raw": 0
+        "after_filter": 20,
+        "raw": 20
       },
       "zenodo": {
         "after_filter": 10,
         "raw": 10
       }
     },
-    "new_today": 10,
-    "newly_added_this_run": 10,
-    "raw_fetched": 10,
-    "seen_previously": 0
+    "new_today": 29,
+    "newly_added_this_run": 19,
+    "raw_fetched": 30,
+    "seen_previously": 11
   },
-  "fetched_at": "2026-12-16T01:10:01+09:00",
+  "fetched_at": "2026-12-16T18:55:51+09:00",
   "params": {
     "arxiv": {
       "category": "math.HO",
@@ -158,6 +158,274 @@
       "source": "zenodo",
       "title": "Poland under pressure: a postdoctoral study of assessment feedback quality",
       "url": "https://zenodo.org/records/25245471"
+    },
+    {
+      "authors": [
+        "Mengting Sun",
+        "Changjian Xie"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-15T07:47:37Z",
+      "id": "http://arxiv.org/abs/2612.23947v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.23947v1",
+      "source": "arxiv",
+      "title": "Linking Professional Development to Classroom Practices: A SEM Analysis of Teachers' Beliefs and Professional Learning Communities as Parallel Mediators",
+      "url": "https://arxiv.org/abs/2612.23947v1"
+    },
+    {
+      "authors": [
+        "Mark van Atten"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-13T16:30:42Z",
+      "id": "http://arxiv.org/abs/2612.20938v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20938v1",
+      "source": "arxiv",
+      "title": "Second order,second act: Brouwer's articulations of reflexive mathematics",
+      "url": "https://arxiv.org/abs/2612.20938v1"
+    },
+    {
+      "authors": [
+        "Stefan Harmeling"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-13T02:17:05Z",
+      "id": "http://arxiv.org/abs/2612.20362v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20362v1",
+      "source": "arxiv",
+      "title": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+      "url": "https://arxiv.org/abs/2612.20362v1"
+    },
+    {
+      "authors": [
+        "Jason Polak"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T23:21:46Z",
+      "id": "http://arxiv.org/abs/2612.20301v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20301v1",
+      "source": "arxiv",
+      "title": "The Deterioration of Mathematics by Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.20301v1"
+    },
+    {
+      "authors": [
+        "Anatoly Eydelzon"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T02:32:35Z",
+      "id": "http://arxiv.org/abs/2612.19572v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19572v1",
+      "source": "arxiv",
+      "title": "A Sharp Refinement and an Exact Symmetric Identity for an Inequality on the Sides of a Triangle",
+      "url": "https://arxiv.org/abs/2612.19572v1"
+    },
+    {
+      "authors": [
+        "Volkan Yildiz"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T01:01:51Z",
+      "id": "http://arxiv.org/abs/2612.19528v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19528v1",
+      "source": "arxiv",
+      "title": "The Alienation of Mathematics",
+      "url": "https://arxiv.org/abs/2612.19528v1"
+    },
+    {
+      "authors": [
+        "Shubho Banerjee"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T19:14:05Z",
+      "id": "http://arxiv.org/abs/2612.19285v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19285v1",
+      "source": "arxiv",
+      "title": "Sa and Pa: The Only Exact Symmetry of the 22 Shrutis in Hindustani Music",
+      "url": "https://arxiv.org/abs/2612.19285v1"
+    },
+    {
+      "authors": [
+        "Oleg N. Kirillov"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T18:39:04Z",
+      "id": "http://arxiv.org/abs/2612.18982v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18982v2",
+      "source": "arxiv",
+      "title": "Why $\\sqrt{2}$ has no Ford circle",
+      "url": "https://arxiv.org/abs/2612.18982v2"
+    },
+    {
+      "authors": [
+        "Fouad Zinoun"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-04T17:10:14Z",
+      "id": "http://arxiv.org/abs/2612.11862v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11862v2",
+      "source": "arxiv",
+      "title": "100 years of Lotka-Volterra, van der Pol and... Metropolis!",
+      "url": "https://arxiv.org/abs/2612.11862v2"
+    },
+    {
+      "authors": [
+        "Santos1, Ivy",
+        "Klein2, Rosa"
+      ],
+      "category": "Journal article",
+      "date": "2003-05-01",
+      "id": "25282155",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "School dropout prevention outcomes in Greece: evidence from postdoctoral research",
+      "url": "https://zenodo.org/records/25282155"
+    },
+    {
+      "authors": [
+        "Kalvodová, Aneta",
+        "Strnádková, Nikola",
+        "Hanuš, Jaroslav",
+        "Morandi, Mattia",
+        "Trešňáková, Petra",
+        "Viktorová, Jitka",
+        "Zbytovská, Jarmila"
+      ],
+      "category": "Journal article",
+      "date": "2026-11-19",
+      "id": "24129118",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Anti-inflammatory cerosome and lipid nanocapsule co-assemblies for skin barrier repair and drug delivery",
+      "url": "https://zenodo.org/records/24129118"
+    },
+    {
+      "authors": [
+        "Saparniiazov, Serhii"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-16",
+      "id": "25280904",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Fundamental Theory S. Mathematical Stage of TOES. Preservation and Loss of Information in Dynamical Systems",
+      "url": "https://zenodo.org/records/25280904"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-16",
+      "id": "25281804",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlsim: SBML simulation made easy",
+      "url": "https://zenodo.org/records/25281804"
+    },
+    {
+      "authors": [
+        "MUHAMMAD, ZAYYANU",
+        "MUHAMMAD KOKO, NURUDEEN",
+        "AMINU, MARYAM"
+      ],
+      "category": "Publication",
+      "date": "2026-03-20",
+      "id": "25280306",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INVESTMENT KNOWLEDGE AND RETIREMENT FINANCIAL PLANNING AMONG HEALTH SECTOR EMPLOYEES UNDER THE CONTRIBUTORY PENSION SCHEME AT UDUTH, SOKOTO",
+      "url": "https://zenodo.org/records/25280306"
+    },
+    {
+      "authors": [
+        "Fulgencio, Bea Katrina R.",
+        "Caburatan, Lorrenne C.",
+        "Mondejar, Eddie P.",
+        "Paglalunan, Ariel G.",
+        "Ponteras, Edilberto A.",
+        "Naive, Mark Arcebal K."
+      ],
+      "category": "Figure",
+      "date": "2026-10-09",
+      "id": "25281528",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 3 in A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
+      "url": "https://zenodo.org/records/25281528"
+    },
+    {
+      "authors": [
+        "Fulgencio, Bea Katrina R.",
+        "Caburatan, Lorrenne C.",
+        "Mondejar, Eddie P.",
+        "Paglalunan, Ariel G.",
+        "Ponteras, Edilberto A.",
+        "Naive, Mark Arcebal K."
+      ],
+      "category": "Figure",
+      "date": "2026-10-09",
+      "id": "25281521",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 2 in A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
+      "url": "https://zenodo.org/records/25281521"
+    },
+    {
+      "authors": [
+        "Fulgencio, Bea Katrina R.",
+        "Caburatan, Lorrenne C.",
+        "Mondejar, Eddie P.",
+        "Paglalunan, Ariel G.",
+        "Ponteras, Edilberto A.",
+        "Naive, Mark Arcebal K."
+      ],
+      "category": "Figure",
+      "date": "2026-10-09",
+      "id": "25281511",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 1 in A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
+      "url": "https://zenodo.org/records/25281511"
+    },
+    {
+      "authors": [
+        "Fulgencio, Bea Katrina R.",
+        "Caburatan, Lorrenne C.",
+        "Mondejar, Eddie P.",
+        "Paglalunan, Ariel G.",
+        "Ponteras, Edilberto A.",
+        "Naive, Mark Arcebal K."
+      ],
+      "category": "Journal article",
+      "date": "2026-10-09",
+      "id": "25281504",
+      "license": "",
+      "source": "zenodo",
+      "title": "A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
+      "url": "https://zenodo.org/records/25281504"
+    },
+    {
+      "authors": [
+        "Weber1, Anika",
+        "Anderson1, Mina"
+      ],
+      "category": "Journal article",
+      "date": "2003-04-01",
+      "id": "25281358",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "How Cuba can address secure federated learning: a postdoctoral inquiry",
+      "url": "https://zenodo.org/records/25281358"
     }
   ],
   "source": "arxiv+zenodo"

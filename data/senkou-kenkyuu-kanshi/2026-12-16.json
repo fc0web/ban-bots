@@ -1,11 +1,11 @@
 {
   "ban": "senkou-kenkyuu-kanshi",
   "fetch_stats": {
-    "after_filter": 23,
+    "after_filter": 43,
     "by_source": {
       "arxiv": {
-        "after_filter": 0,
-        "raw": 0
+        "after_filter": 20,
+        "raw": 20
       },
       "openalex": {
         "after_filter": 13,
@@ -16,12 +16,12 @@
         "raw": 10
       }
     },
-    "new_today": 11,
-    "newly_added_this_run": 11,
-    "raw_fetched": 23,
+    "new_today": 41,
+    "newly_added_this_run": 30,
+    "raw_fetched": 43,
     "seen_previously": 12
   },
-  "fetched_at": "2026-12-16T01:11:23+09:00",
+  "fetched_at": "2026-12-16T18:56:02+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -214,6 +214,440 @@
       "source": "openalex",
       "title": "Recurrence-Seeking Tests for Non-Termination",
       "url": "https://doi.org/10.1007/978-3-032-35638-3_5"
+    },
+    {
+      "authors": [
+        "Yukihiro Murakami"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-15T18:48:08Z",
+      "id": "http://arxiv.org/abs/2612.25105v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25105v1",
+      "source": "arxiv",
+      "title": "Number of Distinct Trees Displayed by a Tree-Child Network",
+      "url": "https://arxiv.org/abs/2612.25105v1"
+    },
+    {
+      "authors": [
+        "Vishal Singh",
+        "Mark M. Wilde"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T18:46:50Z",
+      "id": "http://arxiv.org/abs/2612.25102v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25102v1",
+      "source": "arxiv",
+      "title": "Two-way assisted quantum and secret-key capacities from bipartite state distillation",
+      "url": "https://arxiv.org/abs/2612.25102v1"
+    },
+    {
+      "authors": [
+        "Sujeet Bhalerao",
+        "Mayank Bhatia",
+        "Felix Leditzky"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T18:10:19Z",
+      "id": "http://arxiv.org/abs/2612.25015v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25015v1",
+      "source": "arxiv",
+      "title": "On the capacities of orthogonally covariant quantum channels",
+      "url": "https://arxiv.org/abs/2612.25015v1"
+    },
+    {
+      "authors": [
+        "Yoshiki Nakamura",
+        "Yuya Uezato"
+      ],
+      "category": "cs.DB",
+      "date": "2026-12-15T17:45:55Z",
+      "id": "http://arxiv.org/abs/2612.24969v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24969v1",
+      "source": "arxiv",
+      "title": "A Calculus of $(k-1)$-ary Relations for $k$-Variable First-Order Queries over Relations of Unbounded Arity: Query Evaluation via $(k-1)$-wise Matrix Products with Conditions",
+      "url": "https://arxiv.org/abs/2612.24969v1"
+    },
+    {
+      "authors": [
+        "Mario Berta",
+        "Hao-Chung Cheng"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T17:38:23Z",
+      "id": "http://arxiv.org/abs/2612.24957v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24957v1",
+      "source": "arxiv",
+      "title": "Second-order duality of entanglement-assisted quantum channel coding and simulation",
+      "url": "https://arxiv.org/abs/2612.24957v1"
+    },
+    {
+      "authors": [
+        "Ruiyang Chen"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T17:20:47Z",
+      "id": "http://arxiv.org/abs/2612.24922v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24922v1",
+      "source": "arxiv",
+      "title": "Universal linear images of entropy and rank cones",
+      "url": "https://arxiv.org/abs/2612.24922v1"
+    },
+    {
+      "authors": [
+        "Ruiyang Chen"
+      ],
+      "category": "cs.DB",
+      "date": "2026-12-15T17:20:29Z",
+      "id": "http://arxiv.org/abs/2612.24918v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24918v1",
+      "source": "arxiv",
+      "title": "Undecidability of bag query containment and unconditional linear information inequalities",
+      "url": "https://arxiv.org/abs/2612.24918v1"
+    },
+    {
+      "authors": [
+        "Rana Dbouk",
+        "Joe Germany",
+        "Amer E. Mouawad",
+        "Sara Najem"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-15T17:18:29Z",
+      "id": "http://arxiv.org/abs/2612.24914v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24914v1",
+      "source": "arxiv",
+      "title": "Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai",
+      "url": "https://arxiv.org/abs/2612.24914v1"
+    },
+    {
+      "authors": [
+        "Joseph Eremondi"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-15T16:35:11Z",
+      "id": "http://arxiv.org/abs/2612.24828v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24828v1",
+      "source": "arxiv",
+      "title": "Expanding Universes à la Tarski",
+      "url": "https://arxiv.org/abs/2612.24828v1"
+    },
+    {
+      "authors": [
+        "Steven Baldasty",
+        "Ernest Hyun",
+        "Quinn Grier",
+        "Will Yang",
+        "Christian Skalka",
+        "Joseph P. Near"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-15T16:27:37Z",
+      "id": "http://arxiv.org/abs/2612.24808v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24808v1",
+      "source": "arxiv",
+      "title": "TOPSPIN: A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems",
+      "url": "https://arxiv.org/abs/2612.24808v1"
+    },
+    {
+      "authors": [
+        "Anthony Gómez-Fonseca",
+        "Gretchen L. Matthews",
+        "Kirsten D. Morris",
+        "Tefjol Pllaha"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T16:22:55Z",
+      "id": "http://arxiv.org/abs/2612.24801v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24801v1",
+      "source": "arxiv",
+      "title": "Codes from $n$-adic Matrices: Structure and Operations",
+      "url": "https://arxiv.org/abs/2612.24801v1"
+    },
+    {
+      "authors": [
+        "Vu Khac Ky"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T16:16:54Z",
+      "id": "http://arxiv.org/abs/2612.24787v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24787v1",
+      "source": "arxiv",
+      "title": "Higher-Order Noise Stability on the Boolean Cube",
+      "url": "https://arxiv.org/abs/2612.24787v1"
+    },
+    {
+      "authors": [
+        "Zhi-Long Chen",
+        "Nicholas G. Hall"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-15T16:13:37Z",
+      "id": "http://arxiv.org/abs/2612.24779v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24779v1",
+      "source": "arxiv",
+      "title": "Class Symmetry in Multidimensional Matching: Complexity and Approximability",
+      "url": "https://arxiv.org/abs/2612.24779v1"
+    },
+    {
+      "authors": [
+        "Robin Wydaeghe"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T16:13:22Z",
+      "id": "http://arxiv.org/abs/2612.24778v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24778v1",
+      "source": "arxiv",
+      "title": "A counterexample to the conjectured optimality of Gaussian Han-Kobayashi coding",
+      "url": "https://arxiv.org/abs/2612.24778v1"
+    },
+    {
+      "authors": [
+        "Dong Zhang",
+        "Hao Sun"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-15T15:37:47Z",
+      "id": "http://arxiv.org/abs/2612.24697v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24697v1",
+      "source": "arxiv",
+      "title": "Query Complexity and Noise Sensitivity Share a Threshold in the Binary Perceptron",
+      "url": "https://arxiv.org/abs/2612.24697v1"
+    },
+    {
+      "authors": [
+        "Haojie Chen",
+        "Chuangqiang Hu",
+        "Guorui Ma"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T14:49:18Z",
+      "id": "http://arxiv.org/abs/2612.24599v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24599v1",
+      "source": "arxiv",
+      "title": "Exact Maximal Lengths of MDS Elliptic Codes over All Finite Fields",
+      "url": "https://arxiv.org/abs/2612.24599v1"
+    },
+    {
+      "authors": [
+        "Jiaqian Qin"
+      ],
+      "category": "cs.CG",
+      "date": "2026-12-15T14:34:20Z",
+      "id": "http://arxiv.org/abs/2612.24566v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24566v1",
+      "source": "arxiv",
+      "title": "Mandatory Pairs and Minimum Query Sets for Quantiles of Nearest-Neighbor Distances",
+      "url": "https://arxiv.org/abs/2612.24566v1"
+    },
+    {
+      "authors": [
+        "Hao Wu",
+        "Yonglong Li"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T14:17:51Z",
+      "id": "http://arxiv.org/abs/2612.24538v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24538v1",
+      "source": "arxiv",
+      "title": "Dimension-Uniform Sharpness in Rényi Entropy Power Inequalities",
+      "url": "https://arxiv.org/abs/2612.24538v1"
+    },
+    {
+      "authors": [
+        "Arkadev Chattopadhyay",
+        "Rishab Hariharan"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T13:38:40Z",
+      "id": "http://arxiv.org/abs/2612.24480v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24480v1",
+      "source": "arxiv",
+      "title": "A note on quantum pseudodeterminism for total search problems",
+      "url": "https://arxiv.org/abs/2612.24480v1"
+    },
+    {
+      "authors": [
+        "Arjan Cornelissen",
+        "Amin Shiraz Gilani",
+        "Subhasree Patro"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T13:35:05Z",
+      "id": "http://arxiv.org/abs/2612.24473v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24473v1",
+      "source": "arxiv",
+      "title": "Nested Walks, Amortized Costs: Quantum Algorithms for Clique Detection",
+      "url": "https://arxiv.org/abs/2612.24473v1"
+    },
+    {
+      "authors": [
+        "Vasques, Diegotavares",
+        "Ebihara, Atsushi",
+        "Punchay, Kittiyut",
+        "Srisanga, Prachaya",
+        "Tanikkool, Sommanussa",
+        "Thaothawin, Peerasin",
+        "Poopath, Manop"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-12-04",
+      "id": "25282506",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Hymenophyllum paniculiflorum var. siamensis Vasques & Ebihara & Punchay & Srisanga & Tanikkool & Thaothawin & Poopath 2026, var. nov.",
+      "url": "https://zenodo.org/records/25282506"
+    },
+    {
+      "authors": [
+        "Watts, Jacob L.",
+        "Raynor, Seth J.",
+        "Horning, Amber",
+        "Allen, James R.",
+        "Clark, Dina"
+      ],
+      "category": "Journal article",
+      "date": "2026-10-16",
+      "id": "25282420",
+      "license": "",
+      "source": "zenodo",
+      "title": "Parmotrema trippianum (Parmeliaceae): a Morphologically Distinct New Species in the P. reticulatum Complex and Key to North American Parmotrema with Salazinic Acid",
+      "url": "https://zenodo.org/records/25282420"
+    },
+    {
+      "authors": [
+        "Hsu, Yu-Chun"
+      ],
+      "category": "Software",
+      "date": "2026-12-16",
+      "id": "25282424",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "urban-tree-chm-detection: tree-level benchmark of global 1 m canopy height maps from vision foundation models in 25 cities (code, derived data and verified results)",
+      "url": "https://zenodo.org/records/25282424"
+    },
+    {
+      "authors": [
+        "Tagane, Shuichiro",
+        "Pham, Quoc Trong",
+        "Souladeth, Phetlasy",
+        "Yamamoto, Takenori",
+        "Sengthong, Anousone",
+        "Tanaka, Nobuyuki",
+        "Yoneoka, Katsuhiro",
+        "Dang, Van-Son"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-12-03",
+      "id": "25282400",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Cryptocarya riparia Tagane, Q. T. Pham & V. S. Dang 2026, sp. nov.",
+      "url": "https://zenodo.org/records/25282400"
+    },
+    {
+      "authors": [
+        "Golden, Ryan",
+        "Saxena, Rajat",
+        "González, Oscar",
+        "Delanois, Jean Erik",
+        "Kilianski, Scott",
+        "McNaughton, Bruce",
+        "Bazhenov, Maxim"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-16",
+      "id": "25281967",
+      "license": "",
+      "source": "zenodo",
+      "title": "Interleaved Replay of Novel and Familiar Memory Traces During Slow-Wave Sleep Prevents Catastrophic Forgetting",
+      "url": "https://zenodo.org/records/25281967"
+    },
+    {
+      "authors": [
+        "Marcano-Berti, Luis",
+        "Aymard-Corredor, Gerardo A.",
+        "Rondón, Luis"
+      ],
+      "category": "Journal article",
+      "date": "2026-10-16",
+      "id": "25282358",
+      "license": "",
+      "source": "zenodo",
+      "title": "A revision of Vochysis section Pachyntha (Vochysiaceae)",
+      "url": "https://zenodo.org/records/25282358"
+    },
+    {
+      "authors": [
+        "Recuero-Virto, Nuria",
+        "Bo, Nuan"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-16",
+      "id": "25282292",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Research protocol and coding framework: expert interviews on AR and VR in museums (Digital Applications in Archaeology and Cultural Heritage, 2026)",
+      "url": "https://zenodo.org/records/25282292"
+    },
+    {
+      "authors": [
+        "Shabad, Vsevolod"
+      ],
+      "category": "Report",
+      "date": "2026-02-16",
+      "id": "25281978",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Response to the Call for Information on Secure AI Infrastructure (DSIT, AI Security Institute, and NCSC)",
+      "url": "https://zenodo.org/records/25281978"
+    },
+    {
+      "authors": [
+        "Cary, Alexandra"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-16",
+      "id": "25282026",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Limits of Evaluative Warrant: Artificial Intelligence and the Conditions of Continued Reliance",
+      "url": "https://zenodo.org/records/25282026"
+    },
+    {
+      "authors": [
+        "Averyanov, Leonid V.",
+        "Tanaka, Noriyuki",
+        "Maisak, Tatiana V.",
+        "Nguyen, Khang Sinh",
+        "Kozlova, Irina V."
+      ],
+      "category": "Figure",
+      "date": "2026-10-15",
+      "id": "25282326",
+      "license": "notspecified",
+      "source": "zenodo",
+      "title": "FIGURE 2. Ophiopogon robustus. A, B in Ophiopogon spathulifolius (Asparagaceae), a new species from northern Vietnam, and O. robustus new to the country",
+      "url": "https://zenodo.org/records/25282326"
     }
   ],
   "source": "arxiv+zenodo+openalex"

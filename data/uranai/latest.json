@@ -1,9 +1,41 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 38,
-  "generated_at": "2026-12-16T01:11:26+09:00",
+  "count": 40,
+  "generated_at": "2026-12-16T18:56:05+09:00",
   "records": [
+    {
+      "authors": [
+        "Liang M",
+        "Liu J",
+        "Barnum S"
+      ],
+      "category": "Journal of osteopathic medicine",
+      "date": "2026 Dec 16",
+      "first_seen_date": "2026-12-16",
+      "id": "pubmed:43191131",
+      "license": "",
+      "mark": "未測",
+      "query": "Barnum effect",
+      "source": "pubmed",
+      "title": "The relationships between COMAT self-evaluation osteopathic principles and practice (OPP) and Clinical OPP examination performance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191131/"
+    },
+    {
+      "authors": [
+        "Yavuz M"
+      ],
+      "category": "Journal of the history of biology",
+      "date": "2026 Dec 15",
+      "first_seen_date": "2026-12-16",
+      "id": "pubmed:43190698",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Naming Life and Warranting Biological Laws: From Linnaeus' Biologi (1736) to Treviranus' Biologie (1802).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190698/"
+    },
     {
       "authors": [
         "Nakidde G",
@@ -731,5 +763,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43041215/"
     }
   ],
-  "total_before_cap": 38
+  "total_before_cap": 40
 }

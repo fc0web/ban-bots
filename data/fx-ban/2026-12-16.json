@@ -9,15 +9,15 @@
       },
       "rss": {
         "after_filter": 0,
-        "raw": 73
+        "raw": 75
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
-    "raw_fetched": 88,
+    "raw_fetched": 90,
     "seen_previously": 4
   },
-  "fetched_at": "2026-12-16T01:09:27+09:00",
+  "fetched_at": "2026-12-16T18:55:44+09:00",
   "params": {
     "arxiv": {
       "categories": [
