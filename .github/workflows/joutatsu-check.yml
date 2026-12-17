@@ -2,7 +2,10 @@ name: joutatsu-check
 
 # data/joutatsu/*.json is written by a Claude update task, not by the daily
 # bot. This workflow validates format and guards against accidental data
-# loss: items count must not shrink relative to main's current version.
+# loss: items and runs counts must not shrink. On push, we compare against
+# github.event.before (the commit before the push); on pull_request, we
+# compare against the PR's base. Initial push or missing-in-prior cases
+# skip the shrink check and pass.
 
 on:
   push:
@@ -27,7 +30,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Need main for the item-count comparison below.
+          # Need history so we can `git show <before-sha>:<path>` below.
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -36,22 +39,39 @@ jobs:
         run: pip install pytest
       - name: Format tests
         run: python -m pytest tests/test_joutatsu.py -v
-      - name: Items must not shrink vs main
+      - name: Items and runs must not shrink
         shell: bash
+        env:
+          BEFORE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
         run: |
           set -eu
+          : "${BEFORE_SHA:=}"
+          # First push to a branch has before=00000..; nothing to compare.
+          if [ -z "$BEFORE_SHA" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            echo "no prior SHA (initial push) — skipping shrink check"
+            exit 0
+          fi
+          # Make sure the commit object is present locally. fetch-depth:0
+          # covers it for push, but PRs may need an explicit fetch.
+          git fetch --no-tags origin "$BEFORE_SHA" >/dev/null 2>&1 || true
           fail=0
           for board in kyouka shikaku ginou; do
             path="data/joutatsu/${board}.json"
-            new=$(python -c "import json,sys; print(len(json.load(open('${path}',encoding='utf-8'))['items']))")
-            if git cat-file -e "origin/main:${path}" 2>/dev/null; then
-              old=$(git show "origin/main:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['items']))")
-            else
-              old=0
+            new_items=$(python -c "import json; print(len(json.load(open('${path}',encoding='utf-8'))['items']))")
+            new_runs=$(python -c "import json; print(len(json.load(open('${path}',encoding='utf-8'))['runs']))")
+            if ! git cat-file -e "${BEFORE_SHA}:${path}" 2>/dev/null; then
+              echo "${board}: no prior version at ${BEFORE_SHA} — skipping"
+              continue
             fi
-            echo "${board}: main=${old} head=${new}"
-            if [ "${new}" -lt "${old}" ]; then
-              echo "::error file=${path}::items shrank: main=${old} head=${new}"
+            old_items=$(git show "${BEFORE_SHA}:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['items']))")
+            old_runs=$(git show "${BEFORE_SHA}:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['runs']))")
+            echo "${board}: items before=${old_items} head=${new_items}; runs before=${old_runs} head=${new_runs}"
+            if [ "${new_items}" -lt "${old_items}" ]; then
+              echo "::error file=${path}::items shrank: before=${old_items} head=${new_items}"
+              fail=1
+            fi
+            if [ "${new_runs}" -lt "${old_runs}" ]; then
+              echo "::error file=${path}::runs shrank: before=${old_runs} head=${new_runs}"
               fail=1
             fi
           done
