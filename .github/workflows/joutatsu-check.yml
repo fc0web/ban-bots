@@ -1,0 +1,60 @@
+name: joutatsu-check
+
+# data/joutatsu/*.json is written by a Claude update task, not by the daily
+# bot. This workflow validates format and guards against accidental data
+# loss: items count must not shrink relative to main's current version.
+
+on:
+  push:
+    paths:
+      - "data/joutatsu/**"
+      - "tests/test_joutatsu.py"
+      - ".github/workflows/joutatsu-check.yml"
+  pull_request:
+    paths:
+      - "data/joutatsu/**"
+      - "tests/test_joutatsu.py"
+      - ".github/workflows/joutatsu-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Tokyo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Need main for the item-count comparison below.
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test deps
+        run: pip install pytest
+      - name: Format tests
+        run: python -m pytest tests/test_joutatsu.py -v
+      - name: Items must not shrink vs main
+        shell: bash
+        run: |
+          set -eu
+          fail=0
+          for board in kyouka shikaku ginou; do
+            path="data/joutatsu/${board}.json"
+            new=$(python -c "import json,sys; print(len(json.load(open('${path}',encoding='utf-8'))['items']))")
+            if git cat-file -e "origin/main:${path}" 2>/dev/null; then
+              old=$(git show "origin/main:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['items']))")
+            else
+              old=0
+            fi
+            echo "${board}: main=${old} head=${new}"
+            if [ "${new}" -lt "${old}" ]; then
+              echo "::error file=${path}::items shrank: main=${old} head=${new}"
+              fail=1
+            fi
+          done
+          if [ "${fail}" -ne 0 ]; then
+            exit 1
+          fi
