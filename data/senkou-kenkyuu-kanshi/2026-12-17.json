@@ -1,0 +1,301 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 43,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 13,
+        "raw": 13
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 17,
+    "newly_added_this_run": 17,
+    "raw_fetched": 43,
+    "seen_previously": 26
+  },
+  "fetched_at": "2026-12-17T11:40:11+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Meihui Liu",
+        "Shu Sun"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T03:02:40Z",
+      "id": "http://arxiv.org/abs/2612.25798v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25798v1",
+      "source": "arxiv",
+      "title": "MAPER: Multipath-driven Active Propagation Environment Reconstruction for Wireless Spatial Intelligence",
+      "url": "https://arxiv.org/abs/2612.25798v1"
+    },
+    {
+      "authors": [
+        "Abel Jansma"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T23:28:34Z",
+      "id": "http://arxiv.org/abs/2612.25622v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25622v1",
+      "source": "arxiv",
+      "title": "The monotonicity conjecture for multi-party entanglement is false",
+      "url": "https://arxiv.org/abs/2612.25622v1"
+    },
+    {
+      "authors": [
+        "Ki-Hun Lee",
+        "Jingon Joung",
+        "Hamid Jafarkhani"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-15T22:40:00Z",
+      "id": "http://arxiv.org/abs/2612.25582v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25582v1",
+      "source": "arxiv",
+      "title": "Performance Analysis of Differential Space-Time Line Code",
+      "url": "https://arxiv.org/abs/2612.25582v1"
+    },
+    {
+      "authors": [
+        "Fedor V. Fomin",
+        "Petr A. Golovach"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-15T22:14:25Z",
+      "id": "http://arxiv.org/abs/2612.25558v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25558v1",
+      "source": "arxiv",
+      "title": "Kernelization lower bounds under $\\mathrm{NP}\\ne\\mathrm{coNP}$",
+      "url": "https://arxiv.org/abs/2612.25558v1"
+    },
+    {
+      "authors": [
+        "Leyi Cui",
+        "Saikat Chakraborty",
+        "Madanlal Musuvathi",
+        "Sarah Fakhoury"
+      ],
+      "category": "cs.AI",
+      "date": "2026-12-15T20:32:32Z",
+      "id": "http://arxiv.org/abs/2612.25449v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25449v1",
+      "source": "arxiv",
+      "title": "Learning Latent Specifications from Structural Peers",
+      "url": "https://arxiv.org/abs/2612.25449v1"
+    },
+    {
+      "authors": [
+        "Chihyo Ahn",
+        "Shinnung Jeong",
+        "Hyesoon Kim"
+      ],
+      "category": "cs.DC",
+      "date": "2026-12-15T19:26:16Z",
+      "id": "http://arxiv.org/abs/2612.25381v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25381v1",
+      "source": "arxiv",
+      "title": "Tailor: Compiling Triton and PyTorch for a Configurable Open GPU",
+      "url": "https://arxiv.org/abs/2612.25381v1"
+    },
+    {
+      "authors": [
+        "Prem Nigam Kar",
+        "Amin Karamlou",
+        "Nihil Shah",
+        "Peter Zeman"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-15T19:23:34Z",
+      "id": "http://arxiv.org/abs/2612.25378v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25378v1",
+      "source": "arxiv",
+      "title": "Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs",
+      "url": "https://arxiv.org/abs/2612.25378v1"
+    },
+    {
+      "authors": [
+        "Feng, Zebiao",
+        "Li, Fuqiu",
+        "Zhou, Xiaojian"
+      ],
+      "category": "Software",
+      "date": "2026-12-17",
+      "id": "25310933",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Robust parameter design in additive manufacturing using Gaussian process transfer learning: research software",
+      "url": "https://zenodo.org/records/25310933"
+    },
+    {
+      "authors": [
+        "Storm, Jeremy"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-17",
+      "id": "25312507",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Quantum Solve Theorem: Exact Bidirectional Reflection, Repair and Integration (Storm-Pantognostes / Storm SER)",
+      "url": "https://zenodo.org/records/25312507"
+    },
+    {
+      "authors": [
+        "Tang, Guohang",
+        "Dai, Keren",
+        "Ma, Xianfeng",
+        "Zhang, Haihua",
+        "Li, Benliang",
+        "Zou, Jiayong",
+        "Mei, Jiming",
+        "Shi, Xianlin",
+        "Han, Yakun"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25292744",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and model scripts for \"The Dynamic Pot Cover Effect and the Persistence of Low-Density Snow Above Buried Ice Crusts\"",
+      "url": "https://zenodo.org/records/25292744"
+    },
+    {
+      "authors": [
+        "Eun, Sungjin",
+        "Chae, Seoyeon",
+        "Jeong, Eunji",
+        "Lee, Sunhye"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25311938",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Source data for: Limited donor-community resemblance five weeks after fecal microbiota transplantation in antibiotic-pretreated mice: implications for reporting and the 3Rs",
+      "url": "https://zenodo.org/records/25311938"
+    },
+    {
+      "authors": [
+        "Yanfeng, WU",
+        "Qingsong, Zhang"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25312148",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Storage depletion amplifies flood generation",
+      "url": "https://zenodo.org/records/25312148"
+    },
+    {
+      "authors": [
+        "Adjaho, Christopher",
+        "Christensen, Timothy"
+      ],
+      "category": "Software",
+      "date": "2026-12-16",
+      "id": "25260437",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication package for: \"Externally Valid Policy Choice\"",
+      "url": "https://zenodo.org/records/25260437"
+    },
+    {
+      "authors": [
+        "Peng, Zhen"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25310966",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Residential Greenness, Canopy Height and Land Surface Temperature Data for Qingdao, China",
+      "url": "https://zenodo.org/records/25310966"
+    },
+    {
+      "authors": [
+        "Cai, Xinyao",
+        "Lai, Dexin",
+        "Li, Tao",
+        "Yang, Chengyun",
+        "Zhang, Jialin",
+        "Fang, Xin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25311852",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for: Obliquity-Driven Moisture Transport Reorganization Enhances Rainfall in Margaritifer Sinus",
+      "url": "https://zenodo.org/records/25311852"
+    },
+    {
+      "authors": [
+        "Silva Guzzon, André"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-17",
+      "id": "25311999",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Unification by Decomposition: The Dualverse — From Quantum Factualization and Physical Memory to Hierarchical Individuality and Spacetime",
+      "url": "https://zenodo.org/records/25311999"
+    },
+    {
+      "authors": [
+        "Wu, Ying-Chi",
+        "Lee, Nian-Ze"
+      ],
+      "category": "Software",
+      "date": "2026-12-16",
+      "id": "25284859",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "Reproduction Package for DATE 2027 Article 'On the Derivation and Applications of Minimum-Cost Craig Interpolants'",
+      "url": "https://zenodo.org/records/25284859"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

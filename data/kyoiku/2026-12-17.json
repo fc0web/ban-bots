@@ -1,0 +1,156 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-17T11:40:00+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Walton, Devan"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25312693",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Beyond \"Spanish Available\": U.S. K-12 School Registration Parity Dataset (2026)",
+      "url": "https://zenodo.org/records/25312693"
+    },
+    {
+      "authors": [
+        "Pandikattu (Joseph), Kuruvilla"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-17",
+      "id": "25312627",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The MAGIS Model: More, Yet Different",
+      "url": "https://zenodo.org/records/25312627"
+    },
+    {
+      "authors": [
+        "Storm, Jeremy"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-17",
+      "id": "25312507",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Quantum Solve Theorem: Exact Bidirectional Reflection, Repair and Integration (Storm-Pantognostes / Storm SER)",
+      "url": "https://zenodo.org/records/25312507"
+    },
+    {
+      "authors": [
+        "Devarajan, Abhishek"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-16",
+      "id": "25309222",
+      "license": "cc-by-nc-4.0",
+      "source": "zenodo",
+      "title": "Engine forecasts and analysis outputs for \"Personalized Real-Time Blood Glucose Prediction via Hedging-Based Machine Learning\"",
+      "url": "https://zenodo.org/records/25309222"
+    },
+    {
+      "authors": [
+        "Skrynnik, Sergey"
+      ],
+      "category": "Publication",
+      "date": "2026-12-17",
+      "id": "25312026",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Spiral of Levels: Circle, Unit and Square",
+      "url": "https://zenodo.org/records/25312026"
+    },
+    {
+      "authors": [
+        "Silva Guzzon, André"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-17",
+      "id": "25311999",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Unification by Decomposition: The Dualverse — From Quantum Factualization and Physical Memory to Hierarchical Individuality and Spacetime",
+      "url": "https://zenodo.org/records/25311999"
+    },
+    {
+      "authors": [
+        "Araujo Barbosa, Vânia Regina",
+        "Araujo Barbosa, Cristiano",
+        "de Mendonça Lima, Tácio"
+      ],
+      "category": "Software",
+      "date": "2026-05",
+      "id": "25311848",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Pharmetrics: Clinical Pharmacy Decision Support System [Pharmetrics - Sistema de apoio à decisão em farmácia clínica]",
+      "url": "https://zenodo.org/records/25311848"
+    },
+    {
+      "authors": [
+        "Walton, Devan"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-17",
+      "id": "25311865",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Education Faculty Archive: U.S. Recruitment Notices, 1879–2026",
+      "url": "https://zenodo.org/records/25311865"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-17",
+      "id": "25311790",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Special Theory of Space, Time, and Reality",
+      "url": "https://zenodo.org/records/25311790"
+    },
+    {
+      "authors": [
+        "Park, Hyeongbin"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-17",
+      "id": "25310873",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The reconstruction number of finite multisets in the Euclidean and hyperbolic planes",
+      "url": "https://zenodo.org/records/25310873"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}
