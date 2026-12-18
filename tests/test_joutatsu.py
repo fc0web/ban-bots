@@ -33,6 +33,17 @@ def test_file_parses(board: str) -> None:
 
 
 @pytest.mark.parametrize("board", BOARDS)
+def test_source_artifact_is_artifact_url(board: str) -> None:
+    path = JOUT_DIR / f"{board}.json"
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    url = doc["source_artifact"]
+    assert url.startswith("https://claude.ai/artifact/"), (
+        f"{board}: source_artifact must start with https://claude.ai/artifact/ "
+        f"(got {url!r})"
+    )
+
+
+@pytest.mark.parametrize("board", BOARDS)
 def test_items_tag_in_abcd(board: str) -> None:
     path = JOUT_DIR / f"{board}.json"
     doc = json.loads(path.read_text(encoding="utf-8"))

@@ -30,6 +30,15 @@ def test_file_parses() -> None:
     assert isinstance(doc.get("records"), list)
 
 
+def test_source_artifact_is_artifact_url() -> None:
+    doc = _load()
+    url = doc["source_artifact"]
+    assert url.startswith("https://claude.ai/artifact/"), (
+        f"source_artifact must start with https://claude.ai/artifact/ "
+        f"(got {url!r})"
+    )
+
+
 def test_records_shape() -> None:
     doc = _load()
     bad = []
