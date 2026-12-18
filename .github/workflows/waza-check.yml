@@ -1,0 +1,74 @@
+name: waza-check
+
+# data/waza/waza.json is written by a Claude update task, not by the daily
+# bot. This workflow validates format and guards against accidental data
+# loss: the w array and the src dictionary must not shrink. On push, we
+# compare against github.event.before (the commit before the push); on
+# pull_request, we compare against the PR's base. Initial push or
+# missing-in-prior cases skip the shrink check and pass.
+
+on:
+  push:
+    paths:
+      - "data/waza/**"
+      - "tests/test_waza.py"
+      - ".github/workflows/waza-check.yml"
+  pull_request:
+    paths:
+      - "data/waza/**"
+      - "tests/test_waza.py"
+      - ".github/workflows/waza-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Tokyo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test deps
+        run: pip install pytest
+      - name: Format tests
+        run: python -m pytest tests/test_waza.py -v
+      - name: w and src must not shrink
+        shell: bash
+        env:
+          BEFORE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -eu
+          : "${BEFORE_SHA:=}"
+          if [ -z "$BEFORE_SHA" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            echo "no prior SHA (initial push) — skipping shrink check"
+            exit 0
+          fi
+          git fetch --no-tags origin "$BEFORE_SHA" >/dev/null 2>&1 || true
+          path="data/waza/waza.json"
+          new_w=$(python -c "import json; print(len(json.load(open('${path}',encoding='utf-8'))['w']))")
+          new_src=$(python -c "import json; print(len(json.load(open('${path}',encoding='utf-8'))['src']))")
+          if ! git cat-file -e "${BEFORE_SHA}:${path}" 2>/dev/null; then
+            echo "no prior version at ${BEFORE_SHA} — skipping"
+            exit 0
+          fi
+          old_w=$(git show "${BEFORE_SHA}:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['w']))")
+          old_src=$(git show "${BEFORE_SHA}:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['src']))")
+          echo "w before=${old_w} head=${new_w}; src before=${old_src} head=${new_src}"
+          fail=0
+          if [ "${new_w}" -lt "${old_w}" ]; then
+            echo "::error file=${path}::w shrank: before=${old_w} head=${new_w}"
+            fail=1
+          fi
+          if [ "${new_src}" -lt "${old_src}" ]; then
+            echo "::error file=${path}::src shrank: before=${old_src} head=${new_src}"
+            fail=1
+          fi
+          if [ "${fail}" -ne 0 ]; then
+            exit 1
+          fi
