@@ -2,8 +2,154 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-17T11:40:00+09:00",
+  "generated_at": "2026-12-18T10:38:58+09:00",
   "records": [
+    {
+      "authors": [
+        "binti Ramli, Suraya Fadilah",
+        "Asmuni, Nurin Haniah",
+        "Muhammad Danish Muhammad Rizal",
+        "Muhammad Khalis Akif Khairul Faizi",
+        "Nur Syafiqah Azlan",
+        "Wan Muhammad Amal Wan Mohamad"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24964817",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MORTALITY FORECASTING IN MALAYSIA: ETHNICITY-BASED LONGEVITY RISKS OF AGEING SOCIETY",
+      "url": "https://zenodo.org/records/24964817"
+    },
+    {
+      "authors": [
+        "Redzwan, Norkhairunnisa",
+        "Audrey Adellyne Johnson",
+        "Aisyah Nafeesa Nasrizam",
+        "Nurul Syafeeza Razali",
+        "Sofiah Batrisyia Zulkefli"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24963432",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UNDERSTANDING FERTILITY DECLINE: A REVIEW OF KEY DETERMINANTS AND FUTURE DIRECTIONS IN FERTILITY FORECASTING",
+      "url": "https://zenodo.org/records/24963432"
+    },
+    {
+      "authors": [
+        "Liu Xia",
+        "Tirzah Zubeidah Binti Zachariah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24965298",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CHALLENGES AND IMPROVEMENTS OF MULTI-ETHNIC MUSIC EDUCATION",
+      "url": "https://zenodo.org/records/24965298"
+    },
+    {
+      "authors": [
+        "Liu Siyu",
+        "Ng Ming Yip",
+        "Syed Chear, Syed Lamsah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24963189",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A SYSTEMATIC LITERATURE REVIEW ON EMERGENCY RESCUE COMPETENCY TRAINING IN URBAN RAIL TRANSIT TVET: CROSS-NATIONAL COMPARATIVE ANALYSIS BETWEEN CHINA AND MALAYSIA",
+      "url": "https://zenodo.org/records/24963189"
+    },
+    {
+      "authors": [
+        "Zimei Chen"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24962989",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ICONOGRAPHIES OF THE ORIENTAL 'OTHER': A COMPARATIVE ICONOGRAPHIC STUDY OF LEWIS, DANIELL, AND CHINNERY",
+      "url": "https://zenodo.org/records/24962989"
+    },
+    {
+      "authors": [
+        "Tareef Hayat Khan",
+        "Priscila Saint-Pasteur"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24962819",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DESIGN STUDIO INSTRUCTOR ATTRIBUTES AND STUDENT LEARNING: A STUDY OF ARCHITECTURE STUDENTS' PERCEPTIONS ACROSS ACADEMIC YEARS",
+      "url": "https://zenodo.org/records/24962819"
+    },
+    {
+      "authors": [
+        "Abeykoon Mudiyanselage Akila Thenuka",
+        "Charles Ramendran SPR",
+        "D Karunanithy Degeras"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24962619",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A NARRATIVE REVIEW OF SKILLS GAPS IN LOGISTICS AND SUPPLY CHAIN MANAGEMENT: EMERGING THEMES AND STRUCTURAL CHALLENGES",
+      "url": "https://zenodo.org/records/24962619"
+    },
+    {
+      "authors": [
+        "Wan Sisi",
+        "Ng Ming Yip"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "first_seen_date": "2026-12-18",
+      "id": "24962358",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FROM PASSIVE RECEPTION TO PRACTICAL ENGAGEMENT: A SYSTEMATIC REVIEW OF ACTION-ORIENTED TEACHING STRATEGIES TO BOOST STUDENT CLASSROOM PARTICIPATION IN VOCATIONAL COLLEGES",
+      "url": "https://zenodo.org/records/24962358"
+    },
+    {
+      "authors": [
+        "Nurullayeva Ugulxon Ergashboyevna, Odiljanova Muxlisa Turg'unali qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-18",
+      "id": "25364796",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "STEAM TA'LIMDA BADIIY YONDASHUV",
+      "url": "https://zenodo.org/records/25364796"
+    },
+    {
+      "authors": [
+        "Dealagdon, Setty"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-18",
+      "id": "25364333",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' SPECIAL EDUCATION COMPETENCE AND READINESS FOR INCLUSIVE EDUCATION AT PINAMUNGAJAN CENTRAL SCHOOL: BASIS FOR AN ENHANCED CAPACITY-BUILDING PROGRAM",
+      "url": "https://zenodo.org/records/25364333"
+    },
     {
       "authors": [
         "Walton, Devan"
@@ -576,158 +722,7 @@
       "source": "arxiv",
       "title": "Why $\\sqrt{2}$ has no Ford circle",
       "url": "https://arxiv.org/abs/2612.18982v1"
-    },
-    {
-      "authors": [
-        "Chlo{é} Brismontier"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-11T10:17:35Z",
-      "first_seen_date": "2026-12-14",
-      "id": "http://arxiv.org/abs/2612.18272v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.18272v1",
-      "source": "arxiv",
-      "title": "Implicit Mechanisms in Mathematics Assessment: A Gendered Didactic Analysis through an approach of mathematical affect",
-      "url": "https://arxiv.org/abs/2612.18272v1"
-    },
-    {
-      "authors": [
-        "Changjian Xie"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-11T02:45:38Z",
-      "first_seen_date": "2026-12-14",
-      "id": "http://arxiv.org/abs/2612.17890v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.17890v1",
-      "source": "arxiv",
-      "title": "The Fast-Fooding of Mathematics Education",
-      "url": "https://arxiv.org/abs/2612.17890v1"
-    },
-    {
-      "authors": [
-        "Michael Beeson"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-10T17:44:19Z",
-      "first_seen_date": "2026-12-14",
-      "id": "http://arxiv.org/abs/2612.17518v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.17518v1",
-      "source": "arxiv",
-      "title": "Euclid's Circles: The Case of the Missing Axioms",
-      "url": "https://arxiv.org/abs/2612.17518v1"
-    },
-    {
-      "authors": [
-        "Alexis Gautreau",
-        "Dominique Heguiaphal"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-08T08:45:22Z",
-      "first_seen_date": "2026-12-14",
-      "id": "http://arxiv.org/abs/2612.17717v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.17717v1",
-      "source": "arxiv",
-      "title": "Doubling the square with Plato",
-      "url": "https://arxiv.org/abs/2612.17717v1"
-    },
-    {
-      "authors": [
-        "Jurayeva Feruza Ilxamovna"
-      ],
-      "category": "Conference paper",
-      "date": "2026-12-04",
-      "first_seen_date": "2026-12-14",
-      "id": "25186066",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "RAQAMLI MEDIAMUHITDA O'QUVCHILARNING TANQIDIY FIKRLASH KOMPETENSIYASINI RIVOJLANTIRISH TEXNOLOGIYASI",
-      "url": "https://zenodo.org/records/25186066"
-    },
-    {
-      "authors": [
-        "Truong, Khanh Duy",
-        "Le, Manh Thanh",
-        "Dang, Tri Nguyen",
-        "Nguyen, Dinh Hoa Cuong",
-        "Mai, Xuan Van",
-        "Nguyen, Ngoc Thanh",
-        "Nguyen, Tuong Tri"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-14",
-      "first_seen_date": "2026-12-14",
-      "id": "25184651",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Code and simulation data for: Candidate-Plan PPO for Relay Scheduling in a Buffered Agricultural Networked Control System",
-      "url": "https://zenodo.org/records/25184651"
-    },
-    {
-      "authors": [
-        "Kızılay, Ömer Can",
-        "Pektaş, Muhammet Yasin"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-14",
-      "first_seen_date": "2026-12-14",
-      "id": "25185011",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "3D-printable mandibular and individual tooth models for a reusable, low-cost tooth extraction simulator",
-      "url": "https://zenodo.org/records/25185011"
-    },
-    {
-      "authors": [
-        "Zakaria, Othmane"
-      ],
-      "category": "Journal article",
-      "date": "2025-06-30",
-      "first_seen_date": "2026-12-14",
-      "id": "25185552",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Exploring Artificial Intelligence in EFL Writing Students' Perceptions of Benefit Limitation at ENS-FEZ",
-      "url": "https://zenodo.org/records/25185552"
-    },
-    {
-      "authors": [
-        "Xakimova, Ozoda Abduvahob qizi"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-14",
-      "first_seen_date": "2026-12-14",
-      "id": "25185835",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "KIMYO YÖNALIŞI TALABALARINING NAZARIY BILIM VA ILMIY-TADQIQOT KÖNIKMALARINI INTEGRATSIYALAŞ METODIKASI",
-      "url": "https://zenodo.org/records/25185835"
-    },
-    {
-      "authors": [
-        "Öztürk, Zeynep",
-        "Windrich, Julia",
-        "Sigalla, Laure",
-        "Kaiser, Jonas",
-        "Jilg, Hannah M. S.",
-        "Rodriguez Grillo, Sabrina",
-        "Franz, Simone",
-        "Ommert, Eva",
-        "Vidic, Roberta",
-        "Kollmann, Stefanie"
-      ],
-      "category": "Event",
-      "date": "2026-11-23",
-      "first_seen_date": "2026-12-14",
-      "id": "24462464",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "NFDI4Memory Summer School 2026: Poster Session",
-      "url": "https://zenodo.org/records/24462464"
     }
   ],
-  "total_before_cap": 439
+  "total_before_cap": 363
 }

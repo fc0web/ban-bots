@@ -1,0 +1,170 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-18T10:38:58+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "binti Ramli, Suraya Fadilah",
+        "Asmuni, Nurin Haniah",
+        "Muhammad Danish Muhammad Rizal",
+        "Muhammad Khalis Akif Khairul Faizi",
+        "Nur Syafiqah Azlan",
+        "Wan Muhammad Amal Wan Mohamad"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24964817",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MORTALITY FORECASTING IN MALAYSIA: ETHNICITY-BASED LONGEVITY RISKS OF AGEING SOCIETY",
+      "url": "https://zenodo.org/records/24964817"
+    },
+    {
+      "authors": [
+        "Redzwan, Norkhairunnisa",
+        "Audrey Adellyne Johnson",
+        "Aisyah Nafeesa Nasrizam",
+        "Nurul Syafeeza Razali",
+        "Sofiah Batrisyia Zulkefli"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24963432",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UNDERSTANDING FERTILITY DECLINE: A REVIEW OF KEY DETERMINANTS AND FUTURE DIRECTIONS IN FERTILITY FORECASTING",
+      "url": "https://zenodo.org/records/24963432"
+    },
+    {
+      "authors": [
+        "Liu Xia",
+        "Tirzah Zubeidah Binti Zachariah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24965298",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "CHALLENGES AND IMPROVEMENTS OF MULTI-ETHNIC MUSIC EDUCATION",
+      "url": "https://zenodo.org/records/24965298"
+    },
+    {
+      "authors": [
+        "Liu Siyu",
+        "Ng Ming Yip",
+        "Syed Chear, Syed Lamsah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24963189",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A SYSTEMATIC LITERATURE REVIEW ON EMERGENCY RESCUE COMPETENCY TRAINING IN URBAN RAIL TRANSIT TVET: CROSS-NATIONAL COMPARATIVE ANALYSIS BETWEEN CHINA AND MALAYSIA",
+      "url": "https://zenodo.org/records/24963189"
+    },
+    {
+      "authors": [
+        "Zimei Chen"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24962989",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ICONOGRAPHIES OF THE ORIENTAL 'OTHER': A COMPARATIVE ICONOGRAPHIC STUDY OF LEWIS, DANIELL, AND CHINNERY",
+      "url": "https://zenodo.org/records/24962989"
+    },
+    {
+      "authors": [
+        "Tareef Hayat Khan",
+        "Priscila Saint-Pasteur"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24962819",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DESIGN STUDIO INSTRUCTOR ATTRIBUTES AND STUDENT LEARNING: A STUDY OF ARCHITECTURE STUDENTS' PERCEPTIONS ACROSS ACADEMIC YEARS",
+      "url": "https://zenodo.org/records/24962819"
+    },
+    {
+      "authors": [
+        "Abeykoon Mudiyanselage Akila Thenuka",
+        "Charles Ramendran SPR",
+        "D Karunanithy Degeras"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24962619",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A NARRATIVE REVIEW OF SKILLS GAPS IN LOGISTICS AND SUPPLY CHAIN MANAGEMENT: EMERGING THEMES AND STRUCTURAL CHALLENGES",
+      "url": "https://zenodo.org/records/24962619"
+    },
+    {
+      "authors": [
+        "Wan Sisi",
+        "Ng Ming Yip"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24962358",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FROM PASSIVE RECEPTION TO PRACTICAL ENGAGEMENT: A SYSTEMATIC REVIEW OF ACTION-ORIENTED TEACHING STRATEGIES TO BOOST STUDENT CLASSROOM PARTICIPATION IN VOCATIONAL COLLEGES",
+      "url": "https://zenodo.org/records/24962358"
+    },
+    {
+      "authors": [
+        "Nurullayeva Ugulxon Ergashboyevna, Odiljanova Muxlisa Turg'unali qizi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-18",
+      "id": "25364796",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "STEAM TA'LIMDA BADIIY YONDASHUV",
+      "url": "https://zenodo.org/records/25364796"
+    },
+    {
+      "authors": [
+        "Dealagdon, Setty"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-18",
+      "id": "25364333",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' SPECIAL EDUCATION COMPETENCE AND READINESS FOR INCLUSIVE EDUCATION AT PINAMUNGAJAN CENTRAL SCHOOL: BASIS FOR AN ENHANCED CAPACITY-BUILDING PROGRAM",
+      "url": "https://zenodo.org/records/25364333"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

@@ -17,7 +17,7 @@
     "raw_fetched": 29,
     "seen_previously": 9
   },
-  "fetched_at": "2026-11-18T12:47:54+09:00",
+  "fetched_at": "2026-12-18T10:39:34+09:00",
   "params": {
     "pubmed": {
       "queries": [
@@ -49,7 +49,8 @@
         "霊視"
       ],
       "limit_per_feed": 10
-    }
+    },
+    "sparse": true
   },
   "records": [],
   "source": "pubmed+rss"

@@ -1,23 +1,23 @@
 {
   "ban": "fx-ban",
   "fetch_stats": {
-    "after_filter": 6,
+    "after_filter": 4,
     "by_source": {
       "arxiv": {
-        "after_filter": 5,
+        "after_filter": 4,
         "raw": 15
       },
       "rss": {
-        "after_filter": 1,
-        "raw": 86
+        "after_filter": 0,
+        "raw": 79
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
-    "raw_fetched": 101,
-    "seen_previously": 6
+    "raw_fetched": 94,
+    "seen_previously": 4
   },
-  "fetched_at": "2026-11-18T12:47:19+09:00",
+  "fetched_at": "2026-12-18T10:38:49+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -35,6 +35,10 @@
       "reldate": 180
     },
     "rss": {
+      "exclude_keywords": [
+        "基準外国為替相場",
+        "裁定外国為替相場"
+      ],
       "feeds": [
         "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
         "https://www.boj.or.jp/rss/whatsnew.xml"
@@ -47,7 +51,8 @@
         "相場"
       ],
       "limit_per_feed": 15
-    }
+    },
+    "sparse": true
   },
   "records": [],
   "source": "arxiv+rss"

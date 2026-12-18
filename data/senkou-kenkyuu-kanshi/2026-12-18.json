@@ -1,0 +1,484 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 43,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 13,
+        "raw": 13
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 30,
+    "newly_added_this_run": 30,
+    "raw_fetched": 43,
+    "seen_previously": 13
+  },
+  "fetched_at": "2026-12-18T10:39:32+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Lixi Ye"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-16T18:58:41Z",
+      "id": "http://arxiv.org/abs/2612.27217v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27217v1",
+      "source": "arxiv",
+      "title": "Depth-Size Tradeoffs for the Walsh-Hadamard Transform",
+      "url": "https://arxiv.org/abs/2612.27217v1"
+    },
+    {
+      "authors": [
+        "Tomás Correia",
+        "Islam Faisal"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-16T18:52:48Z",
+      "id": "http://arxiv.org/abs/2612.27195v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27195v1",
+      "source": "arxiv",
+      "title": "Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power Breaks Entanglement for All PPT Channels",
+      "url": "https://arxiv.org/abs/2612.27195v1"
+    },
+    {
+      "authors": [
+        "Ainesh Bakshi",
+        "Marios Rozos"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-16T18:47:58Z",
+      "id": "http://arxiv.org/abs/2612.27178v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27178v1",
+      "source": "arxiv",
+      "title": "On the Power of Unentanglement with LOCC Measurements",
+      "url": "https://arxiv.org/abs/2612.27178v1"
+    },
+    {
+      "authors": [
+        "Robert Antwi",
+        "Omar Maraqa",
+        "Ahmed A. Al-Habob",
+        "Sylvester Aboagye",
+        "Octavia A. Dobre"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T18:29:59Z",
+      "id": "http://arxiv.org/abs/2612.27137v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27137v1",
+      "source": "arxiv",
+      "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
+      "url": "https://arxiv.org/abs/2612.27137v1"
+    },
+    {
+      "authors": [
+        "Ahmad Khan"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T18:27:24Z",
+      "id": "http://arxiv.org/abs/2612.27133v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27133v1",
+      "source": "arxiv",
+      "title": "The Capacity of a One-Bit MIMO Channel Almost Never Has an Exact Expression: Non-Analyticity in the Power",
+      "url": "https://arxiv.org/abs/2612.27133v1"
+    },
+    {
+      "authors": [
+        "Zekeriya Uykan"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T17:47:23Z",
+      "id": "http://arxiv.org/abs/2612.27046v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27046v1",
+      "source": "arxiv",
+      "title": "DNN-MaPRIS: Surrogate-Symbol Phase Selection in a Single Forward Pass for Short Channel Coherence Times",
+      "url": "https://arxiv.org/abs/2612.27046v1"
+    },
+    {
+      "authors": [
+        "Jessica Bariffi",
+        "Tomer Cohen",
+        "Antonia Wachter-Zeh",
+        "Eitan Yaakobi"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T17:35:21Z",
+      "id": "http://arxiv.org/abs/2612.27023v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27023v1",
+      "source": "arxiv",
+      "title": "Capacity and Reconstructibility of Coloring Channels",
+      "url": "https://arxiv.org/abs/2612.27023v1"
+    },
+    {
+      "authors": [
+        "Jialiang Tang",
+        "Xiaoming Sun"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-16T17:26:13Z",
+      "id": "http://arxiv.org/abs/2612.27009v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27009v1",
+      "source": "arxiv",
+      "title": "Saving Comparisons with Extra Keys: Refuting Frances Yao's Selection Conjecture",
+      "url": "https://arxiv.org/abs/2612.27009v1"
+    },
+    {
+      "authors": [
+        "Adam Bene Watts",
+        "Charles R. Chen",
+        "J. William Helton"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-16T17:25:18Z",
+      "id": "http://arxiv.org/abs/2612.27007v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27007v1",
+      "source": "arxiv",
+      "title": "Parallelizing cascades of multicontrolled single qubit unitaries; implications for 2D cascades",
+      "url": "https://arxiv.org/abs/2612.27007v1"
+    },
+    {
+      "authors": [
+        "Ruiqing Yan",
+        "Ting Gan"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-16T17:21:28Z",
+      "id": "http://arxiv.org/abs/2612.27001v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27001v1",
+      "source": "arxiv",
+      "title": "Approximate slice rank at finite and infinite places",
+      "url": "https://arxiv.org/abs/2612.27001v1"
+    },
+    {
+      "authors": [
+        "Guan-Ju Peng"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-16T17:20:18Z",
+      "id": "http://arxiv.org/abs/2612.26997v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26997v1",
+      "source": "arxiv",
+      "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+      "url": "https://arxiv.org/abs/2612.26997v1"
+    },
+    {
+      "authors": [
+        "Karim Ezzeddine",
+        "Jihad Fahs",
+        "Ibrahim Abou-Faycal"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T16:56:25Z",
+      "id": "http://arxiv.org/abs/2612.26955v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26955v1",
+      "source": "arxiv",
+      "title": "On the Optimal Reconstruction Alphabet in the Rate-Distortion Problem for a Cauchy Fidelity",
+      "url": "https://arxiv.org/abs/2612.26955v1"
+    },
+    {
+      "authors": [
+        "Li Zhu",
+        "Hongfeng Wu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T16:37:43Z",
+      "id": "http://arxiv.org/abs/2612.26916v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26916v1",
+      "source": "arxiv",
+      "title": "Equal Hamming Weights of Irreducible Polynomials over a Fixed Finite Field",
+      "url": "https://arxiv.org/abs/2612.26916v1"
+    },
+    {
+      "authors": [
+        "Yasutada Oohama"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T16:29:52Z",
+      "id": "http://arxiv.org/abs/2612.26903v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26903v1",
+      "source": "arxiv",
+      "title": "New Outer Bound for Distributed Hypothesis Testing in the Case of Two Sides Data Compression",
+      "url": "https://arxiv.org/abs/2612.26903v1"
+    },
+    {
+      "authors": [
+        "Nir Ailon",
+        "OpenAI"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-16T16:28:54Z",
+      "id": "http://arxiv.org/abs/2612.26900v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26900v1",
+      "source": "arxiv",
+      "title": "A Lower Bound for Small Fourier Components in Orthogonal Computation",
+      "url": "https://arxiv.org/abs/2612.26900v1"
+    },
+    {
+      "authors": [
+        "Jiseok Bang",
+        "Seungkwang Lee"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T15:32:35Z",
+      "id": "http://arxiv.org/abs/2612.26805v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26805v1",
+      "source": "arxiv",
+      "title": "What the Collector Learns from Compressed Randomized Response",
+      "url": "https://arxiv.org/abs/2612.26805v1"
+    },
+    {
+      "authors": [
+        "Jun Su",
+        "Guangyue Han"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T15:32:19Z",
+      "id": "http://arxiv.org/abs/2612.26803v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26803v1",
+      "source": "arxiv",
+      "title": "Feedback Capacity of ARMA Gaussian Channels: A Hermite Interpolation Approach",
+      "url": "https://arxiv.org/abs/2612.26803v1"
+    },
+    {
+      "authors": [
+        "Tefjol Pllaha",
+        "Diego Romero"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-16T14:55:51Z",
+      "id": "http://arxiv.org/abs/2612.26713v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26713v1",
+      "source": "arxiv",
+      "title": "A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes",
+      "url": "https://arxiv.org/abs/2612.26713v1"
+    },
+    {
+      "authors": [
+        "Haoming Shi",
+        "Rongxing Qiu",
+        "Weijun Fang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T13:35:33Z",
+      "id": "http://arxiv.org/abs/2612.26570v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26570v1",
+      "source": "arxiv",
+      "title": "Field Sizes of Maximum Distance Profile Convolutional Codes: Constructions and Lower Bounds",
+      "url": "https://arxiv.org/abs/2612.26570v1"
+    },
+    {
+      "authors": [
+        "Yutong Gou",
+        "Cheng Long"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-16T13:31:43Z",
+      "id": "http://arxiv.org/abs/2612.26563v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26563v1",
+      "source": "arxiv",
+      "title": "Sixteen-Point Quantizers of the Standard Gaussian: Symmetric Codes and Certified Bounds",
+      "url": "https://arxiv.org/abs/2612.26563v1"
+    },
+    {
+      "authors": [
+        "Samuel Muasya Mulinge",
+        "Oyenga, Patrick"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24965065",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "STAKEHOLDER PARTICIPATION OF VICTIM OFFENDER MEDIATION STRATEGY AND JUVENILE SOCIAL RE-INTEGRATION IN MATHARE SUBCOUNTY, NAIROBI – KENYA",
+      "url": "https://zenodo.org/records/24965065"
+    },
+    {
+      "authors": [
+        "binti Ramli, Suraya Fadilah",
+        "Asmuni, Nurin Haniah",
+        "Muhammad Danish Muhammad Rizal",
+        "Muhammad Khalis Akif Khairul Faizi",
+        "Nur Syafiqah Azlan",
+        "Wan Muhammad Amal Wan Mohamad"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24964817",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MORTALITY FORECASTING IN MALAYSIA: ETHNICITY-BASED LONGEVITY RISKS OF AGEING SOCIETY",
+      "url": "https://zenodo.org/records/24964817"
+    },
+    {
+      "authors": [
+        "Redzwan, Norkhairunnisa",
+        "Audrey Adellyne Johnson",
+        "Aisyah Nafeesa Nasrizam",
+        "Nurul Syafeeza Razali",
+        "Sofiah Batrisyia Zulkefli"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24963432",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "UNDERSTANDING FERTILITY DECLINE: A REVIEW OF KEY DETERMINANTS AND FUTURE DIRECTIONS IN FERTILITY FORECASTING",
+      "url": "https://zenodo.org/records/24963432"
+    },
+    {
+      "authors": [
+        "Liu Siyu",
+        "Ng Ming Yip",
+        "Syed Chear, Syed Lamsah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24963189",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A SYSTEMATIC LITERATURE REVIEW ON EMERGENCY RESCUE COMPETENCY TRAINING IN URBAN RAIL TRANSIT TVET: CROSS-NATIONAL COMPARATIVE ANALYSIS BETWEEN CHINA AND MALAYSIA",
+      "url": "https://zenodo.org/records/24963189"
+    },
+    {
+      "authors": [
+        "Abeykoon Mudiyanselage Akila Thenuka",
+        "Charles Ramendran SPR",
+        "D Karunanithy Degeras"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24962619",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A NARRATIVE REVIEW OF SKILLS GAPS IN LOGISTICS AND SUPPLY CHAIN MANAGEMENT: EMERGING THEMES AND STRUCTURAL CHALLENGES",
+      "url": "https://zenodo.org/records/24962619"
+    },
+    {
+      "authors": [
+        "Wan Sisi",
+        "Ng Ming Yip"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "24962358",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FROM PASSIVE RECEPTION TO PRACTICAL ENGAGEMENT: A SYSTEMATIC REVIEW OF ACTION-ORIENTED TEACHING STRATEGIES TO BOOST STUDENT CLASSROOM PARTICIPATION IN VOCATIONAL COLLEGES",
+      "url": "https://zenodo.org/records/24962358"
+    },
+    {
+      "authors": [
+        "Guenza, Marina G.",
+        "McCarty, J.",
+        "Clark, A. J.",
+        "Dinpajooh, M.",
+        "Brandt, Hayden"
+      ],
+      "category": "Software",
+      "date": "2026-12-18",
+      "id": "25364566",
+      "license": "gpl-3.0",
+      "source": "zenodo",
+      "title": "Integral Equation Coarse-Graining (IECG)",
+      "url": "https://zenodo.org/records/25364566"
+    },
+    {
+      "authors": [
+        "Fujimoto, Yudai",
+        "Mangalam, Madhur",
+        "Watanabe, Eiichi",
+        "Kiyono, Ken"
+      ],
+      "category": "Software",
+      "date": "2026-12-18",
+      "id": "25260863",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code and supporting numerical data for \"Slow–fast stochastic coupling and scale-dependent fluctuation geometry in atrial fibrillation\"",
+      "url": "https://zenodo.org/records/25260863"
+    },
+    {
+      "authors": [
+        "Petry, William K",
+        "Rocky Mountain Biological Laboratory"
+      ],
+      "category": "Dataset",
+      "date": "2026-10-30",
+      "id": "24798775",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Demographic census data for the dioecious perennial plant Valeriana edulis (Caprifoliaceae) across the species elevation range",
+      "url": "https://zenodo.org/records/24798775"
+    },
+    {
+      "authors": [
+        "Chowdhury, Tareque Mohmud",
+        "Kamal, Abu Raihan Mostofa"
+      ],
+      "category": "Software",
+      "date": "2026-12-18",
+      "id": "25364153",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "quality-aware-boruta: quality-aware hybrid Boruta gene selection for TCGA RNA-seq",
+      "url": "https://zenodo.org/records/25364153"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

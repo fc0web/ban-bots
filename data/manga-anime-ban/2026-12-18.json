@@ -1,23 +1,23 @@
 {
   "ban": "manga-anime-ban",
   "fetch_stats": {
-    "after_filter": 7,
+    "after_filter": 9,
     "by_source": {
       "arxiv": {
-        "after_filter": 2,
+        "after_filter": 3,
         "raw": 15
       },
       "rss": {
-        "after_filter": 5,
+        "after_filter": 6,
         "raw": 10
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
+    "new_today": 1,
+    "newly_added_this_run": 1,
     "raw_fetched": 25,
-    "seen_previously": 7
+    "seen_previously": 8
   },
-  "fetched_at": "2026-11-18T12:47:28+09:00",
+  "fetched_at": "2026-12-18T10:39:14+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -59,8 +59,23 @@
       ],
       "include_keywords": [],
       "limit_per_feed": 10
-    }
+    },
+    "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "Qin Sun"
+      ],
+      "category": "cs.HC",
+      "date": "2026-12-16T14:55:49Z",
+      "id": "http://arxiv.org/abs/2612.26712v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26712v1",
+      "source": "arxiv",
+      "title": "Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model and Synchronized Spatial Computation",
+      "url": "https://arxiv.org/abs/2612.26712v1"
+    }
+  ],
   "source": "arxiv+rss"
 }
