@@ -1,0 +1,156 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-19T10:29:34+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-19",
+      "id": "25401963",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlsim: SBML simulation made easy",
+      "url": "https://zenodo.org/records/25401963"
+    },
+    {
+      "authors": [
+        "داي, وسام",
+        "بن طلحة, عبد الغني"
+      ],
+      "category": "Conference paper",
+      "date": "2025-12-09",
+      "id": "25126110",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "تقييم الاستراتيجية الوطنية لادارة المواهب على ضوء الرؤية الاستشرافية لدول الخليج في ظل حرب مواهب الذكاء الاصطناعي",
+      "url": "https://zenodo.org/records/25126110"
+    },
+    {
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "category": "Lesson",
+      "date": "2026-12-18",
+      "id": "25339744",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Real-Time Embedded Systems in Robotics: RTOS, Scheduling and Fieldbuses",
+      "url": "https://zenodo.org/records/25339744"
+    },
+    {
+      "authors": [
+        "Flis, Alexander Luka"
+      ],
+      "category": "Publication",
+      "date": "2026-12-18",
+      "id": "25401514",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Scientific TOE and Riemann Hypothesis",
+      "url": "https://zenodo.org/records/25401514"
+    },
+    {
+      "authors": [
+        "Zhang, Baoyu"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-19",
+      "id": "25401448",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Brauer's Problem 41 and character conductors",
+      "url": "https://zenodo.org/records/25401448"
+    },
+    {
+      "authors": [
+        "Sam, Coole",
+        "Sam, Coole"
+      ],
+      "category": "Publication",
+      "date": "2026-12-19",
+      "id": "25401242",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Sanitary Intelligence: Urban Streets, Wind, and Rain as a Ticking Aerosol Clock Bomb for Zoonotic and Anthropogenic Infectious Disease Emergence by Sam Coole / Analytical Atlas of Infectious Diseases and Environmental Virology, Global Health Issue 2026",
+      "url": "https://zenodo.org/records/25401242"
+    },
+    {
+      "authors": [
+        "Cyr, Geneviève"
+      ],
+      "category": "Presentation",
+      "date": "2026-12-18",
+      "id": "25401016",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Apprendre d'abord, accélérer ensuite : une trousse pour parler d'IA générative en classe de génie",
+      "url": "https://zenodo.org/records/25401016"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-18",
+      "id": "25401000",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Special Theory of Space, Time, and Reality: Master Theories of Space and Time, P=NP, Riemann, Navier-Stokes, Yang-Mills, an Electromagnetic Field Theory, the General Relativity-Gravity Bridge, Galactic-Microscopic Quantum Evolution, Boundary Crossing, the Worldline, Global Optimality, and the Singularity",
+      "url": "https://zenodo.org/records/25401000"
+    },
+    {
+      "authors": [
+        "Sancak, Cengiz"
+      ],
+      "category": "Software",
+      "date": "2026-12-18",
+      "id": "25377593",
+      "license": "",
+      "source": "zenodo",
+      "title": "Sancak 1.0 beta: statistical software for field experiments, biometry and biological anthropology",
+      "url": "https://zenodo.org/records/25377593"
+    },
+    {
+      "authors": [
+        "Soto, Adam B."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-18",
+      "id": "25400074",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "Fixed and Adaptive Disclosure for Certifying Attribution Decisions",
+      "url": "https://zenodo.org/records/25400074"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

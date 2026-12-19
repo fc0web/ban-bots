@@ -1,0 +1,281 @@
+{
+  "fingerprint_check": {
+    "detail": "ok",
+    "ok": true
+  },
+  "per_ban": {
+    "fx-ban": {
+      "actual": {
+        "after_filter": 4.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "game-ban": {
+      "actual": {
+        "after_filter": 2.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "kokoku-ban": {
+      "actual": {
+        "after_filter": 0.0,
+        "records_delta": 0.0,
+        "status": "warn"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.6880000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "kyoiku": {
+      "actual": {
+        "after_filter": 30.0,
+        "records_delta": 10.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "manga-anime-ban": {
+      "actual": {
+        "after_filter": 9.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "news-ban": {
+      "actual": {
+        "after_filter": 207.0,
+        "records_delta": 27.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 0,
+        "af_miss": 16.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "baseline_med7": {
+        "af_hit": 0,
+        "af_miss": 14.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 20.49999999999997,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "puzzle-ban": {
+      "actual": {
+        "after_filter": 4.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "senkou-kenkyuu-kanshi": {
+      "actual": {
+        "after_filter": 44.0,
+        "records_delta": 31.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.03520000000000001,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    },
+    "uranai": {
+      "actual": {
+        "after_filter": 9.0,
+        "records_delta": 1.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 2.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.32639999999999997,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 21
+    }
+  },
+  "quantile_level": 0.8,
+  "scored_at": "2026-12-19T10:30:00+09:00",
+  "scored_date": "2026-12-19"
+}

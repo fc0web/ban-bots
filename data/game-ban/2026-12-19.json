@@ -13,7 +13,7 @@
     "raw_fetched": 15,
     "seen_previously": 2
   },
-  "fetched_at": "2026-11-19T12:44:49+09:00",
+  "fetched_at": "2026-12-19T10:29:30+09:00",
   "params": {
     "categories": [
       "cs.GT",
@@ -27,7 +27,8 @@
       "retrograde analysis"
     ],
     "limit": 15,
-    "reldate": 365
+    "reldate": 365,
+    "sparse": true
   },
   "records": [],
   "source": "arxiv"

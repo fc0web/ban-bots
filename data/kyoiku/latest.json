@@ -2,8 +2,140 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-18T10:38:58+09:00",
+  "generated_at": "2026-12-19T10:29:34+09:00",
   "records": [
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-19",
+      "first_seen_date": "2026-12-19",
+      "id": "25401963",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlsim: SBML simulation made easy",
+      "url": "https://zenodo.org/records/25401963"
+    },
+    {
+      "authors": [
+        "داي, وسام",
+        "بن طلحة, عبد الغني"
+      ],
+      "category": "Conference paper",
+      "date": "2025-12-09",
+      "first_seen_date": "2026-12-19",
+      "id": "25126110",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "تقييم الاستراتيجية الوطنية لادارة المواهب على ضوء الرؤية الاستشرافية لدول الخليج في ظل حرب مواهب الذكاء الاصطناعي",
+      "url": "https://zenodo.org/records/25126110"
+    },
+    {
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "category": "Lesson",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-19",
+      "id": "25339744",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Real-Time Embedded Systems in Robotics: RTOS, Scheduling and Fieldbuses",
+      "url": "https://zenodo.org/records/25339744"
+    },
+    {
+      "authors": [
+        "Flis, Alexander Luka"
+      ],
+      "category": "Publication",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-19",
+      "id": "25401514",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Scientific TOE and Riemann Hypothesis",
+      "url": "https://zenodo.org/records/25401514"
+    },
+    {
+      "authors": [
+        "Zhang, Baoyu"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-19",
+      "first_seen_date": "2026-12-19",
+      "id": "25401448",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Brauer's Problem 41 and character conductors",
+      "url": "https://zenodo.org/records/25401448"
+    },
+    {
+      "authors": [
+        "Sam, Coole",
+        "Sam, Coole"
+      ],
+      "category": "Publication",
+      "date": "2026-12-19",
+      "first_seen_date": "2026-12-19",
+      "id": "25401242",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Sanitary Intelligence: Urban Streets, Wind, and Rain as a Ticking Aerosol Clock Bomb for Zoonotic and Anthropogenic Infectious Disease Emergence by Sam Coole / Analytical Atlas of Infectious Diseases and Environmental Virology, Global Health Issue 2026",
+      "url": "https://zenodo.org/records/25401242"
+    },
+    {
+      "authors": [
+        "Cyr, Geneviève"
+      ],
+      "category": "Presentation",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-19",
+      "id": "25401016",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Apprendre d'abord, accélérer ensuite : une trousse pour parler d'IA générative en classe de génie",
+      "url": "https://zenodo.org/records/25401016"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-19",
+      "id": "25401000",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Special Theory of Space, Time, and Reality: Master Theories of Space and Time, P=NP, Riemann, Navier-Stokes, Yang-Mills, an Electromagnetic Field Theory, the General Relativity-Gravity Bridge, Galactic-Microscopic Quantum Evolution, Boundary Crossing, the Worldline, Global Optimality, and the Singularity",
+      "url": "https://zenodo.org/records/25401000"
+    },
+    {
+      "authors": [
+        "Sancak, Cengiz"
+      ],
+      "category": "Software",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-19",
+      "id": "25377593",
+      "license": "",
+      "source": "zenodo",
+      "title": "Sancak 1.0 beta: statistical software for field experiments, biometry and biological anthropology",
+      "url": "https://zenodo.org/records/25377593"
+    },
+    {
+      "authors": [
+        "Soto, Adam B."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-18",
+      "first_seen_date": "2026-12-19",
+      "id": "25400074",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "Fixed and Adaptive Disclosure for Certifying Attribution Decisions",
+      "url": "https://zenodo.org/records/25400074"
+    },
     {
       "authors": [
         "binti Ramli, Suraya Fadilah",
@@ -562,167 +694,7 @@
       "source": "zenodo",
       "title": "School dropout prevention outcomes in Greece: evidence from postdoctoral research",
       "url": "https://zenodo.org/records/25282155"
-    },
-    {
-      "authors": [
-        "Kalvodová, Aneta",
-        "Strnádková, Nikola",
-        "Hanuš, Jaroslav",
-        "Morandi, Mattia",
-        "Trešňáková, Petra",
-        "Viktorová, Jitka",
-        "Zbytovská, Jarmila"
-      ],
-      "category": "Journal article",
-      "date": "2026-11-19",
-      "first_seen_date": "2026-12-16",
-      "id": "24129118",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Anti-inflammatory cerosome and lipid nanocapsule co-assemblies for skin barrier repair and drug delivery",
-      "url": "https://zenodo.org/records/24129118"
-    },
-    {
-      "authors": [
-        "Saparniiazov, Serhii"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-16",
-      "first_seen_date": "2026-12-16",
-      "id": "25280904",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Fundamental Theory S. Mathematical Stage of TOES. Preservation and Loss of Information in Dynamical Systems",
-      "url": "https://zenodo.org/records/25280904"
-    },
-    {
-      "authors": [
-        "König, Matthias"
-      ],
-      "category": "Software",
-      "date": "2026-12-16",
-      "first_seen_date": "2026-12-16",
-      "id": "25281804",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "sbmlsim: SBML simulation made easy",
-      "url": "https://zenodo.org/records/25281804"
-    },
-    {
-      "authors": [
-        "MUHAMMAD, ZAYYANU",
-        "MUHAMMAD KOKO, NURUDEEN",
-        "AMINU, MARYAM"
-      ],
-      "category": "Publication",
-      "date": "2026-03-20",
-      "first_seen_date": "2026-12-16",
-      "id": "25280306",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "INVESTMENT KNOWLEDGE AND RETIREMENT FINANCIAL PLANNING AMONG HEALTH SECTOR EMPLOYEES UNDER THE CONTRIBUTORY PENSION SCHEME AT UDUTH, SOKOTO",
-      "url": "https://zenodo.org/records/25280306"
-    },
-    {
-      "authors": [
-        "Fulgencio, Bea Katrina R.",
-        "Caburatan, Lorrenne C.",
-        "Mondejar, Eddie P.",
-        "Paglalunan, Ariel G.",
-        "Ponteras, Edilberto A.",
-        "Naive, Mark Arcebal K."
-      ],
-      "category": "Figure",
-      "date": "2026-10-09",
-      "first_seen_date": "2026-12-16",
-      "id": "25281528",
-      "license": "notspecified",
-      "source": "zenodo",
-      "title": "FIGURE 3 in A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
-      "url": "https://zenodo.org/records/25281528"
-    },
-    {
-      "authors": [
-        "Fulgencio, Bea Katrina R.",
-        "Caburatan, Lorrenne C.",
-        "Mondejar, Eddie P.",
-        "Paglalunan, Ariel G.",
-        "Ponteras, Edilberto A.",
-        "Naive, Mark Arcebal K."
-      ],
-      "category": "Figure",
-      "date": "2026-10-09",
-      "first_seen_date": "2026-12-16",
-      "id": "25281521",
-      "license": "notspecified",
-      "source": "zenodo",
-      "title": "FIGURE 2 in A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
-      "url": "https://zenodo.org/records/25281521"
-    },
-    {
-      "authors": [
-        "Fulgencio, Bea Katrina R.",
-        "Caburatan, Lorrenne C.",
-        "Mondejar, Eddie P.",
-        "Paglalunan, Ariel G.",
-        "Ponteras, Edilberto A.",
-        "Naive, Mark Arcebal K."
-      ],
-      "category": "Figure",
-      "date": "2026-10-09",
-      "first_seen_date": "2026-12-16",
-      "id": "25281511",
-      "license": "notspecified",
-      "source": "zenodo",
-      "title": "FIGURE 1 in A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
-      "url": "https://zenodo.org/records/25281511"
-    },
-    {
-      "authors": [
-        "Fulgencio, Bea Katrina R.",
-        "Caburatan, Lorrenne C.",
-        "Mondejar, Eddie P.",
-        "Paglalunan, Ariel G.",
-        "Ponteras, Edilberto A.",
-        "Naive, Mark Arcebal K."
-      ],
-      "category": "Journal article",
-      "date": "2026-10-09",
-      "first_seen_date": "2026-12-16",
-      "id": "25281504",
-      "license": "",
-      "source": "zenodo",
-      "title": "A new variety of Cryptocoryne (Araceae) from the Philippines and first wild record of C. coronata after more than two decades of uncertain provenance",
-      "url": "https://zenodo.org/records/25281504"
-    },
-    {
-      "authors": [
-        "Weber1, Anika",
-        "Anderson1, Mina"
-      ],
-      "category": "Journal article",
-      "date": "2003-04-01",
-      "first_seen_date": "2026-12-16",
-      "id": "25281358",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "How Cuba can address secure federated learning: a postdoctoral inquiry",
-      "url": "https://zenodo.org/records/25281358"
-    },
-    {
-      "authors": [
-        "Oleg N. Kirillov"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-11T18:39:04Z",
-      "first_seen_date": "2026-12-14",
-      "id": "http://arxiv.org/abs/2612.18982v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.18982v1",
-      "source": "arxiv",
-      "title": "Why $\\sqrt{2}$ has no Ford circle",
-      "url": "https://arxiv.org/abs/2612.18982v1"
     }
   ],
-  "total_before_cap": 363
+  "total_before_cap": 350
 }

@@ -16,7 +16,7 @@
     "kokoku-ban": {
       "after_filter": 0,
       "new": 0,
-      "raw": 191
+      "raw": 207
     },
     "kyoiku": {
       "after_filter": 30,
@@ -25,13 +25,13 @@
     },
     "manga-anime-ban": {
       "after_filter": 9,
-      "new": 1,
+      "new": 0,
       "raw": 25
     },
     "news-ban": {
-      "after_filter": 191,
-      "new": 28,
-      "raw": 191
+      "after_filter": 207,
+      "new": 27,
+      "raw": 207
     },
     "puzzle-ban": {
       "after_filter": 4,
@@ -39,23 +39,23 @@
       "raw": 20
     },
     "senkou-kenkyuu-kanshi": {
-      "after_filter": 43,
-      "new": 30,
-      "raw": 43
+      "after_filter": 44,
+      "new": 31,
+      "raw": 44
     },
     "uranai": {
       "after_filter": 9,
-      "new": 0,
+      "new": 1,
       "raw": 29
     }
   },
-  "generated_at": "2026-12-18T10:40:03+09:00",
+  "generated_at": "2026-12-19T10:30:00+09:00",
   "ng": 0,
   "ok": 8,
   "problems": [
     {
       "ban": "kokoku-ban",
-      "checked_at": "2026-12-18T10:38:54+09:00",
+      "checked_at": "2026-12-19T10:29:32+09:00",
       "freq": "daily",
       "reason": "after_filter=0 for 9 workdays",
       "status": "warn"

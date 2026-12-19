@@ -1,0 +1,510 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 44,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 14,
+        "raw": 14
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 31,
+    "newly_added_this_run": 31,
+    "raw_fetched": 44,
+    "seen_previously": 13
+  },
+  "fetched_at": "2026-12-19T10:29:44+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Yanjun Han",
+        "Uriel Martínez León",
+        "Jian Qian"
+      ],
+      "category": "math.ST",
+      "date": "2026-12-17T18:51:44Z",
+      "id": "http://arxiv.org/abs/2612.29396v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29396v1",
+      "source": "arxiv",
+      "title": "Local statistical adaptation of the nonparametric maximum likelihood estimator in mixture models",
+      "url": "https://arxiv.org/abs/2612.29396v1"
+    },
+    {
+      "authors": [
+        "Alexey Dolotov",
+        "Dmitrii Gorev"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-17T18:39:33Z",
+      "id": "http://arxiv.org/abs/2612.29353v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29353v1",
+      "source": "arxiv",
+      "title": "Programmable Polynomial Graphs: NP-Completeness of Andreev's Problem and VNP-Completeness of the Full-Length Nisan-Wigderson Family",
+      "url": "https://arxiv.org/abs/2612.29353v1"
+    },
+    {
+      "authors": [
+        "Thanin Quartz",
+        "Ivan O. Shevchenko",
+        "Hans De Sterck",
+        "Jun Liu"
+      ],
+      "category": "math.OC",
+      "date": "2026-12-17T18:17:18Z",
+      "id": "http://arxiv.org/abs/2612.29310v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29310v1",
+      "source": "arxiv",
+      "title": "Optimal Transport, Signaling Structure and Global Bounds for Witsenhausen's Counterexample",
+      "url": "https://arxiv.org/abs/2612.29310v1"
+    },
+    {
+      "authors": [
+        "William Gay",
+        "Fernando Granha Jeronimo"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-17T18:12:57Z",
+      "id": "http://arxiv.org/abs/2612.29299v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29299v1",
+      "source": "arxiv",
+      "title": "Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors",
+      "url": "https://arxiv.org/abs/2612.29299v1"
+    },
+    {
+      "authors": [
+        "Thomas A. Courtade"
+      ],
+      "category": "math.PR",
+      "date": "2026-12-17T17:58:40Z",
+      "id": "http://arxiv.org/abs/2612.29273v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29273v1",
+      "source": "arxiv",
+      "title": "Convex-order Minorants and an Entropic Gaussian Correlation Inequality",
+      "url": "https://arxiv.org/abs/2612.29273v1"
+    },
+    {
+      "authors": [
+        "Ariel Houri",
+        "Neri Merhav",
+        "Oron Sabag"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T17:54:30Z",
+      "id": "http://arxiv.org/abs/2612.29259v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29259v1",
+      "source": "arxiv",
+      "title": "Feedback Capacity and Coding for Channels with Norm-Limited Deterministic Noise",
+      "url": "https://arxiv.org/abs/2612.29259v1"
+    },
+    {
+      "authors": [
+        "Siddhartha Das"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-17T17:42:53Z",
+      "id": "http://arxiv.org/abs/2612.29236v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29236v1",
+      "source": "arxiv",
+      "title": "Classical capacity of quantum channels: Optimal signals and regularization",
+      "url": "https://arxiv.org/abs/2612.29236v1"
+    },
+    {
+      "authors": [
+        "Zhen Fu",
+        "Jiange Li"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T17:41:33Z",
+      "id": "http://arxiv.org/abs/2612.29233v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29233v1",
+      "source": "arxiv",
+      "title": "Rényi entropy increments of weighted log-concave sums and differences",
+      "url": "https://arxiv.org/abs/2612.29233v1"
+    },
+    {
+      "authors": [
+        "Hanchun Yuan",
+        "Zimo Sheng",
+        "Mingyu Xiao"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-17T17:38:04Z",
+      "id": "http://arxiv.org/abs/2612.29226v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29226v1",
+      "source": "arxiv",
+      "title": "A Polynomial Kernel for Claw-Free Edge Deletion",
+      "url": "https://arxiv.org/abs/2612.29226v1"
+    },
+    {
+      "authors": [
+        "Giorgio Taricco"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T17:30:54Z",
+      "id": "http://arxiv.org/abs/2612.29212v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29212v1",
+      "source": "arxiv",
+      "title": "Narrowing the Fourth-Order Gap for the Gaussian Channel under a Maximal-Power Constraint",
+      "url": "https://arxiv.org/abs/2612.29212v1"
+    },
+    {
+      "authors": [
+        "Johan Vester Dinesen"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T17:27:16Z",
+      "id": "http://arxiv.org/abs/2612.29205v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29205v1",
+      "source": "arxiv",
+      "title": "Entropic $q$-polymatroids and representability by rank-metric codes",
+      "url": "https://arxiv.org/abs/2612.29205v1"
+    },
+    {
+      "authors": [
+        "Alexandra G. Roberts",
+        "Tonmoy Hossain",
+        "Mark Olchanyi",
+        "Juan Eugenio Iglesias"
+      ],
+      "category": "eess.IV",
+      "date": "2026-12-17T17:02:39Z",
+      "id": "http://arxiv.org/abs/2612.29145v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29145v1",
+      "source": "arxiv",
+      "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+      "url": "https://arxiv.org/abs/2612.29145v1"
+    },
+    {
+      "authors": [
+        "Mahadi Hasan",
+        "Anamul Hoque Emtiaj",
+        "Xiayan Ji",
+        "Wenxi Wang"
+      ],
+      "category": "cs.SE",
+      "date": "2026-12-17T16:51:08Z",
+      "id": "http://arxiv.org/abs/2612.29125v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29125v1",
+      "source": "arxiv",
+      "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+      "url": "https://arxiv.org/abs/2612.29125v1"
+    },
+    {
+      "authors": [
+        "Songping Ge",
+        "Anina Gruica",
+        "Han Cai",
+        "Xiaohu Tang",
+        "Stanislav Kruglik"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T15:53:28Z",
+      "id": "http://arxiv.org/abs/2612.28986v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28986v1",
+      "source": "arxiv",
+      "title": "Universal Bandwidth Bounds for Linear Code Conversion in the Global Merge Regime",
+      "url": "https://arxiv.org/abs/2612.28986v1"
+    },
+    {
+      "authors": [
+        "Andreas Kontogiannis",
+        "Aris Pagourtzis",
+        "Ioannis Panageas"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-17T15:08:03Z",
+      "id": "http://arxiv.org/abs/2612.28880v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28880v1",
+      "source": "arxiv",
+      "title": "The Computational Landscape of Constrained Cubic Regularization and Quadratic Programming",
+      "url": "https://arxiv.org/abs/2612.28880v1"
+    },
+    {
+      "authors": [
+        "Kuan Cheng",
+        "Ruiyang Wu",
+        "Zihan Zhang",
+        "Jiaqing Zhu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T15:04:27Z",
+      "id": "http://arxiv.org/abs/2612.28872v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28872v1",
+      "source": "arxiv",
+      "title": "Alphabet-Efficient Subspace Design Codes via Dimension-Free Adaptive Sampling",
+      "url": "https://arxiv.org/abs/2612.28872v1"
+    },
+    {
+      "authors": [
+        "Jeremias Knoblauch",
+        "Tom Diethe"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-17T14:47:48Z",
+      "id": "http://arxiv.org/abs/2612.28835v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28835v1",
+      "source": "arxiv",
+      "title": "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+      "url": "https://arxiv.org/abs/2612.28835v1"
+    },
+    {
+      "authors": [
+        "Richard Lassaigne",
+        "Michel de Rougemont"
+      ],
+      "category": "cs.DB",
+      "date": "2026-12-17T14:44:15Z",
+      "id": "http://arxiv.org/abs/2612.28825v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28825v1",
+      "source": "arxiv",
+      "title": "Statistical constraints, probabilistic repairs and non worst-case approximations",
+      "url": "https://arxiv.org/abs/2612.28825v1"
+    },
+    {
+      "authors": [
+        "Qi Liu",
+        "Xuefei Wu",
+        "Haiyan Zhou"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-17T14:30:37Z",
+      "id": "http://arxiv.org/abs/2612.28788v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28788v1",
+      "source": "arxiv",
+      "title": "The second and third moment subset sums over finite fields with applications to coding theory",
+      "url": "https://arxiv.org/abs/2612.28788v1"
+    },
+    {
+      "authors": [
+        "Jesse Sigal",
+        "Danel Ahman",
+        "Pooya Farshim",
+        "Dylan Kerr",
+        "Markulf Kohlweiss",
+        "Sam Lindley",
+        "Sabine Oechsner"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-17T14:29:54Z",
+      "id": "http://arxiv.org/abs/2612.28785v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.28785v1",
+      "source": "arxiv",
+      "title": "UCFX: Effects and Handlers for Universal Composability",
+      "url": "https://arxiv.org/abs/2612.28785v1"
+    },
+    {
+      "authors": [
+        "Luo, Yali",
+        "Yao, Yao",
+        "Peng, Tianyi",
+        "Xue, Lingbo",
+        "Cao, Linxi",
+        "Gao, Xiaoyu"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-11",
+      "id": "25081103",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Simulation Data Used in the Paper \"How Urban Representation Modulates Convection-Permitting Meiyu Simulations over the Lower Yangtze River Basin\"",
+      "url": "https://zenodo.org/records/25081103"
+    },
+    {
+      "authors": [
+        "McElroy, Aiden"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-19",
+      "id": "25402146",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Second Key the Domain Cannot Give You: A Verified, Implementable, DNS-Independent Server Credential",
+      "url": "https://zenodo.org/records/25402146"
+    },
+    {
+      "authors": [
+        "Observatorio de Cambio Global de Sierra Nevada"
+      ],
+      "category": "Software",
+      "date": "2026-12-19",
+      "id": "25402091",
+      "license": "gpl-3.0-or-later",
+      "source": "zenodo",
+      "title": "MonitorEO",
+      "url": "https://zenodo.org/records/25402091"
+    },
+    {
+      "authors": [
+        "Zaman, Tanjeel Ahmed Bin",
+        "Haque, Tabassum",
+        "Gupta, Himadri Sen",
+        "Harati, Mojtaba",
+        "Hossain, Niamat Ullah Ibne",
+        "van de Lindt, John W."
+      ],
+      "category": "Model",
+      "date": "2026-12-18",
+      "id": "25401938",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication materials for: A predict-then-select framework for flood mitigation program configurations using estimated household-choice probabilities",
+      "url": "https://zenodo.org/records/25401938"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-19",
+      "id": "25401963",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlsim: SBML simulation made easy",
+      "url": "https://zenodo.org/records/25401963"
+    },
+    {
+      "authors": [
+        "Li, Yangcheng"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-19",
+      "id": "25401862",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Optimal Memory Bounds for Heralded Quantum Gate Programming",
+      "url": "https://zenodo.org/records/25401862"
+    },
+    {
+      "authors": [
+        "Lee, Seungmo",
+        "Agarwal, Vivek",
+        "O'Brien, William",
+        "Eskin, Eleazar"
+      ],
+      "category": "Software",
+      "date": "2026-12-19",
+      "id": "25401812",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "TDKC: Target Distilled K-mer Classifier",
+      "url": "https://zenodo.org/records/25401812"
+    },
+    {
+      "authors": [
+        "Ramirez, Paul",
+        "Knosp, Brian",
+        "Mitchell, Andrew",
+        "Crawford, Steven",
+        "Seng, Bobby",
+        "Horton, Kevin L. R.",
+        "Radulescu, Costin"
+      ],
+      "category": "Video/Audio",
+      "date": "2026-12-08",
+      "id": "24982380",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MSW2026 Welcome and Keynotes - Video & Transcripts",
+      "url": "https://zenodo.org/records/24982380"
+    },
+    {
+      "authors": [
+        "PATEL, KEYUR SHAILESHKUMAR"
+      ],
+      "category": "Software",
+      "date": "2026-12-19",
+      "id": "25401591",
+      "license": "apgl-v3",
+      "source": "zenodo",
+      "title": "The Replication Oracle: prospective silicon-sample forecasts of replication outcomes in psychology",
+      "url": "https://zenodo.org/records/25401591"
+    },
+    {
+      "authors": [
+        "Chen, Lizhong"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-19",
+      "id": "25401517",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Computational certificates and reproducibility package for Sparse maximum-period cellular automata with small directed diameter",
+      "url": "https://zenodo.org/records/25401517"
+    },
+    {
+      "authors": [
+        "Jingzhuo Yuan",
+        "Zhijie Yang",
+        "Zhiyao Shen",
+        "Rui Kun Gong",
+        "Lei Wang"
+      ],
+      "category": "Embedded Systems Design Techniques",
+      "date": "2026-12-18",
+      "id": "https://openalex.org/W7252675841",
+      "license": "",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "CISelect: Custom Instruction Selection via Multi-level Cost Modeling Guided by Minimum Description Length",
+      "url": "https://doi.org/10.1007/978-3-032-46905-2_8"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

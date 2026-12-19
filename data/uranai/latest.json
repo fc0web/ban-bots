@@ -1,9 +1,37 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 22,
-  "generated_at": "2026-12-18T10:39:34+09:00",
+  "count": 23,
+  "generated_at": "2026-12-19T10:29:47+09:00",
   "records": [
+    {
+      "authors": [
+        "Ibitunde E",
+        "Ibekwe J",
+        "Abubakar A",
+        "Koleosho E",
+        "Ibironke B",
+        "Ogundipe T",
+        "Isu N",
+        "Lawanson E",
+        "Alamu A",
+        "Adeniji O",
+        "Odubiyi A",
+        "Oseghale E",
+        "Ayantayo T",
+        "Akinyemi R"
+      ],
+      "category": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026 Dec",
+      "first_seen_date": "2026-12-19",
+      "id": "pubmed:43210041",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210041/"
+    },
     {
       "authors": [
         "Liang M",
@@ -419,5 +447,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43052040/"
     }
   ],
-  "total_before_cap": 22
+  "total_before_cap": 23
 }
