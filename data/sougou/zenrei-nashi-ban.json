@@ -1,0 +1,14 @@
+{
+  "id": "zenrei-nashi-ban",
+  "name_ja": "前例なし？の盤",
+  "kind": "候補帳",
+  "scope": "full",
+  "source_artifact": null,
+  "exported_at": "2026-12-21T06:06:00+09:00",
+  "summary": {
+    "verdict": null,
+    "count": null,
+    "last_updated": null,
+    "note": "まだ書き出されていません"
+  }
+}

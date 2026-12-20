@@ -1,0 +1,68 @@
+name: sougou-check
+
+# data/sougou/*.json is written by a Claude aggregation task, not by the daily
+# bot. This workflow validates format and guards against accidental data loss:
+# the number of files must not shrink. On push, we compare against
+# github.event.before (the commit before the push); on pull_request, we
+# compare against the PR's base. Initial push or missing-in-prior cases
+# skip the shrink check and pass.
+
+on:
+  push:
+    paths:
+      - "data/sougou/**"
+      - "tests/test_sougou.py"
+      - ".github/workflows/sougou-check.yml"
+  pull_request:
+    paths:
+      - "data/sougou/**"
+      - "tests/test_sougou.py"
+      - ".github/workflows/sougou-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Tokyo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Need history so we can `git show <before-sha>:<path>` below.
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test deps
+        run: pip install pytest
+      - name: Format tests
+        run: python -m pytest tests/test_sougou.py -v
+      - name: Registry items must not shrink
+        shell: bash
+        env:
+          BEFORE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -eu
+          : "${BEFORE_SHA:=}"
+          # First push to a branch has before=00000..; nothing to compare.
+          if [ -z "$BEFORE_SHA" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            echo "no prior SHA (initial push) — skipping shrink check"
+            exit 0
+          fi
+          # Make sure the commit object is present locally. fetch-depth:0
+          # covers it for push, but PRs may need an explicit fetch.
+          git fetch --no-tags origin "$BEFORE_SHA" >/dev/null 2>&1 || true
+          path="data/sougou/registry.json"
+          if ! git cat-file -e "${BEFORE_SHA}:${path}" 2>/dev/null; then
+            echo "no prior registry.json at ${BEFORE_SHA} — skipping shrink check"
+            exit 0
+          fi
+          new_count=$(python -c "import json; print(len(json.load(open('${path}',encoding='utf-8'))['items']))")
+          old_count=$(git show "${BEFORE_SHA}:${path}" | python -c "import json,sys; print(len(json.load(sys.stdin)['items']))")
+          echo "registry items: before=${old_count} head=${new_count}"
+          if [ "${new_count}" -lt "${old_count}" ]; then
+            echo "::error file=${path}::items shrank: before=${old_count} head=${new_count}"
+            exit 1
+          fi

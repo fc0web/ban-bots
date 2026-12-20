@@ -1,0 +1,14 @@
+{
+  "id": "data-yougo-monosashi-shoukou",
+  "name_ja": "データ用語の物差し 照合候補",
+  "kind": "候補帳",
+  "scope": "full",
+  "source_artifact": null,
+  "exported_at": "2026-12-21T06:06:00+09:00",
+  "summary": {
+    "verdict": null,
+    "count": null,
+    "last_updated": null,
+    "note": "まだ書き出されていません"
+  }
+}

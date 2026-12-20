@@ -1,0 +1,14 @@
+{
+  "id": "kyoiku-ban",
+  "name_ja": "教育盤",
+  "kind": "盤",
+  "scope": "full",
+  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
+  "exported_at": "2026-12-21T06:06:00+09:00",
+  "summary": {
+    "verdict": null,
+    "count": null,
+    "last_updated": null,
+    "note": "まだ書き出されていません"
+  }
+}
