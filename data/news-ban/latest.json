@@ -2,7 +2,7 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-19T10:29:39+09:00",
+  "generated_at": "2026-12-20T10:17:28+09:00",
   "records": [
     {
       "authors": [
@@ -755,5 +755,5 @@
       "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kanbo03_04000129.html"
     }
   ],
-  "total_before_cap": 515
+  "total_before_cap": 496
 }

@@ -1,23 +1,23 @@
 {
   "ban": "fx-ban",
   "fetch_stats": {
-    "after_filter": 7,
+    "after_filter": 4,
     "by_source": {
       "arxiv": {
-        "after_filter": 5,
+        "after_filter": 4,
         "raw": 15
       },
       "rss": {
-        "after_filter": 2,
-        "raw": 90
+        "after_filter": 0,
+        "raw": 77
       }
     },
-    "new_today": 1,
-    "newly_added_this_run": 1,
-    "raw_fetched": 105,
-    "seen_previously": 6
+    "new_today": 0,
+    "newly_added_this_run": 0,
+    "raw_fetched": 92,
+    "seen_previously": 4
   },
-  "fetched_at": "2026-11-20T12:38:47+09:00",
+  "fetched_at": "2026-12-20T10:17:16+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -35,6 +35,10 @@
       "reldate": 180
     },
     "rss": {
+      "exclude_keywords": [
+        "基準外国為替相場",
+        "裁定外国為替相場"
+      ],
       "feeds": [
         "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
         "https://www.boj.or.jp/rss/whatsnew.xml"
@@ -47,21 +51,9 @@
         "相場"
       ],
       "limit_per_feed": 15
-    }
+    },
+    "sparse": true
   },
-  "records": [
-    {
-      "authors": [],
-      "category": "",
-      "date": "Fri, 20 Nov 2026 09:00:00 +0900",
-      "feed": "https://www.boj.or.jp/rss/whatsnew.xml",
-      "id": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2612.htm",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "基準外国為替相場及び裁定外国為替相場（12月分）",
-      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2612.htm"
-    }
-  ],
+  "records": [],
   "source": "arxiv+rss"
 }

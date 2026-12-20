@@ -1,0 +1,172 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-20T10:17:24+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Ozden, Daniel"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25433987",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Critical Gluonic Excitation Threshold (CGET): A Mathematical Framework for the Four-Dimensional Yang–Mills Mass Gap",
+      "url": "https://zenodo.org/records/25433987"
+    },
+    {
+      "authors": [
+        "Parammel Kottiath, Anirudh",
+        "Ghosh, Moumita",
+        "Heck, Jan",
+        "Giblin-Burnham, Joshua",
+        "KV, Chinmaya",
+        "Verma, Divyam Neer",
+        "Fletcher, Marcus",
+        "Visser, Martin",
+        "Alexander-Webber, Jack",
+        "Hofmann, Stefan",
+        "Gowravaram, Mohan Rao",
+        "ORRIT, Michel",
+        "Contera, Sonia",
+        "Ghosh, Siddharth"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25432773",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "Giga-scale single-molecule monitoring reveals non-ergodic diffusion",
+      "url": "https://zenodo.org/records/25432773"
+    },
+    {
+      "authors": [
+        "Fischetti, Matteo"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25434389",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Small-Determinant Structure of Delta-Modular Integer Programs: Unconditional Proximity, Hilbert and Graver Bases, Support Separation, and Unimodular Hilbert Covers",
+      "url": "https://zenodo.org/records/25434389"
+    },
+    {
+      "authors": [
+        "Movahed Shariat Panahi, Mohammad Reza"
+      ],
+      "category": "Presentation",
+      "date": "2026-12-20",
+      "id": "25434143",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Movahed Energy Escape Factor (MEEF / Mo) Theory & Interventional Cardiology Podcasts: Open-Access Preprints, Audio Summaries, and Multimedia Archive",
+      "url": "https://zenodo.org/records/25434143"
+    },
+    {
+      "authors": [
+        "Fischetti, Matteo"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25433979",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Optimal Coverings of Convex Polygons by Equal Disks: A Certified Continuous p-Center Method, Global Uniqueness, and Eleven Resolved Cases",
+      "url": "https://zenodo.org/records/25433979"
+    },
+    {
+      "authors": [
+        "Lawson Luka",
+        "Salmanu Shehu Shagari",
+        "Kabiru Babayi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25433950",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Integrating Indigenous Knowledge Systems into Social Science Education and Practice in Nigeria: A Decolonial and Culturally Responsive Framework",
+      "url": "https://zenodo.org/records/25433950"
+    },
+    {
+      "authors": [
+        "Gheuens, Jacueline",
+        "Schubach, Erik"
+      ],
+      "category": "Report",
+      "date": "2026-12-20",
+      "id": "25433734",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Yang-Mills Existence and Mass Gap (Mechanically Addressed)",
+      "url": "https://zenodo.org/records/25433734"
+    },
+    {
+      "authors": [
+        "Yeboah, Apau Paul"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-16",
+      "id": "25433505",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Fraud Hexagon Model and the Role of Fear of Poverty in Organizational Fraud: A Review and Conceptual Extension",
+      "url": "https://zenodo.org/records/25433505"
+    },
+    {
+      "authors": [
+        "Kirimi, Betty Bridget Kajuju",
+        "Kamau, Jane"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-15",
+      "id": "25433453",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Changes in Muscular Strength, Power, and Endurance Following a 10-Week Strength Training and Conditioning Programme Among First Responders in Murang'a County, Kenya",
+      "url": "https://zenodo.org/records/25433453"
+    },
+    {
+      "authors": [
+        "Ahamed, Riyad",
+        "Shahriar, Md. Eshan"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-16",
+      "id": "25433411",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Challenges and Opportunities of Blended Learning in Post-Pandemic Classrooms: A Mixed-Methods Study of Teachers' and Students' Experiences",
+      "url": "https://zenodo.org/records/25433411"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

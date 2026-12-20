@@ -1,0 +1,204 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 45,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 15,
+        "raw": 15
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 11,
+    "newly_added_this_run": 11,
+    "raw_fetched": 45,
+    "seen_previously": 34
+  },
+  "fetched_at": "2026-12-20T10:17:34+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Bionomia"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-20",
+      "id": "25434675",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Linked collectors and determiners for: New Mexico Museum of Natural History and Science (NMMNHS) Amphibian and Reptile specimens (Arctos).",
+      "url": "https://zenodo.org/records/25434675"
+    },
+    {
+      "authors": [
+        "Kim, Jace (Jeong Hyeon)"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-20",
+      "id": "25434366",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Independent Research Essays on AI, Human Identity, Power, and the Architecture of Society: A Collection of Fifteen Analytical Works",
+      "url": "https://zenodo.org/records/25434366"
+    },
+    {
+      "authors": [
+        "Kumbham, Manish"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25434501",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Unified Gröbner-Free Multi-Loop Reduction via Finite Orbit-Lattice Decomposition Matroid 𝒩ℬ𝒞, Algebraic-Matroid Lifts, Blueprint C Rank-Orbit Syzygies, and Tropical Lee–Pomeransky Expansions",
+      "url": "https://zenodo.org/records/25434501"
+    },
+    {
+      "authors": [
+        "Gheuens, Jacqueline"
+      ],
+      "category": "Report",
+      "date": "2026-12-20",
+      "id": "25434415",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Bell Inequality Calibration Testing # 2",
+      "url": "https://zenodo.org/records/25434415"
+    },
+    {
+      "authors": [
+        "Nwosu James Obinna",
+        "Okengwu Onyinyechi"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25434404",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Social Contract Theory and the Crisis of Political Obligation in Nigeria (2011–2025)",
+      "url": "https://zenodo.org/records/25434404"
+    },
+    {
+      "authors": [
+        "Bionomia"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-20",
+      "id": "25434416",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Linked collectors and determiners for: New Mexico Museum of Natural History and Science (NMMNH&S) Invertebrate specimens (Arctos).",
+      "url": "https://zenodo.org/records/25434416"
+    },
+    {
+      "authors": [
+        "Ozden, Daniel"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25433987",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Critical Gluonic Excitation Threshold (CGET): A Mathematical Framework for the Four-Dimensional Yang–Mills Mass Gap",
+      "url": "https://zenodo.org/records/25433987"
+    },
+    {
+      "authors": [
+        "Parammel Kottiath, Anirudh",
+        "Ghosh, Moumita",
+        "Heck, Jan",
+        "Giblin-Burnham, Joshua",
+        "KV, Chinmaya",
+        "Verma, Divyam Neer",
+        "Fletcher, Marcus",
+        "Visser, Martin",
+        "Alexander-Webber, Jack",
+        "Hofmann, Stefan",
+        "Gowravaram, Mohan Rao",
+        "ORRIT, Michel",
+        "Contera, Sonia",
+        "Ghosh, Siddharth"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25432773",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "Giga-scale single-molecule monitoring reveals non-ergodic diffusion",
+      "url": "https://zenodo.org/records/25432773"
+    },
+    {
+      "authors": [
+        "Bionomia"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-20",
+      "id": "25434367",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Linked collectors and determiners for: New Mexico Museum of Natural History and Science (NMMNHS) Paleontology specimens (Arctos).",
+      "url": "https://zenodo.org/records/25434367"
+    },
+    {
+      "authors": [
+        "Bionomia"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-20",
+      "id": "25434353",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Linked collectors and determiners for: New Mexico Museum of Natural History and Science (NMMNHS) Insect specimens (Arctos).",
+      "url": "https://zenodo.org/records/25434353"
+    },
+    {
+      "authors": [
+        "Tyler B. Hughes"
+      ],
+      "category": "Analytic Number Theory Research",
+      "date": "2026-12-18",
+      "id": "https://openalex.org/W7252882788",
+      "license": "cc-by",
+      "phrase": "non-termination",
+      "source": "openalex",
+      "title": "Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdos Problem #282)",
+      "url": "https://doi.org/10.5281/zenodo.25396432"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

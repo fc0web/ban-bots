@@ -1,9 +1,34 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 23,
-  "generated_at": "2026-12-19T10:29:47+09:00",
+  "count": 24,
+  "generated_at": "2026-12-20T10:17:36+09:00",
   "records": [
+    {
+      "authors": [
+        "Odergren T",
+        "Bring J",
+        "Domeij P",
+        "Amandius E",
+        "Ahlberg-Hillert G",
+        "Barnum S",
+        "Jaeger J",
+        "Gonzalez MC",
+        "Aarsland D",
+        "Samantaray T",
+        "Ferreira D"
+      ],
+      "category": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026 Dec",
+      "first_seen_date": "2026-12-20",
+      "id": "pubmed:43213127",
+      "license": "",
+      "mark": "未測",
+      "query": "Barnum effect",
+      "source": "pubmed",
+      "title": "Abstract Supplement: Drug Development.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213127/"
+    },
     {
       "authors": [
         "Ibitunde E",
@@ -447,5 +472,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43052040/"
     }
   ],
-  "total_before_cap": 23
+  "total_before_cap": 24
 }
