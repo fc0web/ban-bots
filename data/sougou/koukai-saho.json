@@ -1,0 +1,14 @@
+{
+  "id": "koukai-saho",
+  "name_ja": "公開作法",
+  "kind": "検査票",
+  "scope": "summary",
+  "source_artifact": "https://claude.ai/artifact/4D9Y9v85x3kAjWhMPUuRcA",
+  "exported_at": "2026-12-21T06:06:00+09:00",
+  "summary": {
+    "verdict": null,
+    "count": null,
+    "last_updated": null,
+    "note": "まだ書き出されていません"
+  }
+}

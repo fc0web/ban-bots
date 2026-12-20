@@ -1,0 +1,262 @@
+{
+  "_schema": {
+    "version": "sougou-registry-v1",
+    "basis_date": "2026-12-21",
+    "description": "全般・統合サイトの集約登録。Claude のスケジュール済みタスクが更新しているアーティファクトを、rei-aios.pages.dev/tools/sougou/ 以下で見られるようにするための項目一覧。各項目の中身は data/sougou/<id>.json にある。",
+    "field_notes": {
+      "id": "英小文字とハイフンのみ。URL のパス (/tools/sougou/<id>/) にそのまま使う。",
+      "name_ja": "日本語での呼び名 (一覧ページと各ページの見出し)。",
+      "kind": "盤 / 検査票 / 探索 / 台帳 / 候補帳 / placeholder のいずれか。",
+      "scope": "full = 全部載せる / summary = 要約だけ / exclude = 載せない / placeholder = 準備中。",
+      "source_artifact": "元のアーティファクト URL (もしあれば)。source_kind=inbox や placeholder のときは null。",
+      "source_kind": "artifact / inbox / ledger / link_only / placeholder のいずれか。書き出し方の違い。",
+      "update_frequency": "daily / every-other-day / weekly / none / on-demand のいずれか。鮮度判定の目安。",
+      "page_path": "rei-aios 側のページパス。既存の専用ページがある項目は外部リンク先。",
+      "note": "表示上の注釈 (「候補 (未承認)」「holdout 中身・ハッシュ以外」等)。"
+    }
+  },
+  "items": [
+    {
+      "id": "joutatsu-konkyo-kyouka",
+      "name_ja": "上達法の根拠盤 ― 教科の勉強法 (学問盤 scout)",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": null,
+      "source_kind": "link_only",
+      "update_frequency": "daily",
+      "page_path": "/tools/joutatsu-konkyo/kyouka/",
+      "note": "既存の公開ページを一覧からリンクするだけ。書き出し先は data/joutatsu/kyouka.json。"
+    },
+    {
+      "id": "joutatsu-konkyo-shikaku",
+      "name_ja": "上達法の根拠盤 ― 資格の勉強法 (資格盤 scout)",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": null,
+      "source_kind": "link_only",
+      "update_frequency": "daily",
+      "page_path": "/tools/joutatsu-konkyo/shikaku/",
+      "note": "既存の公開ページを一覧からリンクするだけ。書き出し先は data/joutatsu/shikaku.json。"
+    },
+    {
+      "id": "joutatsu-konkyo-ginou",
+      "name_ja": "上達法の根拠盤 ― 技能の練習法 (技能盤 scout)",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": null,
+      "source_kind": "link_only",
+      "update_frequency": "daily",
+      "page_path": "/tools/joutatsu-konkyo/ginou/",
+      "note": "既存の公開ページを一覧からリンクするだけ。書き出し先は data/joutatsu/ginou.json。"
+    },
+    {
+      "id": "waza-ban-sougou-kakutougi",
+      "name_ja": "技の盤 ― 総合格闘技",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
+      "source_kind": "artifact",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/waza-ban-sougou-kakutougi/",
+      "note": null
+    },
+    {
+      "id": "mainichi-gakushu-mondai-ban",
+      "name_ja": "毎日の学習問題盤",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/KfxAq4owskFD6k7yVXGcey",
+      "source_kind": "artifact",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/mainichi-gakushu-mondai-ban/",
+      "note": null
+    },
+    {
+      "id": "shikaku-reidai-ban",
+      "name_ja": "資格の例題盤",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/RFVCdi8YXYwCXYzEzqwqub",
+      "source_kind": "artifact",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/shikaku-reidai-ban/",
+      "note": null
+    },
+    {
+      "id": "kyoiku-ban",
+      "name_ja": "教育盤",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
+      "source_kind": "artifact",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/kyoiku-ban/",
+      "note": null
+    },
+    {
+      "id": "ban-no-mokuroku",
+      "name_ja": "盤の目録＋監視",
+      "kind": "盤",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/1EFGjTAzFtyvjMYTB59Zhq",
+      "source_kind": "artifact",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/ban-no-mokuroku/",
+      "note": null
+    },
+    {
+      "id": "rei-scout",
+      "name_ja": "コネクタ・計測ツール探索レポート (rei-scout)",
+      "kind": "探索",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/C4CVLi8xcBrphaQ1R1XwqP",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/rei-scout/",
+      "note": null
+    },
+    {
+      "id": "daitai-shokuhin-tosatsu-daichou",
+      "name_ja": "代替食品と屠殺の台帳",
+      "kind": "台帳",
+      "scope": "full",
+      "source_artifact": "https://claude.ai/artifact/SuAPQAPXeKn9ouiBwj6up8",
+      "source_kind": "ledger",
+      "update_frequency": "none",
+      "page_path": "/tools/sougou/daitai-shokuhin-tosatsu-daichou/",
+      "note": "タスクなし。2026-11-12 版のまま。"
+    },
+    {
+      "id": "zenrei-nashi-ban",
+      "name_ja": "前例なし？の盤",
+      "kind": "候補帳",
+      "scope": "full",
+      "source_artifact": null,
+      "source_kind": "inbox",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/zenrei-nashi-ban/",
+      "note": "元は PC の data/inbox/zenrei-ban-*.md。"
+    },
+    {
+      "id": "data-yougo-monosashi-shoukou",
+      "name_ja": "データ用語の物差し 照合候補",
+      "kind": "候補帳",
+      "scope": "full",
+      "source_artifact": null,
+      "source_kind": "inbox",
+      "update_frequency": "daily",
+      "page_path": "/tools/sougou/data-yougo-monosashi-shoukou/",
+      "note": "候補 (未承認)。一覧・各ページで必ず「候補 (未承認)」表示を付ける。元は PC の data/inbox/data-yougo-ban-*.md。"
+    },
+    {
+      "id": "kogenetics-kiki-kensahyou",
+      "name_ja": "光遺伝学 派生機器 検査票",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/4dxLFEcr1oURWXVdVnm2zi",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/kogenetics-kiki-kensahyou/",
+      "note": null
+    },
+    {
+      "id": "icecube-kiki-kensahyou",
+      "name_ja": "IceCube 派生機器 検査票",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/5y6WhGks865aHGLNxTqzTQ",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/icecube-kiki-kensahyou/",
+      "note": null
+    },
+    {
+      "id": "gogen-no-kaze-kiki-kensahyou",
+      "name_ja": "語源の風 派生機器 検査票",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/2dbQZkzwrxfL7hJXvBiFzb",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/gogen-no-kaze-kiki-kensahyou/",
+      "note": null
+    },
+    {
+      "id": "ryoga-mondo-kiki-shukan-tenken",
+      "name_ja": "凌駕問答 派生機器 週次点検",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/G51riyvEcYwuzkZGGGbxXj",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/ryoga-mondo-kiki-shukan-tenken/",
+      "note": "holdout の 中身・ハッシュ は 載せない。"
+    },
+    {
+      "id": "hakken-engine",
+      "name_ja": "発見エンジン",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/32opVm379ZZMQ9vEHGvbUZ",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/hakken-engine/",
+      "note": null
+    },
+    {
+      "id": "rissho-no-hotei",
+      "name_ja": "立証の法廷",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/PfeakrnJHcsATcuYGAbPsS",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/rissho-no-hotei/",
+      "note": null
+    },
+    {
+      "id": "kitai-no-sojushitsu",
+      "name_ja": "期待の操縦室",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/SicjFrSWwmBf6cN1xihDAU",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/kitai-no-sojushitsu/",
+      "note": null
+    },
+    {
+      "id": "koukai-saho",
+      "name_ja": "公開作法",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": "https://claude.ai/artifact/4D9Y9v85x3kAjWhMPUuRcA",
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/koukai-saho/",
+      "note": null
+    },
+    {
+      "id": "rei-stack-kensahyou",
+      "name_ja": "Rei スタック検査票",
+      "kind": "検査票",
+      "scope": "summary",
+      "source_artifact": null,
+      "source_kind": "artifact",
+      "update_frequency": "weekly",
+      "page_path": "/tools/sougou/rei-stack-kensahyou/",
+      "note": "PC の パス・ポート・内部 設定 は 載せ ない。元 artifact URL は 第2段 で 確定 予定。"
+    },
+    {
+      "id": "mikaiketsu-ban-nichiji-sabun",
+      "name_ja": "未解決盤 毎日の差分候補",
+      "kind": "placeholder",
+      "scope": "placeholder",
+      "source_artifact": null,
+      "source_kind": "placeholder",
+      "update_frequency": "none",
+      "page_path": "/tools/sougou/mikaiketsu-ban-nichiji-sabun/",
+      "note": "準備中。載せるにはまずアーティファクトを作るところから。今回は対象外、一覧に 「準備中」 とだけ 書く。"
+    }
+  ]
+}
