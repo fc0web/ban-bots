@@ -43,6 +43,37 @@
         "warn": 0.037037037037037035
       }
     },
+    "gaku-no-hajimari": {
+      "after_filter": {
+        "high": 0.0,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "gaku-no-hajimari",
+      "baselines": {
+        "last": {
+          "after_filter": 0,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {}
+      },
+      "history_days": 0,
+      "records_delta": {
+        "high": 0.0,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 0,
+      "status_probs": {
+        "ng": 0.25,
+        "ok": 0.25,
+        "stale": 0.25,
+        "warn": 0.25
+      }
+    },
     "game-ban": {
       "after_filter": {
         "high": 2.0,
@@ -140,7 +171,7 @@
       "baselines": {
         "last": {
           "after_filter": 30,
-          "records_delta": 10,
+          "records_delta": 20,
           "status": "ok"
         },
         "med7": {
@@ -159,7 +190,7 @@
       },
       "history_days": 30,
       "records_delta": {
-        "high": 17.400000000000006,
+        "high": 20.1,
         "low": 10.0,
         "median": 10.0,
         "method": "empirical_80pct"
@@ -312,7 +343,7 @@
       "baselines": {
         "last": {
           "after_filter": 45,
-          "records_delta": 11,
+          "records_delta": 21,
           "status": "ok"
         },
         "med7": {
@@ -354,7 +385,7 @@
       "ban": "uranai",
       "baselines": {
         "last": {
-          "after_filter": 10,
+          "after_filter": 9,
           "records_delta": 1,
           "status": "ok"
         },
@@ -362,7 +393,7 @@
           "after_filter_median": 9.0,
           "after_filter_range": [
             8.0,
-            10.0
+            9.0
           ],
           "records_delta_median": 1.0,
           "records_delta_range": [
@@ -388,7 +419,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T10:18:06+09:00",
+  "generated_at": "2026-12-20T15:03:38+09:00",
   "history_window_days": 30,
   "quantile_level": 0.8,
   "status_classes": [

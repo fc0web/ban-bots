@@ -16,12 +16,12 @@
         "raw": 10
       }
     },
-    "new_today": 11,
-    "newly_added_this_run": 11,
+    "new_today": 21,
+    "newly_added_this_run": 10,
     "raw_fetched": 45,
     "seen_previously": 34
   },
-  "fetched_at": "2026-12-20T10:17:34+09:00",
+  "fetched_at": "2026-12-20T15:03:12+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -198,6 +198,127 @@
       "source": "openalex",
       "title": "Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdos Problem #282)",
       "url": "https://doi.org/10.5281/zenodo.25396432"
+    },
+    {
+      "authors": [
+        "Kim, Kwang S."
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "id": "25440699",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "quantum-labels-mlip: code and data for 'Chemically Accurate Potential-Energy Surfaces from Fewer Quantum Shots than a Single Accurate Energy'",
+      "url": "https://zenodo.org/records/25440699"
+    },
+    {
+      "authors": [
+        "Jae-Joon Lee"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "id": "25440575",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "leejjoon/tellurix: Fitted results, 2026-12-20",
+      "url": "https://zenodo.org/records/25440575"
+    },
+    {
+      "authors": [
+        "Arslan, Kerem Görkem"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25440262",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Tengrism in Turkey",
+      "url": "https://zenodo.org/records/25440262"
+    },
+    {
+      "authors": [
+        "Chen, Ruiting",
+        "Wang, Yutian"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "id": "25439997",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Code and derived data for: A sampling-frontier model of passive exoskeleton training in expert pianists and the experiments needed to test it",
+      "url": "https://zenodo.org/records/25439997"
+    },
+    {
+      "authors": [
+        "Zubaydova Nilufar Ne'matillayevna Samarqand davlat chet tillar instituti dotsenti"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "id": "25440165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODS OF LINGUISTIC ANALYSIS OF SENTENCES WITH LOCATIVE ELEMENTS",
+      "url": "https://zenodo.org/records/25440165"
+    },
+    {
+      "authors": [
+        "Dadaxanova Rano Aliyarovna"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-20",
+      "id": "25440035",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NEUTROPHIL EXTRACELLULAR TRAPS (NETs): THEIR ROLE IN ANTIMICROBIAL IMMUNE DEFENSE AND IMMUNOPATHOLOGICAL PROCESSES",
+      "url": "https://zenodo.org/records/25440035"
+    },
+    {
+      "authors": [
+        "Rajabov, Azamat Toirovich"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "id": "25440098",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "REMOTE MONITORING AND INTELLIGENT CONTROL SYSTEM FOR THE TECHNOLOGICAL PROCESSES OF A GAS-FIRED FURNACE",
+      "url": "https://zenodo.org/records/25440098"
+    },
+    {
+      "authors": [
+        "Carlo Ginzburg Italy Research Area: Microhistory, Historical Interpretation, Historical Methodology"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "id": "25440050",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE ROLE OF HISTORICAL DOCUMENTS AND DIGITAL ARCHIVES IN PRESERVING CULTURAL HERITAGE AND COLLECTIVE MEMORY",
+      "url": "https://zenodo.org/records/25440050"
+    },
+    {
+      "authors": [
+        "David Crystal United Kingdom Research Area: Linguistics, Sociolinguistics, Language and Society"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "id": "25439951",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "LANGUAGE, CULTURAL IDENTITY AND INTERCULTURAL COMMUNICATION IN THE CONTEXT OF GLOBALIZATION",
+      "url": "https://zenodo.org/records/25439951"
+    },
+    {
+      "authors": [
+        "Anaxon Shuxrat qizi Ismoilova"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25439854",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DETEKTORLAR NOTEKIS JOYLASHGANDA DETEKTORSIZ YO'L SEGMENTLARIDA TRAFIK TEZLIGINI BAHOLASH",
+      "url": "https://zenodo.org/records/25439854"
     }
   ],
   "source": "arxiv+zenodo+openalex"

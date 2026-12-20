@@ -1,11 +1,11 @@
 {
   "ban": "uranai",
   "fetch_stats": {
-    "after_filter": 10,
+    "after_filter": 9,
     "by_source": {
       "pubmed": {
-        "after_filter": 10,
-        "raw": 10
+        "after_filter": 9,
+        "raw": 9
       },
       "rss": {
         "after_filter": 0,
@@ -13,11 +13,11 @@
       }
     },
     "new_today": 1,
-    "newly_added_this_run": 1,
-    "raw_fetched": 30,
-    "seen_previously": 9
+    "newly_added_this_run": 0,
+    "raw_fetched": 29,
+    "seen_previously": 8
   },
-  "fetched_at": "2026-12-20T10:17:36+09:00",
+  "fetched_at": "2026-12-20T15:03:14+09:00",
   "params": {
     "pubmed": {
       "queries": [

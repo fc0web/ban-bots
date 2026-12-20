@@ -20,7 +20,7 @@
     },
     "kyoiku": {
       "after_filter": 30,
-      "new": 10,
+      "new": 20,
       "raw": 30
     },
     "manga-anime-ban": {
@@ -40,22 +40,22 @@
     },
     "senkou-kenkyuu-kanshi": {
       "after_filter": 45,
-      "new": 11,
+      "new": 21,
       "raw": 45
     },
     "uranai": {
-      "after_filter": 10,
+      "after_filter": 9,
       "new": 1,
-      "raw": 30
+      "raw": 29
     }
   },
-  "generated_at": "2026-12-20T10:18:06+09:00",
+  "generated_at": "2026-12-20T15:03:38+09:00",
   "ng": 0,
-  "ok": 8,
+  "ok": 9,
   "problems": [
     {
       "ban": "kokoku-ban",
-      "checked_at": "2026-12-20T10:17:22+09:00",
+      "checked_at": "2026-12-20T15:02:55+09:00",
       "freq": "daily",
       "reason": "after_filter=0 for 9 workdays",
       "status": "warn"
@@ -64,6 +64,6 @@
   "problems_truncated": 0,
   "ran_today": 9,
   "stale": 0,
-  "total": 12,
+  "total": 13,
   "warn": 1
 }

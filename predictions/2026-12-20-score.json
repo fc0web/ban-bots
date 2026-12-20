@@ -97,15 +97,15 @@
     "kyoiku": {
       "actual": {
         "after_filter": 30.0,
-        "records_delta": 10.0,
+        "records_delta": 20.0,
         "status": "ok"
       },
       "baseline_last": {
         "af_hit": 1,
         "af_miss": 0.0,
         "brier": 0.0,
-        "nd_hit": 1,
-        "nd_miss": 0.0
+        "nd_hit": 0,
+        "nd_miss": 10.0
       },
       "baseline_med7": {
         "af_hit": 1,
@@ -217,7 +217,7 @@
     "senkou-kenkyuu-kanshi": {
       "actual": {
         "after_filter": 45.0,
-        "records_delta": 11.0,
+        "records_delta": 21.0,
         "status": "ok"
       },
       "baseline_last": {
@@ -225,7 +225,7 @@
         "af_miss": 1.0,
         "brier": 0.0,
         "nd_hit": 0,
-        "nd_miss": 20.0
+        "nd_miss": 10.0
       },
       "baseline_med7": {
         "af_hit": 0,
@@ -246,27 +246,27 @@
     },
     "uranai": {
       "actual": {
-        "after_filter": 10.0,
+        "after_filter": 9.0,
         "records_delta": 1.0,
         "status": "ok"
       },
       "baseline_last": {
-        "af_hit": 0,
-        "af_miss": 1.0,
+        "af_hit": 1,
+        "af_miss": 0.0,
         "brier": 0.0,
         "nd_hit": 1,
         "nd_miss": 0.0
       },
       "baseline_med7": {
-        "af_hit": 0,
-        "af_miss": 1.0,
+        "af_hit": 1,
+        "af_miss": 0.0,
         "brier": 0.0,
         "nd_hit": 1,
         "nd_miss": 0.0
       },
       "forecaster": {
-        "af_hit": 0,
-        "af_miss": 1.0,
+        "af_hit": 1,
+        "af_miss": 0.0,
         "brier": 0.3017751479289941,
         "nd_hit": 1,
         "nd_miss": 0.0
@@ -276,6 +276,6 @@
     }
   },
   "quantile_level": 0.8,
-  "scored_at": "2026-12-20T10:18:06+09:00",
+  "scored_at": "2026-12-20T15:03:38+09:00",
   "scored_date": "2026-12-20"
 }

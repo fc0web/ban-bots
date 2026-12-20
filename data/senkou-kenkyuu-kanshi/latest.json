@@ -2,7 +2,7 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-20T10:17:34+09:00",
+  "generated_at": "2026-12-20T15:03:12+09:00",
   "records": [
     {
       "authors": [
@@ -161,6 +161,137 @@
       "source": "openalex",
       "title": "Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdos Problem #282)",
       "url": "https://doi.org/10.5281/zenodo.25396432"
+    },
+    {
+      "authors": [
+        "Kim, Kwang S."
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25440699",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "quantum-labels-mlip: code and data for 'Chemically Accurate Potential-Energy Surfaces from Fewer Quantum Shots than a Single Accurate Energy'",
+      "url": "https://zenodo.org/records/25440699"
+    },
+    {
+      "authors": [
+        "Jae-Joon Lee"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25440575",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "leejjoon/tellurix: Fitted results, 2026-12-20",
+      "url": "https://zenodo.org/records/25440575"
+    },
+    {
+      "authors": [
+        "Arslan, Kerem Görkem"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25440262",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Tengrism in Turkey",
+      "url": "https://zenodo.org/records/25440262"
+    },
+    {
+      "authors": [
+        "Chen, Ruiting",
+        "Wang, Yutian"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25439997",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Code and derived data for: A sampling-frontier model of passive exoskeleton training in expert pianists and the experiments needed to test it",
+      "url": "https://zenodo.org/records/25439997"
+    },
+    {
+      "authors": [
+        "Zubaydova Nilufar Ne'matillayevna Samarqand davlat chet tillar instituti dotsenti"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25440165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODS OF LINGUISTIC ANALYSIS OF SENTENCES WITH LOCATIVE ELEMENTS",
+      "url": "https://zenodo.org/records/25440165"
+    },
+    {
+      "authors": [
+        "Dadaxanova Rano Aliyarovna"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25440035",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NEUTROPHIL EXTRACELLULAR TRAPS (NETs): THEIR ROLE IN ANTIMICROBIAL IMMUNE DEFENSE AND IMMUNOPATHOLOGICAL PROCESSES",
+      "url": "https://zenodo.org/records/25440035"
+    },
+    {
+      "authors": [
+        "Rajabov, Azamat Toirovich"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "first_seen_date": "2026-12-20",
+      "id": "25440098",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "REMOTE MONITORING AND INTELLIGENT CONTROL SYSTEM FOR THE TECHNOLOGICAL PROCESSES OF A GAS-FIRED FURNACE",
+      "url": "https://zenodo.org/records/25440098"
+    },
+    {
+      "authors": [
+        "Carlo Ginzburg Italy Research Area: Microhistory, Historical Interpretation, Historical Methodology"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25440050",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE ROLE OF HISTORICAL DOCUMENTS AND DIGITAL ARCHIVES IN PRESERVING CULTURAL HERITAGE AND COLLECTIVE MEMORY",
+      "url": "https://zenodo.org/records/25440050"
+    },
+    {
+      "authors": [
+        "David Crystal United Kingdom Research Area: Linguistics, Sociolinguistics, Language and Society"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25439951",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "LANGUAGE, CULTURAL IDENTITY AND INTERCULTURAL COMMUNICATION IN THE CONTEXT OF GLOBALIZATION",
+      "url": "https://zenodo.org/records/25439951"
+    },
+    {
+      "authors": [
+        "Anaxon Shuxrat qizi Ismoilova"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-20",
+      "id": "25439854",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DETEKTORLAR NOTEKIS JOYLASHGANDA DETEKTORSIZ YO'L SEGMENTLARIDA TRAFIK TEZLIGINI BAHOLASH",
+      "url": "https://zenodo.org/records/25439854"
     },
     {
       "authors": [
@@ -614,160 +745,7 @@
       "source": "zenodo",
       "title": "The Replication Oracle: prospective silicon-sample forecasts of replication outcomes in psychology",
       "url": "https://zenodo.org/records/25401591"
-    },
-    {
-      "authors": [
-        "Chen, Lizhong"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401517",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Computational certificates and reproducibility package for Sparse maximum-period cellular automata with small directed diameter",
-      "url": "https://zenodo.org/records/25401517"
-    },
-    {
-      "authors": [
-        "Jingzhuo Yuan",
-        "Zhijie Yang",
-        "Zhiyao Shen",
-        "Rui Kun Gong",
-        "Lei Wang"
-      ],
-      "category": "Embedded Systems Design Techniques",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-19",
-      "id": "https://openalex.org/W7252675841",
-      "license": "",
-      "phrase": "minimum description length",
-      "source": "openalex",
-      "title": "CISelect: Custom Instruction Selection via Multi-level Cost Modeling Guided by Minimum Description Length",
-      "url": "https://doi.org/10.1007/978-3-032-46905-2_8"
-    },
-    {
-      "authors": [
-        "Lixi Ye"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-16T18:58:41Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27217v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27217v1",
-      "source": "arxiv",
-      "title": "Depth-Size Tradeoffs for the Walsh-Hadamard Transform",
-      "url": "https://arxiv.org/abs/2612.27217v1"
-    },
-    {
-      "authors": [
-        "Tomás Correia",
-        "Islam Faisal"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-16T18:52:48Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27195v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27195v1",
-      "source": "arxiv",
-      "title": "Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power Breaks Entanglement for All PPT Channels",
-      "url": "https://arxiv.org/abs/2612.27195v1"
-    },
-    {
-      "authors": [
-        "Ainesh Bakshi",
-        "Marios Rozos"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-16T18:47:58Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27178v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27178v1",
-      "source": "arxiv",
-      "title": "On the Power of Unentanglement with LOCC Measurements",
-      "url": "https://arxiv.org/abs/2612.27178v1"
-    },
-    {
-      "authors": [
-        "Robert Antwi",
-        "Omar Maraqa",
-        "Ahmed A. Al-Habob",
-        "Sylvester Aboagye",
-        "Octavia A. Dobre"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-16T18:29:59Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27137v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27137v1",
-      "source": "arxiv",
-      "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
-      "url": "https://arxiv.org/abs/2612.27137v1"
-    },
-    {
-      "authors": [
-        "Ahmad Khan"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-16T18:27:24Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27133v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27133v1",
-      "source": "arxiv",
-      "title": "The Capacity of a One-Bit MIMO Channel Almost Never Has an Exact Expression: Non-Analyticity in the Power",
-      "url": "https://arxiv.org/abs/2612.27133v1"
-    },
-    {
-      "authors": [
-        "Zekeriya Uykan"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-16T17:47:23Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27046v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27046v1",
-      "source": "arxiv",
-      "title": "DNN-MaPRIS: Surrogate-Symbol Phase Selection in a Single Forward Pass for Short Channel Coherence Times",
-      "url": "https://arxiv.org/abs/2612.27046v1"
-    },
-    {
-      "authors": [
-        "Jessica Bariffi",
-        "Tomer Cohen",
-        "Antonia Wachter-Zeh",
-        "Eitan Yaakobi"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-16T17:35:21Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27023v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27023v1",
-      "source": "arxiv",
-      "title": "Capacity and Reconstructibility of Coloring Channels",
-      "url": "https://arxiv.org/abs/2612.27023v1"
-    },
-    {
-      "authors": [
-        "Jialiang Tang",
-        "Xiaoming Sun"
-      ],
-      "category": "cs.DS",
-      "date": "2026-12-16T17:26:13Z",
-      "first_seen_date": "2026-12-18",
-      "id": "http://arxiv.org/abs/2612.27009v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.27009v1",
-      "source": "arxiv",
-      "title": "Saving Comparisons with Extra Keys: Refuting Frances Yao's Selection Conjecture",
-      "url": "https://arxiv.org/abs/2612.27009v1"
     }
   ],
-  "total_before_cap": 680
+  "total_before_cap": 660
 }

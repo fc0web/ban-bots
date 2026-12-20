@@ -12,12 +12,12 @@
         "raw": 10
       }
     },
-    "new_today": 10,
+    "new_today": 20,
     "newly_added_this_run": 10,
     "raw_fetched": 30,
     "seen_previously": 20
   },
-  "fetched_at": "2026-12-20T10:17:24+09:00",
+  "fetched_at": "2026-12-20T15:02:59+09:00",
   "params": {
     "arxiv": {
       "category": "math.HO",
@@ -166,6 +166,141 @@
       "source": "zenodo",
       "title": "Challenges and Opportunities of Blended Learning in Post-Pandemic Classrooms: A Mixed-Methods Study of Teachers' and Students' Experiences",
       "url": "https://zenodo.org/records/25433411"
+    },
+    {
+      "authors": [
+        "Sutarjo, Zahra Shalsabila, Aulia Naina Husna,  Indri Suryani, Nurul Jannah Lailatul Fitria"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "id": "25440581",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Management Information Systems Using a Multi-Method Approach in Student Associations as a Manifestation of Sustainability Practices in Higher Education",
+      "url": "https://zenodo.org/records/25440581"
+    },
+    {
+      "authors": [
+        "Danso, Benjamin Aboagye",
+        "Narh-Madey, Benjamin",
+        "Abu, Pearl",
+        "Osei-Wusu, Mavis",
+        "Ankamah-Yeboah, Theresa",
+        "Kyere, Wilson",
+        "Nelimor, Charles",
+        "Oteng-Frimpong, Richard"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "id": "25440587",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Analysis code and derived tables for: Subspecies structure guides genomic prediction and cross choice in an African groundnut breeding collection",
+      "url": "https://zenodo.org/records/25440587"
+    },
+    {
+      "authors": [
+        "S. B. Kipchakova Docent, Samarkand Institute of Economics and Service",
+        "Karimova Muxlisa Nematova Mushtariy Students, Samarkand Institute of Economics and Service"
+      ],
+      "category": "Publication",
+      "date": "2026-12-20",
+      "id": "25440310",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "MODERN APPROACHES TO FOREIGN LANGUAGE TEACHING FOR ENHANCING PROFESSIONAL COMPETENCIES",
+      "url": "https://zenodo.org/records/25440310"
+    },
+    {
+      "authors": [
+        "Jajang, Supriatna",
+        "Nani Nuranisah, Djamal",
+        "Agus Abdur, Rohman"
+      ],
+      "category": "Journal",
+      "date": "2026-12-20",
+      "id": "25440065",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INTEGRASI SOLUTION-FOCUSED BRIEF THERAPY DAN NILAI SYUKUR DALAM ISLAM UNTUK MENGEMBANGKAN HARAPAN SANTRI KRISIS MOTIVASI BELAJAR: KAJIAN LITERATUR INTEGRATIF-KRITIS",
+      "url": "https://zenodo.org/records/25440065"
+    },
+    {
+      "authors": [
+        "Mohammad Abdurrohman, Wahid"
+      ],
+      "category": "Journal article",
+      "date": "2025-08-31",
+      "id": "25439986",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Thought Construction of KH. Hasyim Asy'ari on Teacher Professionalism in the Book Adab Al-'Alim Wa Al- Muta'alim",
+      "url": "https://zenodo.org/records/25439986"
+    },
+    {
+      "authors": [
+        "Zaynidin Abduvaliyevich Karshiyev"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25439847",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KORPORATIV MA'LUMOTLAR TAHLILINI SIFAT, VAQT VA RESURS SARFI BO'YICHA BAHOLASH",
+      "url": "https://zenodo.org/records/25439847"
+    },
+    {
+      "authors": [
+        "A.A. Akhatov",
+        "F.M. Nazarov"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25439812",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ADAPTIVE CLASS WEIGHTING METHOD FOR CROP CLASSIFICATION BASED ON SOIL DATA UNDER CLASS IMBALANCE",
+      "url": "https://zenodo.org/records/25439812"
+    },
+    {
+      "authors": [
+        "Farrux Abdukaxarovich Muradov",
+        "Nigora Ulugbekovna Narzullayeva",
+        "Olimjon Ruzimurotovich Kucharov",
+        "Shuxrat Rashitovich Mirbabayev"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25439806",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "YO'L BO'YI HUDUDIDA AVTOTRANSPORT CHIQINDILARI TARQALISHINING MATEMATIK MODELI VA SONLI TAHLILI",
+      "url": "https://zenodo.org/records/25439806"
+    },
+    {
+      "authors": [
+        "Muhammadmullo Abdullajon o'g'li Asrayev",
+        "Sadoqat Jumavoy qizi Abdurazaqova"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-20",
+      "id": "25439787",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "FANLARNI OʻQITISHDA VIRTUAL REALLIK (VR) DASTURIY VOSITALARIDAN FOYDALANISH",
+      "url": "https://zenodo.org/records/25439787"
+    },
+    {
+      "authors": [
+        "Ramzida Xujabekova, Dilnura Qodirova, Saida Aliyeva"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-20",
+      "id": "25439353",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING CREATIVE QUALITIES IN FUTURE ENGLISH LANGUAGE TEACHERS: A REVIEW OF MODERN PEDAGOGICAL APPROACHES",
+      "url": "https://zenodo.org/records/25439353"
     }
   ],
   "source": "arxiv+zenodo"
