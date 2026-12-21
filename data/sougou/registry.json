@@ -155,7 +155,7 @@
       "scope": "summary",
       "source_artifact": "https://claude.ai/artifact/4dxLFEcr1oURWXVdVnm2zi",
       "source_kind": "artifact",
-      "update_frequency": "weekly",
+      "update_frequency": "daily",
       "page_path": "/tools/sougou/kogenetics-kiki-kensahyou/",
       "note": null
     },
@@ -166,7 +166,7 @@
       "scope": "summary",
       "source_artifact": "https://claude.ai/artifact/5y6WhGks865aHGLNxTqzTQ",
       "source_kind": "artifact",
-      "update_frequency": "weekly",
+      "update_frequency": "daily",
       "page_path": "/tools/sougou/icecube-kiki-kensahyou/",
       "note": null
     },
@@ -241,11 +241,11 @@
       "name_ja": "Rei スタック検査票",
       "kind": "検査票",
       "scope": "summary",
-      "source_artifact": null,
+      "source_artifact": "https://claude.ai/artifact/WsfMFZC2qfhv1gzDThGs2Z",
       "source_kind": "artifact",
-      "update_frequency": "weekly",
+      "update_frequency": "daily",
       "page_path": "/tools/sougou/rei-stack-kensahyou/",
-      "note": "PC の パス・ポート・内部 設定 は 載せ ない。元 artifact URL は 第2段 で 確定 予定。"
+      "note": "PC の パス・ポート・内部 設定 は 載せ ない。"
     },
     {
       "id": "mikaiketsu-ban-nichiji-sabun",
