@@ -2,8 +2,152 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-20T15:02:59+09:00",
+  "generated_at": "2026-12-21T10:28:56+09:00",
   "records": [
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467340",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Nine-Joint Counterexample to Whiteley's Conjecture 16.32",
+      "url": "https://zenodo.org/records/25467340"
+    },
+    {
+      "authors": [
+        "Nima, Molukzadeh"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467887",
+      "license": "cc-by-sa-4.0",
+      "source": "zenodo",
+      "title": "[? (?→|⇄?) ⇄] ΔC! ⇄ ΔM ⇄ ΔL — Vortex-Driven Emergence from a Super-Infinite Chaos Substrate at a Gödelian Boundary, through Matryoshka Filtering, de Moivre Snap-Ins, and Kakeya-Inspired Geometric Constraints",
+      "url": "https://zenodo.org/records/25467887"
+    },
+    {
+      "authors": [
+        "Aulia, Muhammad Rizky",
+        "Supriatna, Asep",
+        "Carnia, Ema",
+        "Sulaiman, Jumat"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467174",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code, data and cross-validation outputs for \"A diagnostic weighted spherical fuzzy soft set with CRITIC weights: Properties and application to erythemato-squamous diseases\"",
+      "url": "https://zenodo.org/records/25467174"
+    },
+    {
+      "authors": [
+        "Takahashi, Asaya",
+        "Yasutake, Daisuke",
+        "Yokoyama, Gaku",
+        "Kubota, Shigehiro",
+        "Ono, Shintaro",
+        "Nakai, Hiromi",
+        "Hidaka, Kota",
+        "Nomura, Koichi",
+        "Hirota, Tomoyoshi"
+      ],
+      "category": "Dataset",
+      "date": "2026-10-14",
+      "first_seen_date": "2026-12-21",
+      "id": "21485165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Dataset and R code for \"How does trade-off relationship between maximum light intensity and its duration affect maximum photosynthetic rate in cucumber?\"",
+      "url": "https://zenodo.org/records/21485165"
+    },
+    {
+      "authors": [
+        "Li, Hailong",
+        "Li, Ya"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25466942",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication archive for: Accurate bay-level walking times can improve train holding decisions",
+      "url": "https://zenodo.org/records/25466942"
+    },
+    {
+      "authors": [
+        "Matoug, Nuredeen",
+        "Alriteemi, Esam",
+        "Alsaeh, Najah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467162",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Transparent Baseline for Multi-Class Disease Classification From Static Vital Signs in a Synthetic Dataset",
+      "url": "https://zenodo.org/records/25467162"
+    },
+    {
+      "authors": [
+        "Tibedo, Charles"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467052",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Universal Prime-Gap Bound & Completeness to Infinity: Unifying Number Theory, Operator Algebra and Groupoid Transport through Zero Axiom Constructivism in Lean4",
+      "url": "https://zenodo.org/records/25467052"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467023",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Three Congruent Convex Surfaces with a Common Centre but No Common Point",
+      "url": "https://zenodo.org/records/25467023"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25466721",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Counterexample to Menzin's Conjecture for Simple Closed Bicycle Tracks",
+      "url": "https://zenodo.org/records/25466721"
+    },
+    {
+      "authors": [
+        "Yuan, Mingjing"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-21",
+      "id": "25466877",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Universal Self-Reference: An Axiomatic Metatheory",
+      "url": "https://zenodo.org/records/25466877"
+    },
     {
       "authors": [
         "Ozden, Daniel"
@@ -574,139 +718,7 @@
       "source": "zenodo",
       "title": "TEACHERS' SPECIAL EDUCATION COMPETENCE AND READINESS FOR INCLUSIVE EDUCATION AT PINAMUNGAJAN CENTRAL SCHOOL: BASIS FOR AN ENHANCED CAPACITY-BUILDING PROGRAM",
       "url": "https://zenodo.org/records/25364333"
-    },
-    {
-      "authors": [
-        "Walton, Devan"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25312693",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Beyond \"Spanish Available\": U.S. K-12 School Registration Parity Dataset (2026)",
-      "url": "https://zenodo.org/records/25312693"
-    },
-    {
-      "authors": [
-        "Pandikattu (Joseph), Kuruvilla"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25312627",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The MAGIS Model: More, Yet Different",
-      "url": "https://zenodo.org/records/25312627"
-    },
-    {
-      "authors": [
-        "Storm, Jeremy"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25312507",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Quantum Solve Theorem: Exact Bidirectional Reflection, Repair and Integration (Storm-Pantognostes / Storm SER)",
-      "url": "https://zenodo.org/records/25312507"
-    },
-    {
-      "authors": [
-        "Devarajan, Abhishek"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-16",
-      "first_seen_date": "2026-12-17",
-      "id": "25309222",
-      "license": "cc-by-nc-4.0",
-      "source": "zenodo",
-      "title": "Engine forecasts and analysis outputs for \"Personalized Real-Time Blood Glucose Prediction via Hedging-Based Machine Learning\"",
-      "url": "https://zenodo.org/records/25309222"
-    },
-    {
-      "authors": [
-        "Skrynnik, Sergey"
-      ],
-      "category": "Publication",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25312026",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Spiral of Levels: Circle, Unit and Square",
-      "url": "https://zenodo.org/records/25312026"
-    },
-    {
-      "authors": [
-        "Silva Guzzon, André"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25311999",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Unification by Decomposition: The Dualverse — From Quantum Factualization and Physical Memory to Hierarchical Individuality and Spacetime",
-      "url": "https://zenodo.org/records/25311999"
-    },
-    {
-      "authors": [
-        "Araujo Barbosa, Vânia Regina",
-        "Araujo Barbosa, Cristiano",
-        "de Mendonça Lima, Tácio"
-      ],
-      "category": "Software",
-      "date": "2026-05",
-      "first_seen_date": "2026-12-17",
-      "id": "25311848",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Pharmetrics: Clinical Pharmacy Decision Support System [Pharmetrics - Sistema de apoio à decisão em farmácia clínica]",
-      "url": "https://zenodo.org/records/25311848"
-    },
-    {
-      "authors": [
-        "Walton, Devan"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25311865",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Education Faculty Archive: U.S. Recruitment Notices, 1879–2026",
-      "url": "https://zenodo.org/records/25311865"
-    },
-    {
-      "authors": [
-        "STORM, JEREMY"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25311790",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A Special Theory of Space, Time, and Reality",
-      "url": "https://zenodo.org/records/25311790"
-    },
-    {
-      "authors": [
-        "Park, Hyeongbin"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-17",
-      "first_seen_date": "2026-12-17",
-      "id": "25310873",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The reconstruction number of finite multisets in the Euclidean and hyperbolic planes",
-      "url": "https://zenodo.org/records/25310873"
     }
   ],
-  "total_before_cap": 349
+  "total_before_cap": 359
 }

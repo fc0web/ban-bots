@@ -1,0 +1,413 @@
+{
+  "ban": "gaku-no-hajimari",
+  "cap": 50,
+  "count": 27,
+  "generated_at": "2026-12-21T10:28:49+09:00",
+  "records": [
+    {
+      "authors": [
+        "Andrea Oldofredi",
+        "Antonio Vassallo"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-16T14:55:13Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.27305v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.27305v1",
+      "source": "arxiv",
+      "title": "Too Many Perspectives, Not World Enough: A Metaphysical Appraisal of Relational Quantum Mechanics",
+      "url": "https://arxiv.org/abs/2612.27305v1"
+    },
+    {
+      "authors": [
+        "Oliver Passon"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-16T10:34:59Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.26314v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.26314v1",
+      "source": "arxiv",
+      "title": "Magnetostatics: A Surprisingly Simple Failure of Determinism",
+      "url": "https://arxiv.org/abs/2612.26314v1"
+    },
+    {
+      "authors": [
+        "Matěj Krátký",
+        "James Read"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-15T22:49:20Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.25590v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.25590v1",
+      "source": "arxiv",
+      "title": "Functional Freedom as the Sequence of Cartan Characters",
+      "url": "https://arxiv.org/abs/2612.25590v1"
+    },
+    {
+      "authors": [
+        "Mengting Sun",
+        "Changjian Xie"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-15T07:47:37Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.23947v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.23947v1",
+      "source": "arxiv",
+      "title": "Linking Professional Development to Classroom Practices: A SEM Analysis of Teachers' Beliefs and Professional Learning Communities as Parallel Mediators",
+      "url": "https://arxiv.org/abs/2612.23947v1"
+    },
+    {
+      "authors": [
+        "Ripunjay Dwivedi"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-14T18:22:47Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.24790v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.24790v1",
+      "source": "arxiv",
+      "title": "Microscopic Explication for gauge-theoretic formulations of Thermodynamics",
+      "url": "https://arxiv.org/abs/2612.24790v1"
+    },
+    {
+      "authors": [
+        "Richard Dawid",
+        "Roukaya Dekhil"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-14T09:40:18Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.21843v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.21843v1",
+      "source": "arxiv",
+      "title": "Epistemic Risk and Realism About String Theory",
+      "url": "https://arxiv.org/abs/2612.21843v1"
+    },
+    {
+      "authors": [
+        "Mark van Atten"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-13T16:30:42Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.20938v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20938v1",
+      "source": "arxiv",
+      "title": "Second order,second act: Brouwer's articulations of reflexive mathematics",
+      "url": "https://arxiv.org/abs/2612.20938v1"
+    },
+    {
+      "authors": [
+        "Jeremy Shears"
+      ],
+      "category": "astro-ph.SR",
+      "date": "2026-12-13T15:14:49Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.20860v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20860v1",
+      "source": "arxiv",
+      "title": "Nova Puppis 1942: Gordon Ellis's Remarkable Observation from North Wales",
+      "url": "https://arxiv.org/abs/2612.20860v1"
+    },
+    {
+      "authors": [
+        "J. Gao"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-13T06:02:39Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.20454v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20454v1",
+      "source": "arxiv",
+      "title": "On Physics, Technologies, and Experimental Facilities: A Personal Account of Global High-Energy Physics",
+      "url": "https://arxiv.org/abs/2612.20454v1"
+    },
+    {
+      "authors": [
+        "Stefan Harmeling"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-13T02:17:05Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.20362v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20362v1",
+      "source": "arxiv",
+      "title": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+      "url": "https://arxiv.org/abs/2612.20362v1"
+    },
+    {
+      "authors": [
+        "Jason Polak"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T23:21:46Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.20301v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.20301v1",
+      "source": "arxiv",
+      "title": "The Deterioration of Mathematics by Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.20301v1"
+    },
+    {
+      "authors": [
+        "Anatoly Eydelzon"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T02:32:35Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.19572v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19572v1",
+      "source": "arxiv",
+      "title": "A Sharp Refinement and an Exact Symmetric Identity for an Inequality on the Sides of a Triangle",
+      "url": "https://arxiv.org/abs/2612.19572v1"
+    },
+    {
+      "authors": [
+        "Volkan Yildiz"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T01:01:51Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.19528v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19528v1",
+      "source": "arxiv",
+      "title": "The Alienation of Mathematics",
+      "url": "https://arxiv.org/abs/2612.19528v1"
+    },
+    {
+      "authors": [
+        "Shubho Banerjee"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T19:14:05Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.19285v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19285v1",
+      "source": "arxiv",
+      "title": "Sa and Pa: The Only Exact Symmetry of the 22 Shrutis in Hindustani Music",
+      "url": "https://arxiv.org/abs/2612.19285v1"
+    },
+    {
+      "authors": [
+        "Oleg N. Kirillov"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T18:39:04Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.18982v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18982v2",
+      "source": "arxiv",
+      "title": "Why $\\sqrt{2}$ has no Ford circle",
+      "url": "https://arxiv.org/abs/2612.18982v2"
+    },
+    {
+      "authors": [
+        "Chlo{é} Brismontier"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T10:17:35Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.18272v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.18272v1",
+      "source": "arxiv",
+      "title": "Implicit Mechanisms in Mathematics Assessment: A Gendered Didactic Analysis through an approach of mathematical affect",
+      "url": "https://arxiv.org/abs/2612.18272v1"
+    },
+    {
+      "authors": [
+        "Changjian Xie"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-11T02:45:38Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.17890v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17890v1",
+      "source": "arxiv",
+      "title": "The Fast-Fooding of Mathematics Education",
+      "url": "https://arxiv.org/abs/2612.17890v1"
+    },
+    {
+      "authors": [
+        "Michael Beeson"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-10T17:44:19Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.17518v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.17518v1",
+      "source": "arxiv",
+      "title": "Euclid's Circles: The Case of the Missing Axioms",
+      "url": "https://arxiv.org/abs/2612.17518v1"
+    },
+    {
+      "authors": [
+        "Alexey Burov"
+      ],
+      "category": "physics.acc-ph",
+      "date": "2026-12-10T00:06:35Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.15923v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.15923v1",
+      "source": "arxiv",
+      "title": "A Farewell to Beams",
+      "url": "https://arxiv.org/abs/2612.15923v1"
+    },
+    {
+      "authors": [
+        "Carlo Gasbarri"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-09T14:32:49Z",
+      "first_seen_date": "2026-12-21",
+      "id": "http://arxiv.org/abs/2612.15070v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.15070v1",
+      "source": "arxiv",
+      "title": "The risk of an AI religion in mathematics",
+      "url": "https://arxiv.org/abs/2612.15070v1"
+    },
+    {
+      "authors": [
+        "Lopatin AV"
+      ],
+      "category": "Doklady biological sciences : proceedings of the Academy of Sciences of the USSR, Biological sciences sections",
+      "date": "2026 Dec",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43187855",
+      "license": "",
+      "mark": "未測",
+      "query": "paleopathology",
+      "source": "pubmed",
+      "title": "Dental Pathologies in an Early Pleistocene Horseshoe Bat (Rhinolophidae, Chiroptera) from Crimea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187855/"
+    },
+    {
+      "authors": [
+        "Bahmad HF",
+        "Ghssein G",
+        "Bahmad M",
+        "Elajami TK",
+        "Forghani I",
+        "Tuda C",
+        "Ruiz-Cordero R"
+      ],
+      "category": "Pathogens (Basel, Switzerland)",
+      "date": "2026 Dec 7",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43183290",
+      "license": "",
+      "mark": "未測",
+      "query": "paleopathology",
+      "source": "pubmed",
+      "title": "Correction: Bahmad et al. Paleopathology Meets Public Health: Deep-Time Syndemics and the Ecology of Emerging Infections. Pathogens 2026, 15, 543.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183290/"
+    },
+    {
+      "authors": [
+        "Maipas S",
+        "Kavantzas N",
+        "Kousoulis P"
+      ],
+      "category": "Environmental health insights",
+      "date": "2026",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43168960",
+      "license": "",
+      "mark": "未測",
+      "query": "paleopathology",
+      "source": "pubmed",
+      "title": "Environmental Factors Potentially Associated With Dental Disease in Ancient Egypt: A Mini-Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168960/"
+    },
+    {
+      "authors": [
+        "Casna M",
+        "López-Costas O"
+      ],
+      "category": "International journal of paleopathology",
+      "date": "2026 Dec 8",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43153950",
+      "license": "",
+      "mark": "未測",
+      "query": "paleopathology",
+      "source": "pubmed",
+      "title": "Bony lobules in the frontal sinus: A brief assessment of their diagnostic value in paleopathology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153950/"
+    },
+    {
+      "authors": [
+        "Wang JH",
+        "Zhou J",
+        "Zhou CC"
+      ],
+      "category": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+      "date": "2026 Dec 3",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43127880",
+      "license": "",
+      "mark": "未測",
+      "query": "paleopathology",
+      "source": "pubmed",
+      "title": "[Bioarchaeological research on human teeth].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127880/"
+    },
+    {
+      "authors": [
+        "Huang J",
+        "Chovatiya R"
+      ],
+      "category": "Dermatology and therapy",
+      "date": "2026 Dec 11",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43171060",
+      "license": "",
+      "mark": "未測",
+      "query": "history of medicine ancient manuscript",
+      "source": "pubmed",
+      "title": "The Historical and Cultural Burden of Vitiligo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171060/"
+    },
+    {
+      "authors": [
+        "Marinozzi S",
+        "Di Santo C",
+        "Ricci F",
+        "Sanese G"
+      ],
+      "category": "Aesthetic plastic surgery",
+      "date": "2026 Dec 7",
+      "first_seen_date": "2026-12-21",
+      "id": "pubmed:43149723",
+      "license": "",
+      "mark": "未測",
+      "query": "history of medicine ancient manuscript",
+      "source": "pubmed",
+      "title": "Mumia and the Body as a Self-Healing Entity: the Origins of Western Regenerative Medicine and Surgery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149723/"
+    }
+  ],
+  "total_before_cap": 27
+}

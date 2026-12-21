@@ -2,8 +2,53 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-20T15:03:03+09:00",
+  "generated_at": "2026-12-21T10:29:01+09:00",
   "records": [
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-21T09:20:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "first_seen_date": "2026-12-21",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78207.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第142回社会保障審議会介護保険部会の資料について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78207.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-21T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "first_seen_date": "2026-12-21",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-daijinkanboukaikeika-kikangyoumu.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（期間業務職員（大臣官房会計課）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-daijinkanboukaikeika-kikangyoumu.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-21T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2026-12-21",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html"
+    },
     {
       "authors": [
         "消費者庁"
@@ -708,52 +753,7 @@
       "source": "rss",
       "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
       "url": "https://www.soumu.go.jp/menu_news/s-news/02ryutsu02_04000623.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-12-18T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-12-18",
-      "id": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "2025年基準 消費者物価指数 全国 2026年(令和8年)11月分",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-12-17T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-12-18",
-      "id": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00995.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "令和8年度地方財政審議会（12月4日）議事要旨",
-      "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00995.html"
-    },
-    {
-      "authors": [
-        "総務省"
-      ],
-      "category": "",
-      "date": "2026-12-17T05:00:00+09:00",
-      "feed": "https://www.soumu.go.jp/news.rdf",
-      "first_seen_date": "2026-12-18",
-      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kanbo03_04000129.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "大臣官房総務課管理室 非常勤職員採用情報",
-      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kanbo03_04000129.html"
     }
   ],
-  "total_before_cap": 469
+  "total_before_cap": 472
 }

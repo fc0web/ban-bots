@@ -2,8 +2,191 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-20T15:03:12+09:00",
+  "generated_at": "2026-12-21T10:29:07+09:00",
   "records": [
+    {
+      "authors": [
+        "Teixeira, Yohana Iensen",
+        "Barcellos, Marília de Araújo"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467921",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Apontamentos sobre práticas editoriais e inteligência artificial na publicação de computer love",
+      "url": "https://zenodo.org/records/25467921"
+    },
+    {
+      "authors": [
+        "Nima, Molukzadeh"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467887",
+      "license": "cc-by-sa-4.0",
+      "source": "zenodo",
+      "title": "[? (?→|⇄?) ⇄] ΔC! ⇄ ΔM ⇄ ΔL — Vortex-Driven Emergence from a Super-Infinite Chaos Substrate at a Gödelian Boundary, through Matryoshka Filtering, de Moivre Snap-Ins, and Kakeya-Inspired Geometric Constraints",
+      "url": "https://zenodo.org/records/25467887"
+    },
+    {
+      "authors": [
+        "Takahashi, Asaya",
+        "Yasutake, Daisuke",
+        "Yokoyama, Gaku",
+        "Kubota, Shigehiro",
+        "Ono, Shintaro",
+        "Nakai, Hiromi",
+        "Hidaka, Kota",
+        "Nomura, Koichi",
+        "Hirota, Tomoyoshi"
+      ],
+      "category": "Dataset",
+      "date": "2026-10-14",
+      "first_seen_date": "2026-12-21",
+      "id": "21485165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Dataset and R code for \"How does trade-off relationship between maximum light intensity and its duration affect maximum photosynthetic rate in cucumber?\"",
+      "url": "https://zenodo.org/records/21485165"
+    },
+    {
+      "authors": [
+        "Ma, RuYi",
+        "Zhang, Yu",
+        "Yan, Lei",
+        "Manas, Mondal",
+        "Guo, Xiang",
+        "Gan, Haoli",
+        "Wang, Dongzhou",
+        "Zhuo, Weiwei",
+        "Noam, Prywes",
+        "Xiao, Fangzhou",
+        "Gao, Yiqin",
+        "Zheng, Jia"
+      ],
+      "category": "Publication",
+      "date": "2026-12",
+      "first_seen_date": "2026-12-21",
+      "id": "21698135",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Temperature-resolved in vivo kinetic landscapes enable AI-guided tailoring of enzyme performance",
+      "url": "https://zenodo.org/records/21698135"
+    },
+    {
+      "authors": [
+        "Junayed, Abdullah Al",
+        "Muzahid, Labib Ibn"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-21",
+      "id": "25467676",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Stress-Weighted Telemetry and Stress-Cycle Severity in Flexible Servo Axes: A Reproducible Computational Study",
+      "url": "https://zenodo.org/records/25467676"
+    },
+    {
+      "authors": [
+        "Kadlec, Robert"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467586",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Phase-Locked Along-Scan Astrometry in Gaia DR4: A 492-System Compact Hierarchical Triple Catalog, Selected-Sample Three-Dimensional Mutual-Inclination Distribution, Elevated Inner Eccentricities in Misaligned Systems, and Eleven Retrograde Candidates",
+      "url": "https://zenodo.org/records/25467586"
+    },
+    {
+      "authors": [
+        "Junayed, Abdullah Al",
+        "Muzahid, Labib Ibn"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-21",
+      "id": "25467630",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Uncertainty-aware space–ground sensor fusion for tracking maneuvering hypersonic targets: A reproducible simulation benchmark",
+      "url": "https://zenodo.org/records/25467630"
+    },
+    {
+      "authors": [
+        "Filippo Vicentini",
+        "Giuseppe Carleo",
+        "Damian Hofmann",
+        "Kenny Choo",
+        "Clemens Giuliani",
+        "chrisrothUT",
+        "Vladimir Vargas-Calderón",
+        "Dian Wu",
+        "Evert van Nieuwenburg",
+        "Attila Szabó",
+        "Sheng-Hsuan Lin",
+        "Giacomo Torlai",
+        "Jannes Nys",
+        "Nikita Astrakhantsev",
+        "tvieijra",
+        "Fabien Alet",
+        "Stavros Efthymiou",
+        "Gabriel Pescia",
+        "Chen Ao",
+        "Adrien-Kahn",
+        "Linda Mauron",
+        "emilyjd",
+        "Alessandro Sinibaldi",
+        "Marjan Macek",
+        "Zakari Denis",
+        "Luca Gravina",
+        "James E T Smith",
+        "Viktor Gal",
+        "Enrico Rinaldi"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467642",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "netket/netket: NetKet 3.24",
+      "url": "https://zenodo.org/records/25467642"
+    },
+    {
+      "authors": [
+        "Li, Ming",
+        "Verduzco Zavala, Jorge Armando",
+        "Wang, Xiaohong"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467611",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Mings-group/Leveraging-Heterogeneous-Estuarine-Monitoring-Networks-for-salinity-Prediction: Version 1.0.0 Initial Publication Release",
+      "url": "https://zenodo.org/records/25467611"
+    },
+    {
+      "authors": [
+        "Eldadi, Omer",
+        "Loeb, Abraham"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "first_seen_date": "2026-12-21",
+      "id": "25467219",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Search code for \"A Search of Rubin Observatory Data for Ultrafast Rotators That Violate the Loeb Barrier\"",
+      "url": "https://zenodo.org/records/25467219"
+    },
     {
       "authors": [
         "Bionomia"
@@ -589,163 +772,7 @@
       "source": "arxiv",
       "title": "The second and third moment subset sums over finite fields with applications to coding theory",
       "url": "https://arxiv.org/abs/2612.28788v1"
-    },
-    {
-      "authors": [
-        "Jesse Sigal",
-        "Danel Ahman",
-        "Pooya Farshim",
-        "Dylan Kerr",
-        "Markulf Kohlweiss",
-        "Sam Lindley",
-        "Sabine Oechsner"
-      ],
-      "category": "cs.PL",
-      "date": "2026-12-17T14:29:54Z",
-      "first_seen_date": "2026-12-19",
-      "id": "http://arxiv.org/abs/2612.28785v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.28785v1",
-      "source": "arxiv",
-      "title": "UCFX: Effects and Handlers for Universal Composability",
-      "url": "https://arxiv.org/abs/2612.28785v1"
-    },
-    {
-      "authors": [
-        "Luo, Yali",
-        "Yao, Yao",
-        "Peng, Tianyi",
-        "Xue, Lingbo",
-        "Cao, Linxi",
-        "Gao, Xiaoyu"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-11",
-      "first_seen_date": "2026-12-19",
-      "id": "25081103",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Simulation Data Used in the Paper \"How Urban Representation Modulates Convection-Permitting Meiyu Simulations over the Lower Yangtze River Basin\"",
-      "url": "https://zenodo.org/records/25081103"
-    },
-    {
-      "authors": [
-        "McElroy, Aiden"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25402146",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A Second Key the Domain Cannot Give You: A Verified, Implementable, DNS-Independent Server Credential",
-      "url": "https://zenodo.org/records/25402146"
-    },
-    {
-      "authors": [
-        "Observatorio de Cambio Global de Sierra Nevada"
-      ],
-      "category": "Software",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25402091",
-      "license": "gpl-3.0-or-later",
-      "source": "zenodo",
-      "title": "MonitorEO",
-      "url": "https://zenodo.org/records/25402091"
-    },
-    {
-      "authors": [
-        "Zaman, Tanjeel Ahmed Bin",
-        "Haque, Tabassum",
-        "Gupta, Himadri Sen",
-        "Harati, Mojtaba",
-        "Hossain, Niamat Ullah Ibne",
-        "van de Lindt, John W."
-      ],
-      "category": "Model",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-19",
-      "id": "25401938",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Replication materials for: A predict-then-select framework for flood mitigation program configurations using estimated household-choice probabilities",
-      "url": "https://zenodo.org/records/25401938"
-    },
-    {
-      "authors": [
-        "König, Matthias"
-      ],
-      "category": "Software",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401963",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "sbmlsim: SBML simulation made easy",
-      "url": "https://zenodo.org/records/25401963"
-    },
-    {
-      "authors": [
-        "Li, Yangcheng"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401862",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Optimal Memory Bounds for Heralded Quantum Gate Programming",
-      "url": "https://zenodo.org/records/25401862"
-    },
-    {
-      "authors": [
-        "Lee, Seungmo",
-        "Agarwal, Vivek",
-        "O'Brien, William",
-        "Eskin, Eleazar"
-      ],
-      "category": "Software",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401812",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "TDKC: Target Distilled K-mer Classifier",
-      "url": "https://zenodo.org/records/25401812"
-    },
-    {
-      "authors": [
-        "Ramirez, Paul",
-        "Knosp, Brian",
-        "Mitchell, Andrew",
-        "Crawford, Steven",
-        "Seng, Bobby",
-        "Horton, Kevin L. R.",
-        "Radulescu, Costin"
-      ],
-      "category": "Video/Audio",
-      "date": "2026-12-08",
-      "first_seen_date": "2026-12-19",
-      "id": "24982380",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "MSW2026 Welcome and Keynotes - Video & Transcripts",
-      "url": "https://zenodo.org/records/24982380"
-    },
-    {
-      "authors": [
-        "PATEL, KEYUR SHAILESHKUMAR"
-      ],
-      "category": "Software",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401591",
-      "license": "apgl-v3",
-      "source": "zenodo",
-      "title": "The Replication Oracle: prospective silicon-sample forecasts of replication outcomes in psychology",
-      "url": "https://zenodo.org/records/25401591"
     }
   ],
-  "total_before_cap": 660
+  "total_before_cap": 670
 }

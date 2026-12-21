@@ -1,0 +1,168 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-21T10:28:56+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "id": "25467340",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Nine-Joint Counterexample to Whiteley's Conjecture 16.32",
+      "url": "https://zenodo.org/records/25467340"
+    },
+    {
+      "authors": [
+        "Nima, Molukzadeh"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "id": "25467887",
+      "license": "cc-by-sa-4.0",
+      "source": "zenodo",
+      "title": "[? (?→|⇄?) ⇄] ΔC! ⇄ ΔM ⇄ ΔL — Vortex-Driven Emergence from a Super-Infinite Chaos Substrate at a Gödelian Boundary, through Matryoshka Filtering, de Moivre Snap-Ins, and Kakeya-Inspired Geometric Constraints",
+      "url": "https://zenodo.org/records/25467887"
+    },
+    {
+      "authors": [
+        "Aulia, Muhammad Rizky",
+        "Supriatna, Asep",
+        "Carnia, Ema",
+        "Sulaiman, Jumat"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "id": "25467174",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code, data and cross-validation outputs for \"A diagnostic weighted spherical fuzzy soft set with CRITIC weights: Properties and application to erythemato-squamous diseases\"",
+      "url": "https://zenodo.org/records/25467174"
+    },
+    {
+      "authors": [
+        "Takahashi, Asaya",
+        "Yasutake, Daisuke",
+        "Yokoyama, Gaku",
+        "Kubota, Shigehiro",
+        "Ono, Shintaro",
+        "Nakai, Hiromi",
+        "Hidaka, Kota",
+        "Nomura, Koichi",
+        "Hirota, Tomoyoshi"
+      ],
+      "category": "Dataset",
+      "date": "2026-10-14",
+      "id": "21485165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Dataset and R code for \"How does trade-off relationship between maximum light intensity and its duration affect maximum photosynthetic rate in cucumber?\"",
+      "url": "https://zenodo.org/records/21485165"
+    },
+    {
+      "authors": [
+        "Li, Hailong",
+        "Li, Ya"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-21",
+      "id": "25466942",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication archive for: Accurate bay-level walking times can improve train holding decisions",
+      "url": "https://zenodo.org/records/25466942"
+    },
+    {
+      "authors": [
+        "Matoug, Nuredeen",
+        "Alriteemi, Esam",
+        "Alsaeh, Najah"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-21",
+      "id": "25467162",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Transparent Baseline for Multi-Class Disease Classification From Static Vital Signs in a Synthetic Dataset",
+      "url": "https://zenodo.org/records/25467162"
+    },
+    {
+      "authors": [
+        "Tibedo, Charles"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "id": "25467052",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Universal Prime-Gap Bound & Completeness to Infinity: Unifying Number Theory, Operator Algebra and Groupoid Transport through Zero Axiom Constructivism in Lean4",
+      "url": "https://zenodo.org/records/25467052"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "id": "25467023",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Three Congruent Convex Surfaces with a Common Centre but No Common Point",
+      "url": "https://zenodo.org/records/25467023"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "id": "25466721",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Counterexample to Menzin's Conjecture for Simple Closed Bicycle Tracks",
+      "url": "https://zenodo.org/records/25466721"
+    },
+    {
+      "authors": [
+        "Yuan, Mingjing"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25466877",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Universal Self-Reference: An Axiomatic Metatheory",
+      "url": "https://zenodo.org/records/25466877"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

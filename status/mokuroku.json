@@ -6,7 +6,12 @@
     "fx-ban": {
       "after_filter": 4,
       "new": 0,
-      "raw": 92
+      "raw": 90
+    },
+    "gaku-no-hajimari": {
+      "after_filter": 27,
+      "new": 27,
+      "raw": 27
     },
     "game-ban": {
       "after_filter": 2,
@@ -16,11 +21,11 @@
     "kokoku-ban": {
       "after_filter": 0,
       "new": 0,
-      "raw": 207
+      "raw": 199
     },
     "kyoiku": {
       "after_filter": 30,
-      "new": 20,
+      "new": 10,
       "raw": 30
     },
     "manga-anime-ban": {
@@ -29,9 +34,9 @@
       "raw": 25
     },
     "news-ban": {
-      "after_filter": 207,
-      "new": 0,
-      "raw": 207
+      "after_filter": 199,
+      "new": 3,
+      "raw": 199
     },
     "puzzle-ban": {
       "after_filter": 4,
@@ -40,7 +45,7 @@
     },
     "senkou-kenkyuu-kanshi": {
       "after_filter": 45,
-      "new": 21,
+      "new": 10,
       "raw": 45
     },
     "uranai": {
@@ -49,20 +54,20 @@
       "raw": 29
     }
   },
-  "generated_at": "2026-12-20T15:03:38+09:00",
+  "generated_at": "2026-12-21T10:29:22+09:00",
   "ng": 0,
   "ok": 9,
   "problems": [
     {
       "ban": "kokoku-ban",
-      "checked_at": "2026-12-20T15:02:55+09:00",
+      "checked_at": "2026-12-21T10:28:54+09:00",
       "freq": "daily",
-      "reason": "after_filter=0 for 9 workdays",
+      "reason": "after_filter=0 for 10 workdays",
       "status": "warn"
     }
   ],
   "problems_truncated": 0,
-  "ran_today": 9,
+  "ran_today": 10,
   "stale": 0,
   "total": 13,
   "warn": 1

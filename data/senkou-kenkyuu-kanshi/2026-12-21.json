@@ -1,0 +1,230 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 45,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 15,
+        "raw": 15
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 45,
+    "seen_previously": 35
+  },
+  "fetched_at": "2026-12-21T10:29:07+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Teixeira, Yohana Iensen",
+        "Barcellos, Marília de Araújo"
+      ],
+      "category": "Conference paper",
+      "date": "2026-12-21",
+      "id": "25467921",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Apontamentos sobre práticas editoriais e inteligência artificial na publicação de computer love",
+      "url": "https://zenodo.org/records/25467921"
+    },
+    {
+      "authors": [
+        "Nima, Molukzadeh"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "id": "25467887",
+      "license": "cc-by-sa-4.0",
+      "source": "zenodo",
+      "title": "[? (?→|⇄?) ⇄] ΔC! ⇄ ΔM ⇄ ΔL — Vortex-Driven Emergence from a Super-Infinite Chaos Substrate at a Gödelian Boundary, through Matryoshka Filtering, de Moivre Snap-Ins, and Kakeya-Inspired Geometric Constraints",
+      "url": "https://zenodo.org/records/25467887"
+    },
+    {
+      "authors": [
+        "Takahashi, Asaya",
+        "Yasutake, Daisuke",
+        "Yokoyama, Gaku",
+        "Kubota, Shigehiro",
+        "Ono, Shintaro",
+        "Nakai, Hiromi",
+        "Hidaka, Kota",
+        "Nomura, Koichi",
+        "Hirota, Tomoyoshi"
+      ],
+      "category": "Dataset",
+      "date": "2026-10-14",
+      "id": "21485165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Dataset and R code for \"How does trade-off relationship between maximum light intensity and its duration affect maximum photosynthetic rate in cucumber?\"",
+      "url": "https://zenodo.org/records/21485165"
+    },
+    {
+      "authors": [
+        "Ma, RuYi",
+        "Zhang, Yu",
+        "Yan, Lei",
+        "Manas, Mondal",
+        "Guo, Xiang",
+        "Gan, Haoli",
+        "Wang, Dongzhou",
+        "Zhuo, Weiwei",
+        "Noam, Prywes",
+        "Xiao, Fangzhou",
+        "Gao, Yiqin",
+        "Zheng, Jia"
+      ],
+      "category": "Publication",
+      "date": "2026-12",
+      "id": "21698135",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Temperature-resolved in vivo kinetic landscapes enable AI-guided tailoring of enzyme performance",
+      "url": "https://zenodo.org/records/21698135"
+    },
+    {
+      "authors": [
+        "Junayed, Abdullah Al",
+        "Muzahid, Labib Ibn"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25467676",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Stress-Weighted Telemetry and Stress-Cycle Severity in Flexible Servo Axes: A Reproducible Computational Study",
+      "url": "https://zenodo.org/records/25467676"
+    },
+    {
+      "authors": [
+        "Kadlec, Robert"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-21",
+      "id": "25467586",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Phase-Locked Along-Scan Astrometry in Gaia DR4: A 492-System Compact Hierarchical Triple Catalog, Selected-Sample Three-Dimensional Mutual-Inclination Distribution, Elevated Inner Eccentricities in Misaligned Systems, and Eleven Retrograde Candidates",
+      "url": "https://zenodo.org/records/25467586"
+    },
+    {
+      "authors": [
+        "Junayed, Abdullah Al",
+        "Muzahid, Labib Ibn"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-20",
+      "id": "25467630",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Uncertainty-aware space–ground sensor fusion for tracking maneuvering hypersonic targets: A reproducible simulation benchmark",
+      "url": "https://zenodo.org/records/25467630"
+    },
+    {
+      "authors": [
+        "Filippo Vicentini",
+        "Giuseppe Carleo",
+        "Damian Hofmann",
+        "Kenny Choo",
+        "Clemens Giuliani",
+        "chrisrothUT",
+        "Vladimir Vargas-Calderón",
+        "Dian Wu",
+        "Evert van Nieuwenburg",
+        "Attila Szabó",
+        "Sheng-Hsuan Lin",
+        "Giacomo Torlai",
+        "Jannes Nys",
+        "Nikita Astrakhantsev",
+        "tvieijra",
+        "Fabien Alet",
+        "Stavros Efthymiou",
+        "Gabriel Pescia",
+        "Chen Ao",
+        "Adrien-Kahn",
+        "Linda Mauron",
+        "emilyjd",
+        "Alessandro Sinibaldi",
+        "Marjan Macek",
+        "Zakari Denis",
+        "Luca Gravina",
+        "James E T Smith",
+        "Viktor Gal",
+        "Enrico Rinaldi"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "id": "25467642",
+      "license": "apache2.0",
+      "source": "zenodo",
+      "title": "netket/netket: NetKet 3.24",
+      "url": "https://zenodo.org/records/25467642"
+    },
+    {
+      "authors": [
+        "Li, Ming",
+        "Verduzco Zavala, Jorge Armando",
+        "Wang, Xiaohong"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "id": "25467611",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Mings-group/Leveraging-Heterogeneous-Estuarine-Monitoring-Networks-for-salinity-Prediction: Version 1.0.0 Initial Publication Release",
+      "url": "https://zenodo.org/records/25467611"
+    },
+    {
+      "authors": [
+        "Eldadi, Omer",
+        "Loeb, Abraham"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "id": "25467219",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Search code for \"A Search of Rubin Observatory Data for Ultrafast Rotators That Violate the Loeb Barrier\"",
+      "url": "https://zenodo.org/records/25467219"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

@@ -17,7 +17,7 @@
     "raw_fetched": 29,
     "seen_previously": 8
   },
-  "fetched_at": "2026-11-21T12:21:37+09:00",
+  "fetched_at": "2026-12-21T10:29:10+09:00",
   "params": {
     "pubmed": {
       "queries": [
@@ -49,22 +49,24 @@
         "霊視"
       ],
       "limit_per_feed": 10
-    }
+    },
+    "sparse": true
   },
   "records": [
     {
       "authors": [
-        "Alharbi NS"
+        "Oyinlola O",
+        "Elugbadebo O"
       ],
-      "category": "Patient education and counseling",
-      "date": "2026 Nov 17",
-      "id": "pubmed:43056917",
+      "category": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026 Dec",
+      "id": "pubmed:43215648",
       "license": "",
       "mark": "未測",
       "query": "divination",
       "source": "pubmed",
-      "title": "Medical decision-making preferences and religious decision support across morbidity, mortality, and quality-of-life scenarios: The role of Salat al-Istikharah.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43056917/"
+      "title": "Abstract Supplement: Public Health.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215648/"
     }
   ],
   "source": "pubmed+rss"
