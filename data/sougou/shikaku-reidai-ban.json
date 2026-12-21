@@ -1,14 +1,214 @@
 {
-  "id": "shikaku-reidai-ban",
-  "name_ja": "資格の例題盤",
-  "kind": "盤",
-  "scope": "full",
-  "source_artifact": "https://claude.ai/artifact/RFVCdi8YXYwCXYzEzqwqub",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
+ "id": "shikaku-reidai-ban",
+ "name_ja": "資格の例題盤",
+ "kind": "盤",
+ "scope": "full",
+ "source_artifact": "https://claude.ai/artifact/RFVCdi8YXYwCXYzEzqwqub",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "記録あり",
+  "count": 8,
+  "last_updated": "2026-11-16",
+  "note": "資格 8 件の台帳。例題は日付からコードで作るため、問題本体は含まれない。"
+ },
+ "data": {
+  "LEDGER": [
+   {
+    "id": "ip",
+    "name": {
+     "ja": "ITパスポート試験",
+     "en": "IT Passport Exam"
+    },
+    "org": {
+     "ja": "情報処理推進機構（IPA）",
+     "en": "IPA"
+    },
+    "field": "it",
+    "exam": "calc",
+    "policy": "ok",
+    "pnote": {
+     "ja": "公表している過去問は、法令に特別の定めがある場合を除き許諾・使用料不要（留意点あり）",
+     "en": "Published past papers usable without permission or fee, except where law provides otherwise (notes apply)"
+    },
+    "checked": "2026-11-16",
+    "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html",
+    "lawdate": null
+   },
+   {
+    "id": "fe",
+    "name": {
+     "ja": "基本情報技術者試験",
+     "en": "Fundamental IT Engineer Exam"
+    },
+    "org": {
+     "ja": "情報処理推進機構（IPA）",
+     "en": "IPA"
+    },
+    "field": "it",
+    "exam": "calc",
+    "policy": "ok",
+    "pnote": {
+     "ja": "同上。ただし令和2〜4年度の問題は非公開",
+     "en": "Same as above; FY2020–2022 papers are not published"
+    },
+    "checked": "2026-11-16",
+    "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html",
+    "lawdate": null
+   },
+   {
+    "id": "boki",
+    "name": {
+     "ja": "日商簿記検定",
+     "en": "Nissho Bookkeeping Test"
+    },
+    "org": {
+     "ja": "日本商工会議所",
+     "en": "Japan Chamber of Commerce and Industry"
+    },
+    "field": "boki",
+    "exam": "calc",
+    "policy": "un",
+    "pnote": {
+     "ja": "未確認",
+     "en": "Unconfirmed"
+    },
+    "checked": null,
+    "url": "",
+    "lawdate": null
+   },
+   {
+    "id": "denko2",
+    "name": {
+     "ja": "第二種電気工事士",
+     "en": "Class 2 Electrician"
+    },
+    "org": {
+     "ja": "電気技術者試験センター",
+     "en": "ECEE"
+    },
+    "field": "denki",
+    "exam": "calc",
+    "policy": "un",
+    "pnote": {
+     "ja": "未確認（法令科目あり）",
+     "en": "Unconfirmed (includes law topics)"
+    },
+    "checked": null,
+    "url": "",
+    "lawdate": "要記入"
+   },
+   {
+    "id": "suken",
+    "name": {
+     "ja": "実用数学技能検定",
+     "en": "Suken (Math Proficiency)"
+    },
+    "org": {
+     "ja": "日本数学検定協会",
+     "en": "Mathematics Certification Institute of Japan"
+    },
+    "field": "math",
+    "exam": "calc",
+    "policy": "un",
+    "pnote": {
+     "ja": "未確認（例題は毎日の盤の数学と共有予定）",
+     "en": "Unconfirmed (problems shared with Daily Board)"
+    },
+    "checked": null,
+    "url": "",
+    "lawdate": null
+   },
+   {
+    "id": "kikenbutsu",
+    "name": {
+     "ja": "危険物取扱者",
+     "en": "Hazardous Materials Handler"
+    },
+    "org": {
+     "ja": "消防試験研究センター",
+     "en": "Fire Defense Research Center"
+    },
+    "field": "law",
+    "exam": "law",
+    "policy": "un",
+    "pnote": {
+     "ja": "未確認",
+     "en": "Unconfirmed"
+    },
+    "checked": null,
+    "url": "",
+    "lawdate": "要記入"
+   },
+   {
+    "id": "takken",
+    "name": {
+     "ja": "宅地建物取引士",
+     "en": "Real Estate Transaction Specialist"
+    },
+    "org": {
+     "ja": "不動産適正取引推進機構",
+     "en": "RETIO"
+    },
+    "field": "law",
+    "exam": "law",
+    "policy": "un",
+    "pnote": {
+     "ja": "未確認",
+     "en": "Unconfirmed"
+    },
+    "checked": null,
+    "url": "",
+    "lawdate": "要記入"
+   },
+   {
+    "id": "eiken",
+    "name": {
+     "ja": "実用英語技能検定（英検）",
+     "en": "Eiken"
+    },
+    "org": {
+     "ja": "日本英語検定協会",
+     "en": "Eiken Foundation of Japan"
+    },
+    "field": "lang",
+    "exam": "know",
+    "policy": "un",
+    "pnote": {
+     "ja": "未確認",
+     "en": "Unconfirmed"
+    },
+    "checked": null,
+    "url": "",
+    "lawdate": null
+   }
+  ],
+  "EXAM": {
+   "calc": {
+    "ja": "計算で例題（今あり）",
+    "en": "Calc problems (now)"
+   },
+   "law": {
+    "ja": "法令盤の後",
+    "en": "After Law Board"
+   },
+   "know": {
+    "ja": "用語盤の後",
+    "en": "After Terms Board"
+   }
+  },
+  "FIELD": {
+   "it": {
+    "ja": "情報処理",
+    "en": "IT"
+   },
+   "boki": {
+    "ja": "簿記",
+    "en": "Bookkeeping"
+   },
+   "denki": {
+    "ja": "電気",
+    "en": "Electrical"
+   }
   }
+ }
 }

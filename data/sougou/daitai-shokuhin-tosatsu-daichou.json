@@ -1,14 +1,414 @@
 {
-  "id": "daitai-shokuhin-tosatsu-daichou",
-  "name_ja": "代替食品と屠殺の台帳",
-  "kind": "台帳",
-  "scope": "full",
-  "source_artifact": "https://claude.ai/artifact/SuAPQAPXeKn9ouiBwj6up8",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
+ "id": "daitai-shokuhin-tosatsu-daichou",
+ "name_ja": "代替食品と屠殺の台帳",
+ "kind": "台帳",
+ "scope": "full",
+ "source_artifact": "https://claude.ai/artifact/SuAPQAPXeKn9ouiBwj6up8",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "記録あり",
+  "count": 18,
+  "last_updated": "2026-11-12",
+  "note": "記録 18 件・主張 6 件の台帳。2026-11-12 版を一度だけ書き出したもの。"
+ },
+ "data": {
+  "SRC": {
+   "faun": {
+    "n": "Faunalytics「Global Animal Slaughter Statistics & Charts」（FAOデータの集計）",
+    "u": "https://faunalytics.org/?p=76719",
+    "k": "公的統計の集計"
+   },
+   "alic": {
+    "n": "農畜産業振興機構『畜産の情報』2025年7月号（令和6年度食肉流通統計・令和6年食鳥流通統計）",
+    "u": "https://alic.go.jp/joho-c/joho05_003804.html",
+    "k": "公的統計"
+   },
+   "gfi": {
+    "n": "GFI「U.S. retail market data」（SPINSデータ）",
+    "u": "https://gfi.org/marketresearch/",
+    "k": "業界データ"
+   },
+   "agf": {
+    "n": "AgFunderNews「Plant-based meat by numbers」（GFI・SPINS・Euromonitorの数字を引用）",
+    "u": "https://agfundernews.com/plant-based-meat-by-numbers-grim-reading-for-the-us-retail-market-brighter-spots-in-foodservice-and-globally",
+    "k": "業界データ"
+   },
+   "klaura": {
+    "n": "Klaura ほか 2023「Animal lives embodied in food loss and waste」Sustainable Production and Consumption 43",
+    "u": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3677279/view",
+    "k": "査読研究"
+   },
+   "chick": {
+    "n": "EA Forum「Nearly 8 billion male chicks culled per year」（Faunalyticsの報告の紹介）",
+    "u": "https://forum.effectivealtruism.org/posts/r36kWhhLLJzj6ChwA/nearly-8-billion-male-chicks-culled-per-year-a-transparent",
+    "k": "推計（方法公開）"
+   },
+   "gfiyr": {
+    "n": "GFI「2025 Year in Review」",
+    "u": "https://gfi.org/resource/year-in-review-2025/",
+    "k": "推進団体の試算"
+   },
+   "imarc1": {
+    "n": "IMARC「Japan Meat Substitutes Market」",
+    "u": "https://www.imarcgroup.com/japan-meat-substitutes-market",
+    "k": "市場調査会社"
+   },
+   "imarc2": {
+    "n": "IMARC「Japan Plant-Based Meat Market」",
+    "u": "https://imarcgroup.com/japan-plant-based-meat-market",
+    "k": "市場調査会社"
+   },
+   "iaa": {
+    "n": "Innovate Animal Ag「In-Ovo Sexing」",
+    "u": "https://innovateanimalag.org/research",
+    "k": "業界団体の集計"
+   },
+   "zhao": {
+    "n": "Zhao ほか 2022, Applied Economic Perspectives and Policy（紹介記事）",
+    "u": "https://newfoodmagazine.com/?p=163820",
+    "k": "査読研究"
+   },
+   "tonsor": {
+    "n": "Tonsor & Bina 2023「Assessing Cross-Price Effects of Meat Alternatives」",
+    "u": "https://ag.purdue.edu/cfdas/wp-content/uploads/2023/06/CA1378_061523_Price-Impact-of-Meat-Alternatives-on-Meat-Demand_USDAApproved_logo-added-2.pdf",
+    "k": "研究報告"
+   },
+   "caputo": {
+    "n": "Breakthrough Journal（Caputo・Lusk・Blaustein-Rejto の研究の紹介）",
+    "u": "https://www.breakthroughjournal.org/p/giving-the-lie-to-the-great-meat",
+    "k": "研究の紹介"
+   },
+   "ea": {
+    "n": "EA Forum「Good inventions, not good intentions」",
+    "u": "https://forum.effectivealtruism.org/posts/gF8DHvXDqhnjgFzmc/good-inventions-not-good-intentions-a-deeper-dive",
+    "k": "事例研究"
+   },
+   "rspca": {
+    "n": "RSPCA Knowledgebase「What happens with male chicks in the egg industry?」",
+    "u": "https://kb.rspca.org.au/knowledge-base/what-happens-with-male-chicks-in-the-egg-industry/",
+    "k": "動物福祉団体"
+   }
+  },
+  "RECORDS": [
+   {
+    "id": "m1",
+    "col": "m",
+    "lens": [
+     "count"
+    ],
+    "label": "世界 陸上動物の屠殺数（2024年）",
+    "value": "約879億頭",
+    "note": "前年比 約1.85%増。魚は含まない。",
+    "src": "faun"
+   },
+   {
+    "id": "m2",
+    "col": "m",
+    "lens": [
+     "count",
+     "life"
+    ],
+    "label": "日本 成牛のと畜頭数（令和6年度）",
+    "value": "1,107,970 頭",
+    "note": "和牛・交雑牛・乳牛の合計。",
+    "src": "alic"
+   },
+   {
+    "id": "m3",
+    "col": "m",
+    "lens": [
+     "count",
+     "life"
+    ],
+    "label": "日本 豚のと畜頭数（令和6年度）",
+    "value": "16,153,083 頭",
+    "note": "",
+    "src": "alic"
+   },
+   {
+    "id": "m4",
+    "col": "m",
+    "lens": [
+     "count",
+     "life"
+    ],
+    "label": "日本 食鳥処理羽数（令和6年・速報）",
+    "value": "828,052,000 羽",
+    "note": "肉用若鶏 7億4913万羽、廃鶏 7775万1000羽、その他肉用鶏 117万1000羽。",
+    "src": "alic"
+   },
+   {
+    "id": "m5",
+    "col": "m",
+    "lens": [
+     "life"
+    ],
+    "label": "米国 植物性の肉・魚介の小売売上（2024年）",
+    "value": "約12億ドル",
+    "note": "前年比 7%減、数量は 11%減。",
+    "src": "agf"
+   },
+   {
+    "id": "m6",
+    "col": "m",
+    "lens": [
+     "life"
+    ],
+    "label": "米国 植物性の肉の金額シェア（2024年）",
+    "value": "包装肉の1.7%",
+    "note": "肉の売り場全体では約0.8%。",
+    "src": "agf"
+   },
+   {
+    "id": "m7",
+    "col": "m",
+    "lens": [
+     "life"
+    ],
+    "label": "米国 植物性の肉・魚介を買った世帯（2024年）",
+    "value": "96%",
+    "note": "そのうち動物の肉も買った世帯の割合。",
+    "src": "gfi"
+   },
+   {
+    "id": "m8",
+    "col": "m",
+    "lens": [
+     "life"
+    ],
+    "label": "世界 植物性の肉・魚介の小売売上（2024年）",
+    "value": "約61億ドル",
+    "note": "前年比 4%増（Euromonitorの数字をGFIが引用）。",
+    "src": "agf"
+   },
+   {
+    "id": "e1",
+    "col": "e",
+    "lens": [
+     "count",
+     "pain",
+     "env"
+    ],
+    "label": "食べられずに捨てられる肉の頭数（年）",
+    "value": "約180億頭",
+    "note": "骨なしの可食肉 5,240万トン、生産量の約6分の1。供給網の各段階の廃棄率から換算したモデル推定。",
+    "src": "klaura"
+   },
+   {
+    "id": "e2",
+    "col": "e",
+    "lens": [
+     "count",
+     "pain"
+    ],
+    "label": "雄ひよこの殺処分（2024年）",
+    "value": "約78.3億羽",
+    "note": "FAOSTATの産卵鶏データ（176か国）から、産卵鶏群の約91%を雄の殺処分数とみなす仮定で推計。幅は示されていない。広く引用される「70億」は2015年頃から導出の根拠が不明なまま流通。",
+    "src": "chick"
+   },
+   {
+    "id": "e3",
+    "col": "e",
+    "lens": [
+     "count",
+     "pain"
+    ],
+    "label": "代替タンパクのシェア10%で免れる陸上動物（年）",
+    "value": "約100〜140億頭",
+    "note": "推進団体による将来の試算。置き換わりが実際に起きるかは「置き換わりの確認」欄を参照。",
+    "src": "gfiyr"
+   },
+   {
+    "id": "e4",
+    "col": "e",
+    "lens": [
+     "life"
+    ],
+    "label": "日本の代替肉市場（2024年）",
+    "value": "4.3億ドル ／ 9.8億ドル",
+    "note": "同じ調査会社の二つの報告で約2.3倍の差。「meat substitutes」と「plant-based meat」で定義が違う。",
+    "src": "imarc1",
+    "src2": "imarc2",
+    "diff": true
+   },
+   {
+    "id": "e5",
+    "col": "e",
+    "lens": [
+     "count",
+     "pain"
+    ],
+    "label": "EU 卵内雌雄判別で孵化した採卵鶏（2025年4月）",
+    "value": "約28%",
+    "note": "3.93億羽のうち約1.1億羽。業界団体の独自集計。",
+    "src": "iaa"
+   },
+   {
+    "id": "d1",
+    "col": "d",
+    "lens": [
+     "count",
+     "life"
+    ],
+    "flag": "no",
+    "label": "米国の小売スキャナーデータ（2017〜2020年）",
+    "value": "牛・豚とは補完関係",
+    "note": "植物性の肉は生鮮肉支出の0.1%。牛肉・豚肉と一緒に買われる傾向で、置き換わりは鶏・七面鳥・魚に限られた。",
+    "src": "zhao"
+   },
+   {
+    "id": "d2",
+    "col": "d",
+    "lens": [
+     "count",
+     "life"
+    ],
+    "flag": "small",
+    "label": "代替肉の価格と肉の需要（2022年データ）",
+    "value": "0.03〜0.13%",
+    "note": "代替肉の価格が1%変わったときの牛・豚・鶏の需要の変化。ごく小さい。",
+    "src": "tonsor"
+   },
+   {
+    "id": "d3",
+    "col": "d",
+    "lens": [
+     "count"
+    ],
+    "flag": "small",
+    "label": "外食の植物性牛肉を5%値下げした場合（試算）",
+    "value": "牛の頭数 0.06%減",
+    "note": "選択実験と市場モデルによる試算。",
+    "src": "caputo"
+   },
+   {
+    "id": "d4",
+    "col": "d",
+    "lens": [
+     "count"
+    ],
+    "flag": "no",
+    "label": "過去の事例：インスリン",
+    "value": "屠殺は減らず",
+    "note": "豚の膵臓は屠殺の副産物だったため、ヒトインスリンが普及しても屠殺はほぼ変わらなかった。原料の置き換え＝命が救われる、とは限らない。",
+    "src": "ea"
+   },
+   {
+    "id": "d5",
+    "col": "d",
+    "lens": [
+     "count",
+     "pain"
+    ],
+    "flag": "ok",
+    "label": "卵内雌雄判別",
+    "value": "直接の置き換わり",
+    "note": "雄の卵を孵化させないため、雄ひよこの殺処分そのものがなくなる。ただし判別の時期が遅いと、胚が苦痛を感じうる段階に入るという指摘がある。",
+    "src": "rspca"
+   }
+  ],
+  "CLAIMS": [
+   {
+    "t": "代替肉の普及で、屠殺は減っている",
+    "v": "un",
+    "vt": "未確認",
+    "body": "世界の屠殺数は2024年も増えています。米国では植物性の肉の売上が減っていて、小売データの研究でも牛・豚との置き換わりは確認されていません。「減っている」と言える実測はまだありません。",
+    "refs": [
+     "m1",
+     "m5",
+     "m6",
+     "d1",
+     "d2"
+    ]
+   },
+   {
+    "t": "生産された肉の約6分の1は、食べられずに捨てられている",
+    "v": "model",
+    "vt": "推定で裏付け（モデル依存）",
+    "body": "査読研究の推定と一致します。ただし数えた値ではなく、廃棄率から換算した値です。",
+    "refs": [
+     "e1"
+    ]
+   },
+   {
+    "t": "雄ひよこは毎年70億羽殺されている",
+    "v": "ng",
+    "vt": "古い数字・根拠不明",
+    "body": "「70億」は2015年頃から導出が示されないまま使われている数字です。方法を公開した2024年の推計は約78.3億羽で、むしろ多いです（幅は未提示）。",
+    "refs": [
+     "e2"
+    ]
+   },
+   {
+    "t": "代替タンパクがシェア10%になれば、年100億頭以上が救われる",
+    "v": "un",
+    "vt": "未確認（将来の試算）",
+    "body": "推進団体による試算です。売れた代替品の分だけ屠殺が減るかどうかは、現時点の置き換わり研究では確かめられていません。研究ではむしろ補完関係やごく小さい効果が出ています。",
+    "refs": [
+     "e3",
+     "d1",
+     "d2",
+     "d3",
+     "d4"
+    ]
+   },
+   {
+    "t": "卵内雌雄判別で、雄ひよこの殺処分は減らせる",
+    "v": "ok",
+    "vt": "裏付けあり",
+    "body": "仕組みとして直接の置き換わりで、EUでは採卵鶏の約28%がこの方法で孵化しています。判別の時期による胚の苦痛の問題は残ります。",
+    "refs": [
+     "e5",
+     "d5"
+    ]
+   },
+   {
+    "t": "日本の代替肉市場は約10億ドルある",
+    "v": "ng",
+    "vt": "定義によって食い違う",
+    "body": "同じ調査会社の報告でも、4.3億ドルと9.8億ドルの二つの数字があります。「代替肉」に何を含めるかで2倍以上変わるため、数字だけを引用するのは危険です。",
+    "refs": [
+     "e4"
+    ]
+   }
+  ],
+  "LENSES": [
+   {
+    "k": "count",
+    "n": "頭数"
+   },
+   {
+    "k": "pain",
+    "n": "苦痛"
+   },
+   {
+    "k": "env",
+    "n": "環境"
+   },
+   {
+    "k": "life",
+    "n": "栄養・生計・文化"
+   }
+  ],
+  "FLAG": {
+   "ok": [
+    "f-ok",
+    "直接"
+   ],
+   "small": [
+    "f-small",
+    "ごく小"
+   ],
+   "no": [
+    "f-no",
+    "確認されず"
+   ]
+  },
+  "VCLS": {
+   "ok": "v-ok",
+   "model": "v-model",
+   "un": "v-un",
+   "ng": "v-ng"
   }
+ }
 }

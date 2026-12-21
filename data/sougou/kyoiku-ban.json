@@ -1,14 +1,579 @@
 {
-  "id": "kyoiku-ban",
-  "name_ja": "教育盤",
-  "kind": "盤",
-  "scope": "full",
-  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
+ "id": "kyoiku-ban",
+ "name_ja": "教育盤",
+ "kind": "盤",
+ "scope": "full",
+ "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "記録あり",
+  "count": 30,
+  "last_updated": "2026-12-21",
+  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-21。"
+ },
+ "data": {
+  "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2511.11445",
+    "title": "AI as a component in the action research tradition of learning-by-doing",
+    "authors": "Ian Benson, Alexei Semenov",
+    "date": "2025-11-14",
+    "cat": "cs.CY; cs.PL; math.HO",
+    "note": "14 pages, 2 figures",
+    "para": {
+     "ja": "手を動かしながら学ぶ授業を改善していく実践研究の流れの中に、AI をどう位置づけるかを考えた論文。",
+     "en": "A paper on where AI fits within the action-research tradition of learning mathematics by doing."
+    },
+    "ex": null,
+    "use": {
+     "ja": "生徒に小さなプログラムで数のきまりを確かめさせ、AI に頼る場面と自分で手を動かす場面を分けて振り返らせる。",
+     "en": "Have students check a number pattern with a small program, then reflect on which steps they gave to AI and which they did by hand."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18410609",
+    "title": "Enhancing Conceptual Learning in Mathematics through Interactive Digital Simulations: Evidence from Middle-School Classrooms",
+    "authors": "Srinivasan, V. D.",
+    "date": "2025-12-31",
+    "cat": "Journal article",
+    "note": "CC BY-SA 4.0",
+    "para": {
+     "ja": "中学校の数学で、画面上で動かせるシミュレーションが概念の理解を深めるかを調べた記事。",
+     "en": "An article examining whether interactive on-screen simulations deepen conceptual understanding in middle-school math."
+    },
+    "ex": null,
+    "use": {
+     "ja": "同じ単元をシミュレーションありとなしの二つの組で学ばせ、理由を説明する問題で理解の違いを比べる。",
+     "en": "Teach one unit to two groups, with and without a simulation, and compare understanding using explain-why questions."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18069304",
+    "title": "The Effect of the GeoGebra-Assisted APOS Model on Students' Numeracy Skills Regarding the Pythagorean Theorem",
+    "authors": "Torang Siregar",
+    "date": "2025-12-27",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "三平方の定理の学習で、GeoGebra を使った段階的な理解の枠組み（APOS）が生徒の数的な力にどう効くかを調べた記事。",
+     "en": "An article on how a GeoGebra-supported, stage-based (APOS) approach affects students' numeracy when learning the Pythagorean theorem."
+    },
+    "ex": null,
+    "use": {
+     "ja": "GeoGebra で直角三角形の辺を動かし、各辺の上の正方形の面積の関係を生徒自身に見つけさせてから式にまとめる。",
+     "en": "Let students drag the sides of a right triangle in GeoGebra, discover the relation between the squares' areas, then write it as a formula."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18254678",
+    "title": "Enhancing Mathematics Learning Outcomes Through Multiplication Board Media Among Elementary School Students",
+    "authors": "Torang Siregar",
+    "date": "2026-01-15",
+    "cat": "Presentation",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "小学3年生の算数で、かけ算の盤（ボード）という教具を使って学習の成果を上げようとした授業実践の発表。",
+     "en": "A presentation on a classroom practice that used a multiplication board as a teaching aid to raise third-graders' math results."
+    },
+    "ex": null,
+    "use": {
+     "ja": "九九の単元で、マス目の盤に答えを並べさせ、同じ答えが現れる場所の規則を生徒に見つけさせる。",
+     "en": "In a times-table unit, have pupils fill a grid board with products and find patterns in where equal answers appear."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.40682",
+    "title": "A Geometric View of Some Apportionment Paradoxes, Revisited",
+    "authors": "David McCune",
+    "date": "2026-10-27",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "議席の配分で起こる直感に反する現象（配分のパラドックス）を、図形として見直して説明する解説。",
+     "en": "An expository look, through geometry, at counterintuitive effects that arise when seats are apportioned."
+    },
+    "ex": null,
+    "use": {
+     "ja": "クラスの人数に応じて係の人数を割り振る計算を複数の方式で行わせ、総数を変えると結果が逆転する場合を探させる。",
+     "en": "Have students allocate class roles by group size with several rounding methods and look for cases where changing the total flips the outcome."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2601.12908",
+    "title": "Gender and assessment in mathematics: a comparative study of managing assessment episodes",
+    "authors": "Chloé Brismontier",
+    "date": "2026-01-19",
+    "cat": "math.HO",
+    "note": "in French language",
+    "para": {
+     "ja": "学校に入ってすぐの時期から見られる算数の男女差を、評価の場面の進め方を比べることで考えた研究（フランス語）。",
+     "en": "A study, in French, comparing how assessment moments are run, to look at gender gaps in early school mathematics."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、小テストの出し方・声のかけ方を録画や記録で振り返り、子どもによって対応が変わっていないかを確かめる。",
+     "en": "In teacher training, review recordings or notes of how quizzes are given and feedback is spoken, checking whether treatment differs between children."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2504.04313",
+    "title": "The Math Teaching Atlas: Trails, Anchors, and Compass in Action",
+    "authors": "Ivan Z. Feng",
+    "date": "2025-04-06",
+    "cat": "math.HO",
+    "note": "31 pages, 6 figures; v3 revised 2026-04-01",
+    "para": {
+     "ja": "数学の説明を、根拠つきの一歩・一歩のつながり・同じ結論への複数の道筋として地図のように組み立てる枠組みの提案。",
+     "en": "A proposed framework that lays out mathematical explanations like a map: justified single steps, chains of steps, and several routes to one result."
+    },
+    "ex": null,
+    "use": {
+     "ja": "一つの定理について、班ごとに別の証明の道筋を一歩ずつ根拠つきで書かせ、道筋どうしを並べて比べる。",
+     "en": "For one theorem, have each group write a different proof route step by step with reasons, then set the routes side by side."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.34546",
+    "title": "Experimental Mathematics: Discovering The Half-Derivative from First Principles",
+    "authors": "Hung Viet Chu, Steven J. Miller, Joshua M. Siktar",
+    "date": "2026-10-25",
+    "cat": "math.HO",
+    "note": "21 pages, 0 figures",
+    "para": {
+     "ja": "「半分だけ微分する」とはどういうことかを、基本の考えから実験的に探っていく話",
+     "en": "Exploring, step by step from basic ideas, what it could mean to take half of a derivative"
+    },
+    "ex": null,
+    "use": {
+     "ja": "微分を2回に分けられるかを生徒に予想させ、規則を自分で組み立てさせる探究の授業",
+     "en": "An inquiry lesson where students guess whether differentiation can be split in two and build the rule themselves"
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "24053530",
+    "title": "Innovative Technologies in Mathematics Education: Exploring Opportunities, Challenges, and Strategies for Effective Implementation.",
+    "authors": "Toktomamat kyzy, B",
+    "date": "2026-10-15",
+    "cat": "Journal",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の授業に新しい技術を取り入れるときの機会・課題・進め方を整理した記事",
+     "en": "An article sorting out the chances, problems and ways forward when bringing new technology into math lessons"
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、自分の授業に入れたい道具とつまずきそうな点を書き出す題材",
+     "en": "Material for teacher training: list the tools you want in your lessons and where they may go wrong"
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "19376017",
+    "title": "IMPROVING THE QUALITY OF MATHEMATICS EDUCATION FOR PRIMARY SCHOOL STUDENTS THROUGH INTERACTIVE AND DIDACTIC TEACHING METHODS",
+    "authors": "Yunusova Madina Lutfullaevna",
+    "date": "2026-04-01",
+    "cat": "Dataset",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "小学生の算数の質を、対話型・教授型の教え方で高める方法を論じたもの",
+     "en": "On raising the quality of primary school math through interactive and didactic teaching"
+    },
+    "ex": null,
+    "use": {
+     "ja": "同じ単元を対話型と説明型の二通りで計画し、違いを比べる授業づくりの練習",
+     "en": "Practice planning one unit two ways, interactive and lecture-style, and comparing them"
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2512.21045",
+    "title": "Synthetic Fluency and Epistemic Offloading in Undergraduate Mathematics in the Age of AI",
+    "authors": "Siyuan Wang, Qing Xia, Qiong Ye",
+    "date": "2025-12-24",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "生成 AI が広まった大学の数学で、学生が考える作業を AI に預けてしまうことと、すらすら書けて見えることの関係を扱った論文。",
+     "en": "A paper on how undergraduates in the AI era may hand off mathematical thinking to AI while appearing fluent."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学の数学の授業で、AI に解かせた答案と自分で書いた答案を並べ、どこまで自分で説明できるかを口頭で確かめ合う時間を設ける。",
+     "en": "In an undergraduate math class, compare an AI-written solution with a student's own and check aloud how much each student can explain."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2512.09952",
+    "title": "Developing a Learner-Centered Teaching Routine",
+    "authors": "Hyeeun Jang",
+    "date": "2025-12-09",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "大学の数学の授業で、学ぶ側を中心に据えた決まった授業の流れを作り上げていった実践の記録。",
+     "en": "A record of building a fixed, learner-centered class routine in undergraduate mathematics."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員どうしで自分の授業の「毎回の流れ」を時間配分つきで書き出し、学生が手を動かす時間がどこにあるかを見比べる。",
+     "en": "Have instructors write out their usual class routine with timings and compare where students actually work."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18095727",
+    "title": "INTERNATIONAL JOURNAL OF EDUCATION AND RESEARCH",
+    "authors": "Instituto Internacional de Educação e Pesquisa",
+    "date": "2025-12-30",
+    "cat": "Journal",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "教育と研究を扱う国際誌の号（第1巻第3号）をまとめて公開したもの。",
+     "en": "A full issue (vol. 1, no. 3) of an international journal on education and research."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教職課程のゼミで号の中から一本ずつ選び、研究の問い・方法・結論を三行で紹介し合う。",
+     "en": "In a teacher-education seminar, each student picks one article from the issue and presents its question, method and conclusion in three lines."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "2400970",
+    "title": "Mathematics and Education",
+    "authors": "Mensenkamp, L. E.",
+    "date": "1918-11-01",
+    "cat": "Journal article",
+    "note": "CC0 1.0",
+    "para": {
+     "ja": "約百年前に書かれた、数学と教育の関わりについての小論。",
+     "en": "A short essay from about a century ago on how mathematics relates to education."
+    },
+    "ex": null,
+    "use": {
+     "ja": "百年前の数学教育の考え方と今の学習指導要領を並べ、変わったところ・変わっていないところを班で書き出す。",
+     "en": "Compare this century-old view of math education with today's curriculum and list in groups what has and hasn't changed."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.40698",
+    "title": "A Diophantine generalization of Fourier's irrationality trick",
+    "authors": "Archan Chattopadhyay, Chandan Chattopadhyay",
+    "date": "2026-10-30",
+    "cat": "math.HO; math.NT",
+    "note": "",
+    "para": {
+     "ja": "e が無理数であることを示すフーリエの古典的な手口を、ディオファントス近似の形に広げて考えた論文。",
+     "en": "A paper extending Fourier's classic trick for proving e irrational into a Diophantine-approximation setting."
+    },
+    "ex": null,
+    "use": {
+     "ja": "解析の授業で、まず e の無理数性のフーリエの証明を少人数で一行ずつ追わせ、どの不等式が効いているかを言葉で説明させる。",
+     "en": "In an analysis class, have small groups follow Fourier's proof that e is irrational line by line and explain in words which inequality does the work."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "20564052",
+    "title": "Digital education and AI Innovation Roadmap",
+    "authors": "Timlon, Joachim; Bhatti, Ahmad; Pokorska-Zare, Joanna et al.",
+    "date": "2026-06-06",
+    "cat": "Other",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "デジタル教育と AI の取り入れ方について、これからの進め方の道筋を示した計画書。",
+     "en": "A roadmap document setting out next steps for digital education and the use of AI."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、自分の学校の端末・AI の使い方を「今できている／次の一年／その先」の三段に分けて書き出し、道筋づくりの練習にする。",
+     "en": "In teacher training, sort your school's device and AI use into now / next year / later, as practice in drafting a roadmap."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18258673",
+    "title": "Education's Digest, Edition 2",
+    "authors": "IEEE Portuguese Education Society Chapter",
+    "date": "2025-09-01",
+    "cat": "Journal",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "工学系の教育団体が出している、教育の話題をまとめた冊子の第2号（英語・ポルトガル語）。",
+     "en": "The second issue of a digest on education topics from an engineering education society chapter (English and Portuguese)."
+    },
+    "ex": null,
+    "use": {
+     "ja": "工学系の授業を担当する教員どうしで記事を一本ずつ選び、自分の授業で試せる工夫を一つずつ持ち寄る。",
+     "en": "Have engineering instructors each pick one article and bring one idea they could try in their own course."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.40584",
+    "title": "Early career researcher responses to AI in math",
+    "authors": "Anna Brandenberger, Hanna Mularczyk, Dora Woodruff",
+    "date": "2026-10-30",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "研究を始めたばかりの数学者たちが、数学の研究に AI が入ってきたことをどう受け止めているかをまとめた論文。",
+     "en": "A paper on how early-career mathematicians are reacting to AI entering mathematical research."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学の授業で「証明や計算に AI をどこまで使ってよいか」を学生同士で話し合い、自分たちの使い方の決まりを作る題材にする。",
+     "en": "Use it in a university class as a prompt for students to discuss how far AI may be used in proofs and calculations, and to draft their own usage rules."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.35990",
+    "title": "Quadratic Reciprocity via Vandermonde Matrix",
+    "authors": "Hongshen Chua",
+    "date": "2026-10-27",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "平方剰余の相互法則を、ヴァンデルモンド行列（行列式）を使って示す一つの道筋を述べた論文。",
+     "en": "A paper giving a route to the law of quadratic reciprocity using the Vandermonde matrix (its determinant)."
+    },
+    "ex": null,
+    "use": {
+     "ja": "整数論の授業で、小さな素数の組について平方剰余を手で表にして確かめてから、線形代数と整数論がつながる例として紹介する。",
+     "en": "In a number theory class, have students tabulate quadratic residues for small prime pairs by hand, then present it as an example linking linear algebra and number theory."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "24132702",
+    "title": "REFLECTIONS ON THE DRAFT NATIONAL CURRICULUM FOR MATHEMATICS IN PRIMARY EDUCATION",
+    "authors": "Djumayev Mamanazar",
+    "date": "2026-11-11",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "小学校の算数の新しい国の教育課程の案について、その組み立てや目標を考察した論文。",
+     "en": "An article reflecting on the structure and aims of a proposed national primary mathematics curriculum."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、自分の学校の算数の年間計画と案の目標を並べ、推論・データの扱い・問題解決がどこで扱われているかを確かめる。",
+     "en": "In teacher training, set your school's yearly maths plan beside the draft's aims and check where reasoning, data handling and problem solving are covered."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "23910915",
+    "title": "Digital innovations in mathematics education: empowering teaching and learning",
+    "authors": "Martin L. Nobis Jr., Ronato S. Ballado, Jabel Phillip L. Irinco et al.",
+    "date": "2026-08-01",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の教え方・学び方を支えるデジタルの道具について、教員への聞き取りから考えた論文。",
+     "en": "A paper that draws on teacher interviews to examine digital tools supporting mathematics teaching and learning."
+    },
+    "ex": null,
+    "use": {
+     "ja": "授業で使っているデジタルの道具を教員同士で持ち寄り、個別の学び・問題解決・協働のどれに役立っているかを表にして話し合う。",
+     "en": "Have teachers bring the digital tools they use and tabulate whether each helps personalised learning, problem solving or collaboration."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2611.38854",
+    "title": "From Pixels to Light Rays: Exploring Matrix Operations and Transformations Through Interactive Visualizations - MathLens: An Educational Application for Learning Linear Algebra",
+    "authors": "Krishana Yadav, Naman Kumar, Mayank Soni et al.",
+    "date": "2026-12-01",
+    "cat": "physics.ed-ph",
+    "note": "",
+    "para": {
+     "ja": "行列の演算と変換を、画素や光線の動きとして画面で確かめながら線形代数を学ぶための教育用アプリの報告。",
+     "en": "A report on an educational app for learning linear algebra by watching matrix operations act on pixels and light rays on screen."
+    },
+    "ex": null,
+    "use": {
+     "ja": "2×2 行列で画像を回転・拡大する前後を見比べさせ、行列の各成分が何を動かしているかを言葉で説明させる。",
+     "en": "Have students compare an image before and after a 2×2 matrix rotates or scales it, then explain in words what each entry controls."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2611.06938",
+    "title": "Support in the domain of numerical algorithms in the education of future secondary school mathematics teachers",
+    "authors": "Josef Daněk",
+    "date": "2026-11-03",
+    "cat": "math.HO; cs.NA; math.NA",
+    "note": "",
+    "para": {
+     "ja": "数学の教員を目指す学生向けに、数値計算の方法（近似解の求め方）の教え方を支える教材をまとめた論文。",
+     "en": "A paper presenting teaching support on numerical methods (ways of finding approximate solutions) for students training to be secondary mathematics teachers."
+    },
+    "ex": null,
+    "use": {
+     "ja": "方程式の解を二分法とニュートン法の両方で近似させ、何回で何桁合うかを表にして比べさせる。",
+     "en": "Have students approximate a root by both bisection and Newton's method and tabulate how many correct digits each gains per step."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "24034533",
+    "title": "Maths Meets Code: Teaching Calculus, Trigonometry and Logarithms with Data, Technology and Real Life",
+    "authors": "Firdous, Jannathul",
+    "date": "2026-11-07",
+    "cat": "Book",
+    "note": "CC BY-NC-ND 4.0",
+    "para": {
+     "ja": "微積分・三角関数・対数を、実際のデータやコンピュータの道具と結びつけて教えるための中等教育の教員向けの本。",
+     "en": "A book for secondary teachers on teaching calculus, trigonometry and logarithms by linking them to real data and computing tools."
+    },
+    "ex": null,
+    "use": {
+     "ja": "スマートフォンで測った振り子の動きのデータに正弦関数を当てはめさせ、周期と振幅を読み取らせる。",
+     "en": "Have students fit a sine function to pendulum data recorded on a phone and read off the period and amplitude."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "22768295",
+    "title": "Методика навчання математики в ЗВО: теорія, технології та практика» для здобувачів вищої освіти другого (магістерського) рівня спеціальності А4.08 Середня освіта (Фізика та астрономія), ОК 5, А4.04 Середня освіта (Математика), ОК 9 : навчальний посібник",
+    "authors": "Задоріна, Ольга; Моторіна, Валентина; Папач, Ольга",
+    "date": "2026-09-15",
+    "cat": "Book",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "大学で数学をどう教えるかの理論・方法・実践を、教員養成の修士課程の学生向けにまとめたウクライナ語の教科書。",
+     "en": "A Ukrainian-language textbook for master's students in teacher education on the theory, methods and practice of teaching university mathematics."
+    },
+    "ex": null,
+    "use": {
+     "ja": "同じ線形代数の一題を「講義型」と「演習先行型」で教える計画を二通り書かせ、利点と欠点を比べさせる。",
+     "en": "Have trainee teachers write two plans for the same linear algebra problem, lecture-first and practice-first, and compare their strengths and weaknesses."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2510.00223",
+    "title": "A case for teaching about parameters in calculus courses",
+    "authors": "Juliana Belding, Keaton Quinn",
+    "date": "2025-09-30",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "微積分の授業で、式の中の「パラメータ（定数のように見えて動かせる文字）」を正面から教えるべきだと主張する論考。",
+     "en": "An essay arguing that calculus courses should explicitly teach parameters, the letters that look fixed but can be varied."
+    },
+    "ex": null,
+    "use": {
+     "ja": "y = a·x² の a をスライダーで動かし、グラフの変化を言葉にさせてから、a を含んだまま微分させる。",
+     "en": "Let students move a in y = a·x² with a slider, describe the change in words, then differentiate while keeping a as a letter."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2510.12902",
+    "title": "Teaching Mathematics and Sustainability (A narration of a rough journey)",
+    "authors": "Henrik Shahgholian",
+    "date": "2025-10-14",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "数学と持続可能性を結びつけて教えようとした経験を、苦労も含めて語った記録。",
+     "en": "A first-person account, difficulties included, of trying to teach mathematics together with sustainability."
+    },
+    "ex": null,
+    "use": {
+     "ja": "身近なごみの量や電気の使用量のデータで簡単な増え方のモデルを作らせ、数学が環境の話にどこまで使えるかを話し合う。",
+     "en": "Have students build a simple growth model from local waste or electricity data and discuss how far mathematics can inform environmental questions."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "17896892",
+    "title": "Towards a Digital Frontier: Exploring Challenges and Opportunities in ICT Integration for Mathematics Learning",
+    "authors": "Kahkashan Qaisar, Dr. Danish Nadim",
+    "date": "2025-12-10",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の学習に情報通信機器を取り入れるときの難しさと可能性を検討した論文。",
+     "en": "An article weighing the difficulties and possibilities of bringing digital technology into mathematics learning."
+    },
+    "ex": null,
+    "use": {
+     "ja": "一つの単元で端末を使う時間と使わない時間を分け、どちらで理解が進んだかを生徒に振り返らせる。",
+     "en": "Split one unit into device and no-device sessions and have students reflect on which helped their understanding more."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2605.03329",
+    "title": "Table-Based Encodings for Conway's Doomsday Algorithm: Vectorized Doomsdays and Doomyears",
+    "authors": "Thomas Wollin",
+    "date": "2026-05",
+    "cat": "math.HO; math.NT",
+    "note": "8 pages, 3 tables",
+    "para": {
+     "ja": "日付から曜日を暗算で求める「ドゥームズデイ法」を、表を使って覚えやすくする工夫",
+     "en": "Making Conway's mental weekday method easier with tables"
+    },
+    "ex": "weekday",
+    "use": {
+     "ja": "曜日の計算を題材に、規則を見つける授業",
+     "en": "A lesson on finding rules via weekday calculation"
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2602.02747",
+    "title": "Visualizing the Matrix Product as a Transformation: A Task Design Using GeoGebra in Secondary Mathematics Education",
+    "authors": "Felix De La Cruz Serrano",
+    "date": "2026-02",
+    "cat": "math.HO",
+    "note": "in Spanish language",
+    "para": {
+     "ja": "行列の掛け算を「図形の変換」として GeoGebra で見せる、中高生向けの課題の設計（スペイン語）",
+     "en": "A secondary-school task showing matrix multiplication as a geometric transformation in GeoGebra (Spanish)"
+    },
+    "ex": "matrix",
+    "use": {
+     "ja": "行列の積を計算と図の両方で確かめる",
+     "en": "Check matrix products by calculation and by picture"
+    }
+   }
+  ],
+  "ZENODO": [],
+  "DOW": {
+   "ja": [
+    "日",
+    "月",
+    "火",
+    "水",
+    "木",
+    "金",
+    "土"
+   ],
+   "en": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ]
   }
+ }
 }

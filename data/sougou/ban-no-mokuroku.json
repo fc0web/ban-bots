@@ -1,14 +1,697 @@
 {
-  "id": "ban-no-mokuroku",
-  "name_ja": "盤の目録＋監視",
-  "kind": "盤",
-  "scope": "full",
-  "source_artifact": "https://claude.ai/artifact/1EFGjTAzFtyvjMYTB59Zhq",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
-  }
+ "id": "ban-no-mokuroku",
+ "name_ja": "盤の目録＋監視",
+ "kind": "盤",
+ "scope": "full",
+ "source_artifact": "https://claude.ai/artifact/1EFGjTAzFtyvjMYTB59Zhq",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "記録あり",
+  "count": 25,
+  "last_updated": "2026-12-21",
+  "note": "盤 25 件の目録。監視している 4 盤はいずれも不一致 0・リンク切れ 0。"
+ },
+ "data": {
+  "STAGE": [
+   {
+    "ja": "構想",
+    "en": "Idea"
+   },
+   {
+    "ja": "見本",
+    "en": "Sample"
+   },
+   {
+    "ja": "公開",
+    "en": "Published"
+   },
+   {
+    "ja": "ボット化",
+    "en": "Automated"
+   }
+  ],
+  "KIND": {
+   "calc": {
+    "ja": "機械で判定",
+    "en": "Machine-checked"
+   },
+   "src": {
+    "ja": "出典と照合",
+    "en": "Checked against sources"
+   },
+   "rec": {
+    "ja": "記録と分類",
+    "en": "Record & classify"
+   },
+   "mix": {
+    "ja": "混合",
+    "en": "Mixed"
+   }
+  },
+  "BANS": [
+   {
+    "id": "daily",
+    "name": {
+     "ja": "毎日の学習問題盤",
+     "en": "Daily Learning Problems Board"
+    },
+    "stage": 1,
+    "kind": "calc",
+    "freq": "daily",
+    "src": {
+     "ja": "自作の生成器（二通りの計算）",
+     "en": "Own generators (two methods)"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "見本 v0.1",
+     "en": "Sample v0.1"
+    }
+   },
+   {
+    "id": "misolved",
+    "name": {
+     "ja": "未解決盤",
+     "en": "Unsolved Problems Board"
+    },
+    "stage": 1,
+    "kind": "src",
+    "freq": "daily",
+    "src": {
+     "ja": "未解決問題の一覧と主張の出典",
+     "en": "Open-problem lists and claim sources"
+    },
+    "tab": {
+     "ja": "未解決盤タブ",
+     "en": "Unsolved tab"
+    },
+    "url": "",
+    "note": {
+     "ja": "前回との差分を見る形",
+     "en": "Shows diff from last run"
+    }
+   },
+   {
+    "id": "d8",
+    "name": {
+     "ja": "D-FUMT₈ 盤（8値盤）",
+     "en": "D-FUMT₈ Board"
+    },
+    "stage": 2,
+    "kind": "calc",
+    "freq": "manual",
+    "src": {
+     "ja": "D-FUMT₈ の演算表",
+     "en": "D-FUMT₈ operation tables"
+    },
+    "tab": {
+     "ja": "要確認",
+     "en": "Unconfirmed"
+    },
+    "url": "https://rei-aios.pages.dev/tools/d8-ban/",
+    "note": {
+     "ja": "v0.2 公開。理論盤の下の小盤",
+     "en": "v0.2 live; sub-board of Theory"
+    }
+   },
+   {
+    "id": "gakushu",
+    "name": {
+     "ja": "学習盤",
+     "en": "Learning Board"
+    },
+    "stage": null,
+    "kind": "mix",
+    "freq": "daily",
+    "src": {
+     "ja": "要確認",
+     "en": "Unconfirmed"
+    },
+    "tab": {
+     "ja": "学習盤タブ",
+     "en": "Learning tab"
+    },
+    "url": "",
+    "note": {
+     "ja": "状態を記入してください",
+     "en": "Please fill in status"
+    }
+   },
+   {
+    "id": "uranai",
+    "name": {
+     "ja": "占い盤",
+     "en": "Divination Board"
+    },
+    "stage": 1,
+    "kind": "rec",
+    "freq": "weekly",
+    "src": {
+     "ja": "各占術の出典",
+     "en": "Sources per tradition"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "正誤ではなく記録と分類",
+     "en": "Records, not right/wrong"
+    }
+   },
+   {
+    "id": "daitai",
+    "name": {
+     "ja": "代替食品と屠殺の盤",
+     "en": "Alt-Food & Slaughter Board"
+    },
+    "stage": 1,
+    "kind": "src",
+    "freq": "monthly",
+    "src": {
+     "ja": "公的統計",
+     "en": "Official statistics"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "見本を依頼済み",
+     "en": "Sample requested"
+    }
+   },
+   {
+    "id": "game",
+    "name": {
+     "ja": "ゲーム盤",
+     "en": "Game Board"
+    },
+    "stage": 2,
+    "kind": "calc",
+    "freq": "daily",
+    "src": {
+     "ja": "証明・全数計算・規則の条文（＋arXiv の候補）",
+     "en": "Proofs, exhaustive computation, rule texts (+ arXiv candidates)"
+    },
+    "tab": {
+     "ja": "盤ボットタブ",
+     "en": "Ban-bots tab"
+    },
+    "url": "https://rei-aios.pages.dev/tools/game-ban/",
+    "note": {
+     "ja": "v0.2 公開（11/17）。ban-bots に登録済み・候補収集は調整中",
+     "en": "v0.2 live (11/17). Registered in ban-bots; candidate collection being tuned"
+    }
+   },
+   {
+    "id": "joho",
+    "name": {
+     "ja": "情報盤",
+     "en": "Information Board"
+    },
+    "stage": 0,
+    "kind": "calc",
+    "freq": "weekly",
+    "src": {
+     "ja": "仕様書・規格",
+     "en": "Specs and standards"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "ロジック辞典と合わせる",
+     "en": "Paired with Logic dictionary"
+    }
+   },
+   {
+    "id": "riron",
+    "name": {
+     "ja": "理論盤",
+     "en": "Theory Board"
+    },
+    "stage": 0,
+    "kind": "calc",
+    "freq": "manual",
+    "src": {
+     "ja": "Lean／mathlib",
+     "en": "Lean / mathlib"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "本体は未配置",
+     "en": "Main board not deployed"
+    }
+   },
+   {
+    "id": "tetsu",
+    "name": {
+     "ja": "哲学・倫理・思想の盤",
+     "en": "Philosophy/Ethics Board"
+    },
+    "stage": 0,
+    "kind": "rec",
+    "freq": "manual",
+    "src": {
+     "ja": "原典の出典",
+     "en": "Primary-text sources"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "既存の物差し機器との重なりを先に確認",
+     "en": "Check overlap with existing devices first"
+    }
+   },
+   {
+    "id": "news",
+    "name": {
+     "ja": "ニュース盤",
+     "en": "News Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "daily",
+    "src": {
+     "ja": "記事の主張を出典で確認",
+     "en": "Claims traced to sources"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "本文は載せず見出しとリンクのみ",
+     "en": "Headlines and links only"
+    }
+   },
+   {
+    "id": "kokoku",
+    "name": {
+     "ja": "広告盤",
+     "en": "Advertising Board"
+    },
+    "stage": 0,
+    "kind": "rec",
+    "freq": "weekly",
+    "src": {
+     "ja": "広告手法の分類",
+     "en": "Classification of ad techniques"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "辞典・図鑑型",
+     "en": "Dictionary style"
+    }
+   },
+   {
+    "id": "kyoiku",
+    "name": {
+     "ja": "教育盤（教師用・生徒用）",
+     "en": "Education Board"
+    },
+    "stage": 1,
+    "kind": "src",
+    "freq": "daily",
+    "src": {
+     "ja": "arXiv・Zenodo（メタデータ CC0）",
+     "en": "arXiv & Zenodo (CC0 metadata)"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "見本作成中",
+     "en": "Sample in progress"
+    }
+   },
+   {
+    "id": "shikaku",
+    "name": {
+     "ja": "資格の例題盤",
+     "en": "Certification Problems Board"
+    },
+    "stage": 1,
+    "kind": "mix",
+    "freq": "daily",
+    "src": {
+     "ja": "公式の出題範囲＋自作例題",
+     "en": "Official syllabi + own problems"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "見本作成中",
+     "en": "Sample in progress"
+    }
+   },
+   {
+    "id": "hourei",
+    "name": {
+     "ja": "法令・制度盤",
+     "en": "Law & Regulation Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "weekly",
+    "src": {
+     "ja": "e-Gov の条文",
+     "en": "Statutes via e-Gov"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "資格の例題盤の土台",
+     "en": "Foundation for Certification Problems"
+    }
+   },
+   {
+    "id": "tani",
+    "name": {
+     "ja": "単位・定数盤",
+     "en": "Units & Constants Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "manual",
+    "src": {
+     "ja": "公式の定数表",
+     "en": "Official constant tables"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "測定主張の検査器と接続",
+     "en": "Links to measurement-claim checker"
+    }
+   },
+   {
+    "id": "tekkai",
+    "name": {
+     "ja": "撤回・訂正盤",
+     "en": "Retraction Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "daily",
+    "src": {
+     "ja": "撤回・訂正の公開記録",
+     "en": "Public retraction records"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "教育盤の安全装置",
+     "en": "Safety net for Education"
+    }
+   },
+   {
+    "id": "yougo",
+    "name": {
+     "ja": "日英の用語盤",
+     "en": "JA–EN Terms Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "weekly",
+    "src": {
+     "ja": "用語の定義の出典",
+     "en": "Sources for definitions"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "英語圏向けの第一歩",
+     "en": "First step toward English audience"
+    }
+   },
+   {
+    "id": "rekishi",
+    "name": {
+     "ja": "歴史・年表盤",
+     "en": "History Timeline Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "weekly",
+    "src": {
+     "ja": "出典で確かめた日付",
+     "en": "Dates verified by sources"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "manga",
+    "name": {
+     "ja": "漫画・アニメ技法盤",
+     "en": "Manga/Anime Technique Board"
+    },
+    "stage": 2,
+    "kind": "src",
+    "freq": "daily",
+    "src": {
+     "ja": "技法の初出の出典（＋arXiv・業界 RSS の候補）",
+     "en": "Sources for each technique (+ arXiv / industry RSS candidates)"
+    },
+    "tab": {
+     "ja": "盤ボットタブ",
+     "en": "Ban-bots tab"
+    },
+    "url": "https://rei-aios.pages.dev/tools/manga-anime-ban/",
+    "note": {
+     "ja": "見本 v0 公開（11/17）。作品の絵は載せず技法を時代順に学ぶ形",
+     "en": "Sample v0 live (11/17). Techniques by era, no artwork"
+    }
+   },
+   {
+    "id": "fx",
+    "name": {
+     "ja": "FX盤",
+     "en": "FX Board"
+    },
+    "stage": 2,
+    "kind": "src",
+    "freq": "daily",
+    "src": {
+     "ja": "手法の初出・学術的な検証・規則（＋arXiv・金融庁の候補）",
+     "en": "Origins, academic tests, regulations (+ arXiv / FSA candidates)"
+    },
+    "tab": {
+     "ja": "盤ボットタブ",
+     "en": "Ban-bots tab"
+    },
+    "url": "https://rei-aios.pages.dev/tools/fx-ban/",
+    "note": {
+     "ja": "見本 v0 公開（11/17）。売買のすすめ・予想は載せない",
+     "en": "Sample v0 live (11/17). No trading advice or forecasts"
+    }
+   },
+   {
+    "id": "puzzle",
+    "name": {
+     "ja": "パズル盤",
+     "en": "Puzzle Board"
+    },
+    "stage": 2,
+    "kind": "mix",
+    "freq": "daily",
+    "src": {
+     "ja": "ソルバーでの検証・証明・初出の出典（＋arXiv の候補）",
+     "en": "Solver checks, proofs, origin sources (+ arXiv candidates)"
+    },
+    "tab": {
+     "ja": "盤ボットタブ",
+     "en": "Ban-bots tab"
+    },
+    "url": "https://rei-aios.pages.dev/tools/puzzle-ban/",
+    "note": {
+     "ja": "見本 v0 公開（11/17）。例題は自作でソルバー検証済み",
+     "en": "Sample v0 live (11/17). Own examples, solver-verified"
+    }
+   },
+   {
+    "id": "ongaku",
+    "name": {
+     "ja": "音楽盤",
+     "en": "Music Board"
+    },
+    "stage": 0,
+    "kind": "rec",
+    "freq": "manual",
+    "src": {
+     "ja": "検討中",
+     "en": "Under consideration"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "音色辞書とはつなげず単独",
+     "en": "Standalone, not linked to timbre dict"
+    }
+   },
+   {
+    "id": "kenkou",
+    "name": {
+     "ja": "健康・医療盤",
+     "en": "Health Board"
+    },
+    "stage": 0,
+    "kind": "src",
+    "freq": "manual",
+    "src": {
+     "ja": "公的機関の出典のみ",
+     "en": "Public-health sources only"
+    },
+    "tab": {
+     "ja": "後回し",
+     "en": "Deferred"
+    },
+    "url": "",
+    "note": {
+     "ja": "誤りが害になるため最後",
+     "en": "Last: errors can cause harm"
+    }
+   },
+   {
+    "id": "mokuroku",
+    "name": {
+     "ja": "盤の目録＋監視（この盤）",
+     "en": "Board Index & Monitor (this)"
+    },
+    "stage": 1,
+    "kind": "rec",
+    "freq": "daily",
+    "src": {
+     "ja": "各盤の状態の一行",
+     "en": "One status line per board"
+    },
+    "tab": {
+     "ja": "未定",
+     "en": "TBD"
+    },
+    "url": "",
+    "note": {
+     "ja": "見本 v0.1",
+     "en": "Sample v0.1"
+    }
+   }
+  ],
+  "FREQ": {
+   "daily": {
+    "ja": "毎日",
+    "en": "Daily",
+    "h": 24
+   },
+   "weekly": {
+    "ja": "毎週",
+    "en": "Weekly",
+    "h": 168
+   },
+   "monthly": {
+    "ja": "毎月",
+    "en": "Monthly",
+    "h": 744
+   },
+   "manual": {
+    "ja": "手動",
+    "en": "Manual",
+    "h": null
+   }
+  },
+  "STATUS": [
+   {
+    "ban": "daily",
+    "checked_at": "2026-12-21T08:37:28+09:00",
+    "records": 5,
+    "records_delta": 0,
+    "matched": 5,
+    "mismatch": 0,
+    "source_ok": true,
+    "broken_links": 0,
+    "license_changed": false
+   },
+   {
+    "ban": "shikaku",
+    "checked_at": "2026-12-21T08:37:28+09:00",
+    "records": 5,
+    "records_delta": 0,
+    "matched": 5,
+    "mismatch": 0,
+    "source_ok": true,
+    "broken_links": 0,
+    "license_changed": false
+   },
+   {
+    "ban": "kyoiku",
+    "checked_at": "2026-12-21T08:37:28+09:00",
+    "records": 30,
+    "records_delta": 3,
+    "matched": 2,
+    "mismatch": 0,
+    "source_ok": true,
+    "broken_links": 0,
+    "license_changed": false
+   },
+   {
+    "ban": "mokuroku",
+    "checked_at": "2026-12-21T08:37:28+09:00",
+    "records": 25,
+    "records_delta": 0,
+    "matched": 25,
+    "mismatch": 0,
+    "source_ok": true,
+    "broken_links": 0,
+    "license_changed": false
+   }
+  ]
+ }
 }

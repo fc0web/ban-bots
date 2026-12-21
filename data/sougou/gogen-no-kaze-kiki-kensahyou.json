@@ -1,14 +1,14 @@
 {
-  "id": "gogen-no-kaze-kiki-kensahyou",
-  "name_ja": "語源の風 派生機器 検査票",
-  "kind": "検査票",
-  "scope": "summary",
-  "source_artifact": "https://claude.ai/artifact/2dbQZkzwrxfL7hJXvBiFzb",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
-  }
+ "id": "gogen-no-kaze-kiki-kensahyou",
+ "name_ja": "語源の風 派生機器 検査票",
+ "kind": "検査票",
+ "scope": "summary",
+ "source_artifact": "https://claude.ai/artifact/2dbQZkzwrxfL7hJXvBiFzb",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "変化あり",
+  "count": 11,
+  "last_updated": "2026-12-21",
+  "note": "Round 10、判定 変化あり（機器10・11 が基準から変化、機器12 は変化なし）。コードの変更はなし。"
+ }
 }

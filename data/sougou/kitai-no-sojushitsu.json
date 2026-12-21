@@ -1,14 +1,14 @@
 {
-  "id": "kitai-no-sojushitsu",
-  "name_ja": "期待の操縦室",
-  "kind": "検査票",
-  "scope": "summary",
-  "source_artifact": "https://claude.ai/artifact/SicjFrSWwmBf6cN1xihDAU",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
-  }
+ "id": "kitai-no-sojushitsu",
+ "name_ja": "期待の操縦室",
+ "kind": "検査票",
+ "scope": "summary",
+ "source_artifact": "https://claude.ai/artifact/SicjFrSWwmBf6cN1xihDAU",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "正常",
+  "count": null,
+  "last_updated": "2026-12-20",
+  "note": "2026-12-20 の週次、判定 正常。前回からの違いなし。"
+ }
 }

@@ -1,14 +1,14 @@
 {
-  "id": "rei-stack-kensahyou",
-  "name_ja": "Rei スタック検査票",
-  "kind": "検査票",
-  "scope": "summary",
-  "source_artifact": "https://claude.ai/artifact/WsfMFZC2qfhv1gzDThGs2Z",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
-  }
+ "id": "rei-stack-kensahyou",
+ "name_ja": "Rei スタック検査票",
+ "kind": "検査票",
+ "scope": "summary",
+ "source_artifact": "https://claude.ai/artifact/WsfMFZC2qfhv1gzDThGs2Z",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "注意",
+  "count": null,
+  "last_updated": "2026-12-21",
+  "note": "Round 126、総合判定 注意（正常 21・異常 2）。日次スナップショットが 7 回続けて未生成。"
+ }
 }

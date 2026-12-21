@@ -1,14 +1,14 @@
 {
-  "id": "ryoga-mondo-kiki-shukan-tenken",
-  "name_ja": "凌駕問答 派生機器 週次点検",
-  "kind": "検査票",
-  "scope": "summary",
-  "source_artifact": "https://claude.ai/artifact/G51riyvEcYwuzkZGGGbxXj",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
-  }
+ "id": "ryoga-mondo-kiki-shukan-tenken",
+ "name_ja": "凌駕問答 派生機器 週次点検",
+ "kind": "検査票",
+ "scope": "summary",
+ "source_artifact": "https://claude.ai/artifact/G51riyvEcYwuzkZGGGbxXj",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "正常",
+  "count": 11,
+  "last_updated": "2026-12-20",
+  "note": "Round 11、判定 正常。判定器はまだ凍結前。"
+ }
 }

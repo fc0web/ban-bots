@@ -1,14 +1,816 @@
 {
-  "id": "rei-scout",
-  "name_ja": "コネクタ・計測ツール探索レポート (rei-scout)",
-  "kind": "探索",
-  "scope": "full",
-  "source_artifact": "https://claude.ai/artifact/C4CVLi8xcBrphaQ1R1XwqP",
-  "exported_at": "2026-12-21T06:06:00+09:00",
-  "summary": {
-    "verdict": null,
-    "count": null,
-    "last_updated": null,
-    "note": "まだ書き出されていません"
+ "id": "rei-scout",
+ "name_ja": "コネクタ・計測ツール探索レポート (rei-scout)",
+ "kind": "探索",
+ "scope": "full",
+ "source_artifact": "https://claude.ai/artifact/C4CVLi8xcBrphaQ1R1XwqP",
+ "exported_at": "2026-12-21T23:33:13+09:00",
+ "summary": {
+  "verdict": "記録あり",
+  "count": 37,
+  "last_updated": "2026-12-21",
+  "note": "第78回（2026-12-21）の新着 15 件、累計の候補 890 件。"
+ },
+ "data": {
+  "manifest.json": {
+   "schemaVersion": 1,
+   "description": "rei-scout artifact T1 (append-only per-run). HTML template is fixed; each run adds runs/NNN.json without touching past files.",
+   "generated": "2026-12-21T04:53:35.000Z",
+   "latestRun": 78,
+   "runs": [
+    {
+     "runNumber": 42,
+     "date": "2026-10-08",
+     "path": "runs/042.json",
+     "newCandidateCount": 11
+    },
+    {
+     "runNumber": 43,
+     "date": "2026-10-10",
+     "path": "runs/043.json",
+     "newCandidateCount": 6,
+     "retrievalLog": {
+      "readmeOriginal": 6,
+      "pageSummary": 0,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 9,
+      "webSearchExtended": 2,
+      "webFetchCount": 8
+     }
+    },
+    {
+     "runNumber": 44,
+     "date": "2026-10-11",
+     "path": "runs/044.json",
+     "newCandidateCount": 4,
+     "retrievalLog": {
+      "readmeOriginal": 4,
+      "pageSummary": 1,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 10,
+      "webSearchExtended": 1,
+      "webFetchCount": 14
+     }
+    },
+    {
+     "runNumber": 45,
+     "date": "2026-10-12",
+     "path": "runs/045.json",
+     "newCandidateCount": 5,
+     "retrievalLog": {
+      "readmeOriginal": 5,
+      "pageSummary": 6,
+      "snippetOnly": 1,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 20,
+      "webSearchExtended": 1,
+      "webFetchCount": 20
+     }
+    },
+    {
+     "runNumber": 46,
+     "date": "2026-10-13",
+     "path": "runs/046.json",
+     "newCandidateCount": 4,
+     "retrievalLog": {
+      "readmeOriginal": 4,
+      "pageSummary": 5,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 22,
+      "webSearchExtended": 1,
+      "webFetchCount": 14
+     }
+    },
+    {
+     "runNumber": 47,
+     "date": "2026-10-14",
+     "path": "runs/047.json",
+     "newCandidateCount": 2,
+     "retrievalLog": {
+      "readmeOriginal": 2,
+      "pageSummary": 4,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 16,
+      "webSearchExtended": 1,
+      "webFetchCount": 12
+     }
+    },
+    {
+     "runNumber": 48,
+     "date": "2026-10-15",
+     "path": "runs/048.json",
+     "newCandidateCount": 3,
+     "retrievalLog": {
+      "readmeOriginal": 3,
+      "pageSummary": 2,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 13,
+      "webSearchExtended": 1,
+      "webFetchCount": 14
+     }
+    },
+    {
+     "runNumber": 49,
+     "date": "2026-10-16",
+     "path": "runs/049.json",
+     "newCandidateCount": 4,
+     "retrievalLog": {
+      "readmeOriginal": 4,
+      "pageSummary": 1,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 21,
+      "webSearchExtended": 1,
+      "webFetchCount": 7
+     }
+    },
+    {
+     "runNumber": 50,
+     "date": "2026-10-17",
+     "path": "runs/050.json",
+     "newCandidateCount": 6,
+     "retrievalLog": {
+      "readmeOriginal": 6,
+      "pageSummary": 0,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 12,
+      "webSearchExtended": 1,
+      "webFetchCount": 9
+     }
+    },
+    {
+     "runNumber": 51,
+     "date": "2026-10-18",
+     "path": "runs/051.json",
+     "newCandidateCount": 3,
+     "retrievalLog": {
+      "readmeOriginal": 3,
+      "pageSummary": 8,
+      "snippetOnly": 4,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 35,
+      "webSearchExtended": 1,
+      "webFetchCount": 20
+     }
+    },
+    {
+     "runNumber": 52,
+     "date": "2026-10-19",
+     "path": "runs/052.json",
+     "newCandidateCount": 4,
+     "retrievalLog": {
+      "readmeOriginal": 4,
+      "pageSummary": 4,
+      "snippetOnly": 1,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 17,
+      "webSearchExtended": 1,
+      "webFetchCount": 12
+     }
+    },
+    {
+     "runNumber": 53,
+     "date": "2026-10-20",
+     "path": "runs/053.json",
+     "newCandidateCount": 18,
+     "retrievalLog": {
+      "readmeOriginal": 18,
+      "pageSummary": 1,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 22,
+      "webSearchExtended": 1,
+      "webFetchCount": 20
+     }
+    },
+    {
+     "runNumber": 54,
+     "date": "2026-10-22",
+     "path": "runs/054.json",
+     "newCandidateCount": 6,
+     "retrievalLog": {
+      "readmeOriginal": 6,
+      "pageSummary": 1,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 2,
+      "webSearchStandard": 21,
+      "webSearchExtended": 1,
+      "webFetchCount": 15
+     }
+    },
+    {
+     "runNumber": 55,
+     "date": "2026-10-24",
+     "path": "runs/055.json",
+     "newCandidateCount": 5,
+     "retrievalLog": {
+      "readmeOriginal": 6,
+      "pageSummary": 3,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 19,
+      "webSearchExtended": 1,
+      "webFetchCount": 20
+     }
+    },
+    {
+     "runNumber": 56,
+     "date": "2026-10-27",
+     "path": "runs/056.json",
+     "newCandidateCount": 7,
+     "retrievalLog": {
+      "readmeOriginal": 7,
+      "pageSummary": 2,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 16,
+      "webSearchExtended": 1,
+      "webFetchCount": 13
+     }
+    },
+    {
+     "runNumber": 57,
+     "date": "2026-10-28",
+     "path": "runs/057.json",
+     "newCandidateCount": 8,
+     "retrievalLog": {
+      "readmeOriginal": 8,
+      "pageSummary": 3,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 24,
+      "webSearchExtended": 1,
+      "webFetchCount": 14
+     }
+    },
+    {
+     "runNumber": 58,
+     "date": "2026-10-29",
+     "path": "runs/058.json",
+     "newCandidateCount": 8,
+     "retrievalLog": {
+      "readmeOriginal": 8,
+      "pageSummary": 1,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 19,
+      "webSearchExtended": 1,
+      "webFetchCount": 23
+     }
+    },
+    {
+     "runNumber": 59,
+     "date": "2026-10-30",
+     "path": "runs/059.json",
+     "newCandidateCount": 12,
+     "retrievalLog": {
+      "readmeOriginal": 12,
+      "pageSummary": 7,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 17,
+      "webSearchExtended": 1,
+      "webFetchCount": 25
+     }
+    },
+    {
+     "runNumber": 60,
+     "date": "2026-10-31",
+     "path": "runs/060.json",
+     "newCandidateCount": 7,
+     "retrievalLog": {
+      "readmeOriginal": 7,
+      "pageSummary": 3,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 24,
+      "webSearchExtended": 0,
+      "webFetchCount": 20
+     }
+    },
+    {
+     "runNumber": 61,
+     "date": "2026-11-01",
+     "path": "runs/061.json",
+     "newCandidateCount": 7,
+     "retrievalLog": {
+      "readmeOriginal": 7,
+      "pageSummary": 2,
+      "snippetOnly": 3,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 27,
+      "webSearchExtended": 0,
+      "webFetchCount": 23
+     }
+    },
+    {
+     "runNumber": 62,
+     "date": "2026-11-02",
+     "path": "runs/062.json",
+     "newCandidateCount": 5,
+     "retrievalLog": {
+      "readmeOriginal": 5,
+      "pageSummary": 1,
+      "snippetOnly": 1,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 20,
+      "webSearchExtended": 2,
+      "webFetchCount": 17
+     }
+    },
+    {
+     "runNumber": 63,
+     "date": "2026-11-03",
+     "path": "runs/063.json",
+     "newCandidateCount": 8,
+     "retrievalLog": {
+      "readmeOriginal": 8,
+      "pageSummary": 4,
+      "snippetOnly": 1,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 24,
+      "webSearchExtended": 1,
+      "webFetchCount": 27
+     }
+    },
+    {
+     "runNumber": 64,
+     "date": "2026-11-04",
+     "path": "runs/064.json",
+     "newCandidateCount": 8,
+     "retrievalLog": {
+      "readmeOriginal": 8,
+      "pageSummary": 0,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 17,
+      "webSearchExtended": 1,
+      "webFetchCount": 14
+     }
+    },
+    {
+     "runNumber": 65,
+     "date": "2026-11-05",
+     "path": "runs/065.json",
+     "newCandidateCount": 4,
+     "retrievalLog": {
+      "readmeOriginal": 4,
+      "pageSummary": 4,
+      "snippetOnly": 1,
+      "rawFetchOk": 0,
+      "rawFetchFail": 15,
+      "webSearchStandard": 13,
+      "webSearchExtended": 1,
+      "webFetchCount": 23
+     }
+    },
+    {
+     "runNumber": 66,
+     "date": "2026-11-06",
+     "path": "runs/066.json",
+     "newCandidateCount": 7,
+     "retrievalLog": {
+      "readmeOriginal": 7,
+      "pageSummary": 1,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 18,
+      "webSearchExtended": 1,
+      "webFetchCount": 27
+     }
+    },
+    {
+     "runNumber": 67,
+     "date": "2026-11-07",
+     "path": "runs/067.json",
+     "newCandidateCount": 3,
+     "retrievalLog": {
+      "readmeOriginal": 3,
+      "pageSummary": 0,
+      "snippetOnly": 5,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 16,
+      "webSearchExtended": 1,
+      "webFetchCount": 16
+     }
+    },
+    {
+     "runNumber": 68,
+     "date": "2026-11-08",
+     "path": "runs/068.json",
+     "newCandidateCount": 3,
+     "retrievalLog": {
+      "readmeOriginal": 3,
+      "pageSummary": 0,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 17,
+      "webSearchExtended": 1,
+      "webFetchCount": 17
+     }
+    },
+    {
+     "runNumber": 69,
+     "date": "2026-11-09",
+     "path": "runs/069.json",
+     "newCandidateCount": 2,
+     "retrievalLog": {
+      "readmeOriginal": 2,
+      "pageSummary": 4,
+      "snippetOnly": 3,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 19,
+      "webSearchExtended": 1,
+      "webFetchCount": 24
+     }
+    },
+    {
+     "runNumber": 70,
+     "date": "2026-11-10",
+     "path": "runs/070.json",
+     "newCandidateCount": 3,
+     "retrievalLog": {
+      "readmeOriginal": 3,
+      "pageSummary": 1,
+      "snippetOnly": 0,
+      "rawFetchOk": 0,
+      "rawFetchFail": 1,
+      "webSearchStandard": 15,
+      "webSearchExtended": 1,
+      "webFetchCount": 24
+     }
+    },
+    {
+     "runNumber": 71,
+     "date": "2026-11-11",
+     "path": "runs/071.json",
+     "newCandidateCount": 5,
+     "retrievalLog": {
+      "readmeOriginal": 5,
+      "pageSummary": 0,
+      "snippetOnly": 4,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 11,
+      "webSearchExtended": 1,
+      "webFetchCount": 9
+     }
+    },
+    {
+     "runNumber": 72,
+     "date": "2026-11-12",
+     "path": "runs/072.json",
+     "newCandidateCount": 4,
+     "retrievalLog": {
+      "readmeOriginal": 4,
+      "pageSummary": 0,
+      "snippetOnly": 3,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 18,
+      "webSearchExtended": 1,
+      "webFetchCount": 16
+     }
+    },
+    {
+     "runNumber": 73,
+     "date": "2026-11-17",
+     "path": "runs/073.json",
+     "newCandidateCount": 12,
+     "retrievalLog": {
+      "readmeOriginal": 12,
+      "pageSummary": 0,
+      "snippetOnly": 4,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 10,
+      "webSearchExtended": 0,
+      "webFetchCount": 13
+     }
+    },
+    {
+     "runNumber": 74,
+     "date": "2026-11-23",
+     "path": "runs/074.json",
+     "newCandidateCount": 15,
+     "retrievalLog": {
+      "readmeOriginal": 15,
+      "pageSummary": 2,
+      "snippetOnly": 2,
+      "rawFetchOk": 2,
+      "rawFetchFail": 0,
+      "webSearchStandard": 16,
+      "webSearchExtended": 1,
+      "webFetchCount": 26
+     }
+    },
+    {
+     "runNumber": 75,
+     "date": "2026-11-30",
+     "path": "runs/075.json",
+     "newCandidateCount": 11,
+     "retrievalLog": {
+      "readmeOriginal": 11,
+      "pageSummary": 1,
+      "snippetOnly": 2,
+      "rawFetchOk": 0,
+      "rawFetchFail": 0,
+      "webSearchStandard": 11,
+      "webSearchExtended": 1,
+      "webFetchCount": 28
+     }
+    },
+    {
+     "runNumber": 76,
+     "date": "2026-12-07",
+     "path": "runs/076.json",
+     "newCandidateCount": 19,
+     "retrievalLog": {
+      "readmeOriginal": 19,
+      "pageSummary": 0,
+      "snippetOnly": 1,
+      "rawFetchOk": 2,
+      "rawFetchFail": 0,
+      "webSearchStandard": 17,
+      "webSearchExtended": 0,
+      "webFetchCount": 39
+     }
+    },
+    {
+     "runNumber": 77,
+     "date": "2026-12-14",
+     "path": "runs/077.json",
+     "newCandidateCount": 10,
+     "retrievalLog": {
+      "readmeOriginal": 10,
+      "pageSummary": 1,
+      "snippetOnly": 2,
+      "rawFetchOk": 8,
+      "rawFetchFail": 1,
+      "webSearchStandard": 16,
+      "webSearchExtended": 1,
+      "webFetchCount": 30
+     }
+    },
+    {
+     "runNumber": 78,
+     "date": "2026-12-21",
+     "path": "runs/078.json",
+     "newCandidateCount": 15,
+     "retrievalLog": {
+      "readmeOriginal": 15,
+      "pageSummary": 3,
+      "snippetOnly": 2,
+      "rawFetchOk": 15,
+      "rawFetchFail": 5,
+      "webSearchStandard": 15,
+      "webSearchExtended": 0,
+      "webFetchCount": 22
+     }
+    }
+   ],
+   "legacy": {
+    "path": "migration/legacy-pre-043.json",
+    "cardCount": 626,
+    "noteCount": 3
+   },
+   "publishedSet": {
+    "path": "published-set.json",
+    "activeCount": 1025,
+    "excludedCount": 16,
+    "count": 1025
+   },
+   "cumulativeStats": {
+    "total": 890,
+    "newInLatestRun": 15,
+    "review": 260,
+    "watch": 464,
+    "skipOrPass": 141,
+    "reject": 25,
+    "verdictCountsRaw": {
+     "review": 260,
+     "watch": 464,
+     "skip": 120,
+     "pass": 21,
+     "reject": 25
+    }
+   },
+   "pending": [
+    {
+     "owner_repo": "tyler-blaine-hall/rocq",
+     "url": "https://github.com/tyler-blaine-hall/rocq",
+     "detectedInRun": 73,
+     "retrievalTier": "スニペットのみ",
+     "reason": "規則(h) 未着手 — README 原文到達せず（検索スニペット（playbooks.com）のみ）"
+    },
+    {
+     "owner_repo": "PyMetr/pymetr",
+     "url": "https://github.com/PyMetr/pymetr",
+     "detectedInRun": 77,
+     "retrievalTier": "スニペットのみ",
+     "reason": "規則(h) 未着手 — README 原文到達せず（raw 失敗）"
+    },
+    {
+     "owner_repo": "szeider/leanback",
+     "url": "https://github.com/szeider/leanback",
+     "detectedInRun": 77,
+     "retrievalTier": "ページ要約",
+     "reason": "規則(h) 未着手 — README 原文到達せず（PyPI の説明のみ。GitHub の URL は推定で未確認、github.com が取得上限）"
+    },
+    {
+     "owner_repo": "KrystianYCSilva/lean-mcp",
+     "url": "https://github.com/KrystianYCSilva/lean-mcp",
+     "detectedInRun": 78,
+     "retrievalTier": "ページ要約",
+     "reason": "規則(h) 未着手 — README 原文到達せず（glama.ai の要約のみ、raw 失敗）"
+    },
+    {
+     "owner_repo": "ABLE-Labs/mcp",
+     "url": "https://github.com/ABLE-Labs/mcp",
+     "detectedInRun": 78,
+     "retrievalTier": "ページ要約",
+     "reason": "規則(h) 未着手 — README 原文到達せず（PyPI の説明のみ、raw 失敗）"
+    }
+   ]
+  },
+  "runs/078.json": {
+   "schemaVersion": 1,
+   "runNumber": 78,
+   "date": "2026-12-21",
+   "eyebrow": "rei-scout / discovery run — 2026-12-21（第78回）",
+   "h1": "コネクタ・計測ツール探索レポート",
+   "sub_html": "<p>今回の新着は <b>15 件</b>（要確認 2・観察 11・見送り 2・却下 0）。うち形式検証が 11 件、計測・ラボ自動化が 4 件。</p><p>注目：<b>InvariantHoldings/agda-mcp-server</b>（Agda を常駐させる MIT の MCP サーバ、有料 API 不要）、<b>zhehou/llm-isabelle</b>（Isabelle/HOL の LLM 誘導証明器、ローカル Ollama で動作）、<b>ejgallego/rocq-lsp</b>（前回 pending から README 到達。Rocq の LSP で MCP 対応は予定段階）。</p><p>取得経路：前回と同じく github.com 本体ではなく raw.githubusercontent.com の README で読めた（成功 15・失敗 5）。extended 検索は今回 0 回。</p>",
+   "gate_html": "<b>承認ゲート：</b>ここに並ぶのは候補の提示だけです。MCP サーバは接続した時点で任意のコードを実行できるため、導入するかどうかは必ず藤本さんが判断してください。完全な探索（star 数・最終更新の取得）はローカル PC の <code>python -m scout scan</code> が担当します。",
+   "legend_html": "<span><b>要確認</b> 先に人が見る</span><span><b>観察</b> 様子見</span><span><b>見送り</b> 今は使わない</span><span><b>却下</b> 危険・不適</span><span><b>赤い札</b> 重いリスク（curl | sh・ライセンス未指定・有料 API 必須など）</span>",
+   "score_note_html": "<b>スコアの意味：</b>0〜100 は「人が見る順番」の目安で、安全性の証明ではありません。README 原文を読めた候補だけを掲載し、形式検証の候補には有料 API・外部 LLM の要否を必ず書いています。",
+   "reading_points_html": "<p><b>第78回の読みどころ</b></p><ul><li>Agda 用 MCP が 2 件（InvariantHoldings 版は MIT・npm、DreamLinuxer 版は uv・ライセンス未指定）。どちらもローカル Agda だけで動く。</li><li>Rocq 系が 4 件（rocq-lsp・RocqStar・AutoRocq・Putnam2025-Rocq）。AutoRocq は OpenAI キー必須、RocqStar は LLM 要件とライセンスが README に無い。</li><li>Gödel's Poetry は既定設定が OpenAI（有料）だが、Ollama などのローカル構成も公式に用意されている。</li><li>TheoremForge は curl | sh・ライセンス未指定・外部 API 必須の三重で見送り。M2F はソース未公開のため見送り。</li></ul>",
+   "carry_over_html": "<p><b>pending から README に到達：</b>ejgallego/rocq-lsp（今回の新着に掲載）。</p><p><b>pending に継続：</b>tyler-blaine-hall/rocq（第73回から 6 回目。次回も読めなければ寿命 7 回で見送り pending として削除予定）、PyMetr/pymetr、szeider/leanback（raw 失敗が続く）。</p><p><b>pending に追加：</b>KrystianYCSilva/lean-mcp（glama の要約のみ、raw 失敗）、ABLE-Labs/mcp（PyPI の説明のみ、raw 失敗）。</p><p><b>既掲載で今回も検索に出たもの：</b>lean-lsp-mcp・lean-host-mcp・rocq-mcp・Isabelle-MCP・mcp-solver・各種 Z3 MCP・SCPI 系 MCP（lecroy-mcp ほか）など。新着には含めていません。</p>",
+   "sections_new": [
+    {
+     "heading_html": "新着 — 形式検証: Isabelle・Agda・Rocq・Lean の証明器と MCP<span class=\"n\">11</span>",
+     "rows_html": "<article class=\"row\" data-v=\"review\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/InvariantHoldings/agda-mcp-server\" target=\"_blank\" rel=\"noopener\">InvariantHoldings/agda-mcp-server</a></div><p class=\"desc\">Agda を --interaction-json で常駐させる状態保持型 MCP サーバ。ファイル読込・ゴール確認・case split・refine・型推論などを MCP ツールとして提供し、literate Agda にも対応。</p><div class=\"meta\"><span>発行元: 組織名義のアカウント（README 内の URL は LionOfJewdah 個人アカウントを指す）・サードパーティ</span><span>MIT／npm 公開（Node 24 以上）</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag ok\">有料 API 不要（ローカル Agda のみ）</span><span class=\"flag\">npm パッケージ：導入前に package.json の scripts を確認</span></div></div><div class=\"side\"><span class=\"chip\">要確認</span><div class=\"score\"><span class=\"v\">74</span><div class=\"bar\"><i style=\"width:74%\"></i></div></div></div></article><article class=\"row\" data-v=\"review\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/zhehou/llm-isabelle\" target=\"_blank\" rel=\"noopener\">zhehou/llm-isabelle</a></div><p class=\"desc\">Isabellm：Isabelle/HOL 用の LLM 誘導型自動証明器。LLM が tactic を提案し nitpick・quickcheck・sledgehammer と組み合わせる段階型 prover と、Isar 形式の証明骨格を立てて埋める planner を持つ（arXiv 2601.04653）。</p><div class=\"meta\"><span>発行元: 個人（Zhe Hou, Griffith University の論文著者）・サードパーティ</span><span>MIT</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag ok\">有料 API 不要：ローカル Ollama で動作（Gemini CLI は任意）</span><span class=\"flag\">手動セットアップ（requirements.txt＋Isabelle を PATH に）</span></div></div><div class=\"side\"><span class=\"chip\">要確認</span><div class=\"score\"><span class=\"v\">72</span><div class=\"bar\"><i style=\"width:72%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/ejgallego/rocq-lsp\" target=\"_blank\" rel=\"noopener\">ejgallego/rocq-lsp</a></div><p class=\"desc\">Rocq（旧 Coq）の Language Server。Flèche 検査エンジン上で増分・継続的な文書検査、ゴール表示、hover 型表示を提供し、コマンドライン検査器 fcc と programmatic API の petanque を同梱。rocq-mcp 等の土台。</p><div class=\"meta\"><span>発行元: rocq-community（Inria の E. J. Gallego Arias らが調整役）・コミュニティ公式</span><span>LGPL-2.1（または GPL-3+）／opam・nixpkgs</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag\">MCP 対応は README 上「upcoming」で未実装</span><span class=\"flag ok\">前回 pending から README 到達</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">66</span><div class=\"bar\"><i style=\"width:66%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/KellyJDavis/goedels-poetry\" target=\"_blank\" rel=\"noopener\">KellyJDavis/goedels-poetry</a></div><p class=\"desc\">Gödel&#x27;s Poetry：英文または Lean 4 の定理を受け取り、必要なら自動形式化し、難問を部分目標へ再帰分解して Lean 4 で検査済みの証明を作る多エージェント証明器（arXiv 2512.14252）。</p><div class=\"meta\"><span>発行元: 個人（Kelly J. Davis）・サードパーティ</span><span>Apache-2.0／PyPI</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">既定設定は OpenAI（有料 API キー必須）。Ollama・vLLM・LM Studio のローカル構成も用意</span><span class=\"flag\">kimina-ast-server setup が elan・Lean 4・mathlib4 を導入（15〜30 分）</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">62</span><div class=\"bar\"><i style=\"width:62%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/JetBrains-Research/rocqstar-agentic-system\" target=\"_blank\" rel=\"noopener\">JetBrains-Research/rocqstar-agentic-system</a></div><p class=\"desc\">RocqStar：Rocq の定理証明を行う多段エージェント（計画・実行・内省、マルチエージェント討論）。coq-lsp を包む MCP サーバ（mcpServer/）を同梱。CoqPilot ベンチで 60% と報告。</p><div class=\"meta\"><span>発行元: 組織（JetBrains Research）・研究コード</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">ライセンス未指定（README に記載なし）</span><span class=\"flag\">使用する LLM・有料 API の要否が README に記載なし</span><span class=\"flag\">導入手順の記載なし</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">60</span><div class=\"bar\"><i style=\"width:60%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/DreamLinuxer/agda-mcp\" target=\"_blank\" rel=\"noopener\">DreamLinuxer/agda-mcp</a></div><p class=\"desc\">agda --interaction-json を stdio で駆動する Agda 用 MCP サーバ。型検査・定義ジャンプ・case split・ゴール確認・自動証明探索を提供（Agda 2.8.0 で検証）。</p><div class=\"meta\"><span>発行元: 個人（DreamLinuxer）・サードパーティ</span><span>uv sync で導入</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">ライセンス未指定</span><span class=\"flag ok\">有料 API 不要（ローカル Agda と uv のみ）</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">58</span><div class=\"bar\"><i style=\"width:58%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/LLM4Rocq/Putnam2025-Rocq\" target=\"_blank\" rel=\"noopener\">LLM4Rocq/Putnam2025-Rocq</a></div><p class=\"desc\">Putnam 2025 の 12 問を Rocq で形式化・証明した成果物と検証スクリプト verify.py。Claude Code＋rocq-mcp で生成（arXiv 2603.20405）。</p><div class=\"meta\"><span>発行元: 組織（LLM4Rocq）・研究成果物</span><span>opam で Rocq 9.1.1 等を固定</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">ライセンス未指定（README に記載なし）</span><span class=\"flag ok\">検証自体は有料 API 不要（opam＋Python）</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">55</span><div class=\"bar\"><i style=\"width:55%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/NUS-Program-Verification/AutoRocq\" target=\"_blank\" rel=\"noopener\">NUS-Program-Verification/AutoRocq</a></div><p class=\"desc\">AutoRocq：Rocq 9.0 向けエージェント型証明器。CoqPyt 経由で計画・tactic 適用・文脈探索を繰り返し、Frama-C で C から抽出した定理でソフトウェア検証を行う（FSE 2026）。</p><div class=\"meta\"><span>発行元: 組織（NUS の研究グループ）・研究コード</span><span>GPL-3.0／商用の二重ライセンス</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">外部 LLM 必須：OPENAI_API_KEY 等（GPT-4.1 で 1 定理約 0.5 ドルと記載）</span><span class=\"flag\">Docker ビルド約 30 分</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">52</span><div class=\"bar\"><i style=\"width:52%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/meituan-longcat/LongCat-Flash-Prover\" target=\"_blank\" rel=\"noopener\">meituan-longcat/LongCat-Flash-Prover</a></div><p class=\"desc\">Lean 4 の自動形式化・証明用の 560B パラメータ MoE オープンウェイトモデル。MiniF2F-Test 97.1% と報告。SGLang／vLLM での配備ガイドあり。</p><div class=\"meta\"><span>発行元: 組織（Meituan LongCat チーム）・公式</span><span>重み MIT</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">README に「proprietary model」とも書かれ MIT 表記と矛盾</span><span class=\"flag\">560B MoE：個人 PC では実行困難（ハードウェア要件の記載なし）</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">45</span><div class=\"bar\"><i style=\"width:45%\"></i></div></div></div></article><article class=\"row\" data-v=\"skip\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/timechess/TheoremForge\" target=\"_blank\" rel=\"noopener\">timechess/TheoremForge</a></div><p class=\"desc\">TheoremForge：非形式の数学文を Lean 4 の定理と検証済み証明へ変換し、形式数学の訓練データを大量合成するエージェント型ワークフロー（arXiv 2601.17332）。</p><div class=\"meta\"><span>発行元: 個人研究者（中国人民大学の論文著者）・研究コード</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">curl | sh：uv と elan の公式インストーラをパイプ実行</span><span class=\"flag crit\">ライセンス未指定</span><span class=\"flag crit\">外部 LLM API キー必須（CLOSEAI_API_KEY 等）＋32B モデルを複数 GPU で</span></div></div><div class=\"side\"><span class=\"chip\">見送り</span><div class=\"score\"><span class=\"v\">35</span><div class=\"bar\"><i style=\"width:35%\"></i></div></div></div></article><article class=\"row\" data-v=\"skip\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/optsuite/M2F\" target=\"_blank\" rel=\"noopener\">optsuite/M2F</a></div><p class=\"desc\">M2F（Math-to-Formal）：教科書・論文規模の数学を検証可能な Lean プロジェクトへ変換する 2 段階エージェント枠組み。公開されているのは成果例とオンライン版 Quokka のみ。</p><div class=\"meta\"><span>発行元: 組織（optsuite、連絡先は北京大学ドメイン）</span><span>CC BY-NC 4.0</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">ソースコードは「後日公開」で未公開</span><span class=\"flag\">有料 API・外部 LLM の要否は README に記載なし</span></div></div><div class=\"side\"><span class=\"chip\">見送り</span><div class=\"score\"><span class=\"v\">30</span><div class=\"bar\"><i style=\"width:30%\"></i></div></div></div></article>",
+     "cardCount": 11
+    },
+    {
+     "heading_html": "新着 — 計測・ラボ自動化: SCPI ツールと Opentrons<span class=\"n\">4</span>",
+     "rows_html": "<article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/KRATSZ/LabScript-AI\" target=\"_blank\" rel=\"noopener\">KRATSZ/LabScript-AI</a></div><p class=\"desc\">LabscriptAI：自然言語のプロトコルから検証済み Opentrons Python スクリプトを生成・シミュレーションし、Opentrons Flex 実機では allow／ask／suspend の決定的ゲートで回復動作を制限する。Opentrons 用 MCP サーバ（Node）を同梱。</p><div class=\"meta\"><span>発行元: 個人または研究グループ（KRATSZ、論文著者 Gao Y. ら）</span><span>MIT</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">LLM API キー必須（DEEPSEEK_API_KEY または OpenAI 互換）。offline プロバイダは動作確認のみ</span><span class=\"flag\">実機ロボット制御を含む：導入判断は慎重に</span><span class=\"flag\">MCP 部分は npm install</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">60</span><div class=\"bar\"><i style=\"width:60%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/T-O-M-Tool-Oauto-Mationator/scpi-instrument-toolkit\" target=\"_blank\" rel=\"noopener\">T-O-M-Tool-Oauto-Mationator/scpi-instrument-toolkit</a></div><p class=\"desc\">オシロ・電源・DMM・ファンクションジェネレータ・SMU・TI USB-I2C を REPL／スクリプトで操作する Python ツールキット。14 台分のモック機器と CSV 記録を同梱。MCP・AI 機能はなし。</p><div class=\"meta\"><span>発行元: 組織名義（学生グループと見られる）・サードパーティ</span><span>git URL から pip</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">irm … | iex（PowerShell 版 curl | sh）のセットアップ一行が README にある</span><span class=\"flag crit\">ライセンス未指定</span><span class=\"flag\">実機は NI-VISA が必要</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">50</span><div class=\"bar\"><i style=\"width:50%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/Smithsonian/SCPI-Lab-Instruments\" target=\"_blank\" rel=\"noopener\">Smithsonian/SCPI-Lab-Instruments</a></div><p class=\"desc\">受信機ラボの計測器（Agilent DMM・PSG、Keithley 電源／SMU、R&amp;S スペアナ、Siglent オシロほか）を LAN 越しに SCPI で操作する Python パッケージ（README 上の名称は RxLab-Instruments）。</p><div class=\"meta\"><span>発行元: 組織（Smithsonian）・研究室内ツール</span><span>PyPI／git URL から pip</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">ライセンス未指定</span><span class=\"flag\">リポジトリ名と README の名称が不一致（改名の可能性）</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">48</span><div class=\"bar\"><i style=\"width:48%\"></i></div></div></div></article><article class=\"row\" data-v=\"watch\"><div class=\"stripe\"></div><div class=\"rbody\"><div class=\"name\"><span class=\"newbadge\">NEW</span><a href=\"https://github.com/0z0sk0/scpipy\" target=\"_blank\" rel=\"noopener\">0z0sk0/scpipy</a></div><p class=\"desc\">SCPIpy：SCPI のサーバ（AST を作るコマンドパーサ付き）と、pyVISA を包む非同期クライアントを作れる Python パッケージ。</p><div class=\"meta\"><span>発行元: 個人（0z0sk0）・サードパーティ</span><span>PyPI（pip install scpipy）</span><span>取得: README原文</span></div><div class=\"flags\"><span class=\"flag crit\">ライセンス未指定（README に記載なし）</span></div></div><div class=\"side\"><span class=\"chip\">観察</span><div class=\"score\"><span class=\"v\">45</span><div class=\"bar\"><i style=\"width:45%\"></i></div></div></div></article>",
+     "cardCount": 4
+    }
+   ],
+   "newCandidates": [
+    {
+     "owner_repo": "zhehou/llm-isabelle",
+     "url": "https://github.com/zhehou/llm-isabelle",
+     "score": 72,
+     "verdict": "review",
+     "chip": "要確認",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "InvariantHoldings/agda-mcp-server",
+     "url": "https://github.com/InvariantHoldings/agda-mcp-server",
+     "score": 74,
+     "verdict": "review",
+     "chip": "要確認",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "ejgallego/rocq-lsp",
+     "url": "https://github.com/ejgallego/rocq-lsp",
+     "score": 66,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "JetBrains-Research/rocqstar-agentic-system",
+     "url": "https://github.com/JetBrains-Research/rocqstar-agentic-system",
+     "score": 60,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "LLM4Rocq/Putnam2025-Rocq",
+     "url": "https://github.com/LLM4Rocq/Putnam2025-Rocq",
+     "score": 55,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "KellyJDavis/goedels-poetry",
+     "url": "https://github.com/KellyJDavis/goedels-poetry",
+     "score": 62,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "NUS-Program-Verification/AutoRocq",
+     "url": "https://github.com/NUS-Program-Verification/AutoRocq",
+     "score": 52,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "meituan-longcat/LongCat-Flash-Prover",
+     "url": "https://github.com/meituan-longcat/LongCat-Flash-Prover",
+     "score": 45,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "timechess/TheoremForge",
+     "url": "https://github.com/timechess/TheoremForge",
+     "score": 35,
+     "verdict": "skip",
+     "chip": "見送り",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "optsuite/M2F",
+     "url": "https://github.com/optsuite/M2F",
+     "score": 30,
+     "verdict": "skip",
+     "chip": "見送り",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "DreamLinuxer/agda-mcp",
+     "url": "https://github.com/DreamLinuxer/agda-mcp",
+     "score": 58,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "KRATSZ/LabScript-AI",
+     "url": "https://github.com/KRATSZ/LabScript-AI",
+     "score": 60,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "T-O-M-Tool-Oauto-Mationator/scpi-instrument-toolkit",
+     "url": "https://github.com/T-O-M-Tool-Oauto-Mationator/scpi-instrument-toolkit",
+     "score": 50,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "Smithsonian/SCPI-Lab-Instruments",
+     "url": "https://github.com/Smithsonian/SCPI-Lab-Instruments",
+     "score": 48,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    },
+    {
+     "owner_repo": "0z0sk0/scpipy",
+     "url": "https://github.com/0z0sk0/scpipy",
+     "score": 45,
+     "verdict": "watch",
+     "chip": "観察",
+     "retrieval_tier": "README原文"
+    }
+   ]
   }
+ }
 }
