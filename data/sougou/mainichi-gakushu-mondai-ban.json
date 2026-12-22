@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/KfxAq4owskFD6k7yVXGcey",
- "exported_at": "2026-12-21T23:33:13+09:00",
+ "exported_at": "2026-12-22T11:23:41+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 3,
-  "last_updated": "2026-12-21",
-  "note": "問題は日付からコードで作るため、問題本体は含まれない（難易度の表などの定数のみ）。"
+  "last_updated": "2026-12-22",
+  "note": "問題は日付からコードで作るため、問題本体は含まれない（難易度の表などの定数のみ）。前回から変化なし。"
  },
  "data": {
   "LV": {

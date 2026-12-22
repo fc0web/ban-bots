@@ -4,15 +4,51 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-21T23:33:13+09:00",
+ "exported_at": "2026-12-22T11:23:41+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-21",
-  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-21。"
+  "last_updated": "2026-12-22",
+  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-22。件数は前回と同じ。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2610.34803",
+    "title": "An event is a set, not a number: building the algebra of events before the probability measure in a school progression",
+    "authors": "Vincent Tariel-Adam",
+    "date": "2026-10-27",
+    "cat": "math.HO",
+    "note": "30 pages, 5 figures, 7 tables",
+    "para": {
+     "ja": "学校の確率の学習で、確率の値を教える前に「事象は集合である」という見方とその演算を先に積み上げる順序を提案した論文。",
+     "en": "A paper proposing that school probability first build up events as sets and their operations, before assigning probability values."
+    },
+    "ex": null,
+    "use": {
+     "ja": "さいころの出る目で「偶数」「3以上」などの事象を集合として書かせ、和・共通部分・補集合を作ってから、その後で確率を付けさせる。",
+     "en": "Have students write dice events such as 'even' or 'at least 3' as sets, form unions, intersections and complements, and only then assign probabilities."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "17772204",
+    "title": "New Trends in Mathematics, Computer and Science Education",
+    "authors": "All Sciences Academy",
+    "date": "2025-11-30",
+    "cat": "Book",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学・コンピュータ・理科の教育の新しい流れを集めた本。",
+     "en": "A book collecting new directions in mathematics, computer and science education."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で章を一つずつ分担して読み、自分の教科で翌週に試せる工夫を一つずつ発表し合う。",
+     "en": "In teacher training, split the chapters among participants and have each present one idea they could try in their own subject the following week."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2511.11445",
@@ -479,42 +515,6 @@
     "use": {
      "ja": "y = a·x² の a をスライダーで動かし、グラフの変化を言葉にさせてから、a を含んだまま微分させる。",
      "en": "Let students move a in y = a·x² with a slider, describe the change in words, then differentiate while keeping a as a letter."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2510.12902",
-    "title": "Teaching Mathematics and Sustainability (A narration of a rough journey)",
-    "authors": "Henrik Shahgholian",
-    "date": "2025-10-14",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "数学と持続可能性を結びつけて教えようとした経験を、苦労も含めて語った記録。",
-     "en": "A first-person account, difficulties included, of trying to teach mathematics together with sustainability."
-    },
-    "ex": null,
-    "use": {
-     "ja": "身近なごみの量や電気の使用量のデータで簡単な増え方のモデルを作らせ、数学が環境の話にどこまで使えるかを話し合う。",
-     "en": "Have students build a simple growth model from local waste or electricity data and discuss how far mathematics can inform environmental questions."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "17896892",
-    "title": "Towards a Digital Frontier: Exploring Challenges and Opportunities in ICT Integration for Mathematics Learning",
-    "authors": "Kahkashan Qaisar, Dr. Danish Nadim",
-    "date": "2025-12-10",
-    "cat": "Journal article",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "数学の学習に情報通信機器を取り入れるときの難しさと可能性を検討した論文。",
-     "en": "An article weighing the difficulties and possibilities of bringing digital technology into mathematics learning."
-    },
-    "ex": null,
-    "use": {
-     "ja": "一つの単元で端末を使う時間と使わない時間を分け、どちらで理解が進んだかを生徒に振り返らせる。",
-     "en": "Split one unit into device and no-device sessions and have students reflect on which helped their understanding more."
     }
    },
    {

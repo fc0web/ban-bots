@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/RFVCdi8YXYwCXYzEzqwqub",
- "exported_at": "2026-12-21T23:33:13+09:00",
+ "exported_at": "2026-12-22T11:23:41+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 8,
   "last_updated": "2026-11-16",
-  "note": "資格 8 件の台帳。例題は日付からコードで作るため、問題本体は含まれない。"
+  "note": "資格 8 件の台帳。例題は日付からコードで作るため、問題本体は含まれない。前回から変化なし。"
  },
  "data": {
   "LEDGER": [
