@@ -1,0 +1,54 @@
+{
+  "ban": "game-ban",
+  "fetch_stats": {
+    "after_filter": 3,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 3,
+        "raw": 15
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 15,
+    "seen_previously": 2
+  },
+  "fetched_at": "2026-12-22T12:26:41+09:00",
+  "params": {
+    "categories": [
+      "cs.GT",
+      "cs.AI",
+      "math.CO"
+    ],
+    "keywords": [
+      "strongly solved",
+      "weakly solved",
+      "endgame tablebase",
+      "retrograde analysis"
+    ],
+    "limit": 15,
+    "reldate": 365,
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Jonathan Rosenthal",
+        "Ananth Shreekumar",
+        "Ruoyu Song",
+        "Raymond Muller",
+        "Zengxiang Lei",
+        "Z. Berkay Celik"
+      ],
+      "category": "cs.AI",
+      "date": "2026-12-18T17:59:10Z",
+      "id": "http://arxiv.org/abs/2612.31237v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31237v1",
+      "source": "arxiv",
+      "title": "Discovery of Adversarial Endgame Chess Positions",
+      "url": "https://arxiv.org/abs/2612.31237v1"
+    }
+  ],
+  "source": "arxiv"
+}

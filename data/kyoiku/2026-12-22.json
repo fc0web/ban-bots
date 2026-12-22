@@ -1,0 +1,188 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 12,
+    "newly_added_this_run": 12,
+    "raw_fetched": 30,
+    "seen_previously": 18
+  },
+  "fetched_at": "2026-12-22T12:26:46+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Kiumars Kaveh",
+        "Vijay Patankar"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-18T15:08:14Z",
+      "id": "http://arxiv.org/abs/2612.30941v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.30941v1",
+      "source": "arxiv",
+      "title": "Ideal elements in mathematics and Persian Sufi poetry",
+      "url": "https://arxiv.org/abs/2612.30941v1"
+    },
+    {
+      "authors": [
+        "John C. Baez"
+      ],
+      "category": "math-ph",
+      "date": "2026-12-18T10:04:13Z",
+      "id": "http://arxiv.org/abs/2612.30424v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.30424v1",
+      "source": "arxiv",
+      "title": "This Week's Finds in Mathematical Physics (151-200)",
+      "url": "https://arxiv.org/abs/2612.30424v1"
+    },
+    {
+      "authors": [
+        "STORM, JEREMY"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-15",
+      "id": "25511739",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Existence and Evolution of the Infinite Galactic Universe: The Energy-Envelope of the Infinite Unoverse, and Its Electromagnetic Gravitational Angular Current as the Governing Theory of Space, Time, and Reality",
+      "url": "https://zenodo.org/records/25511739"
+    },
+    {
+      "authors": [
+        "Li, Manhua"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-22",
+      "id": "25511174",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication package for \"Does Funding for Small, Remote Schools Reach Staff? Evidence from England's 2022 Sparsity Funding Reform\"",
+      "url": "https://zenodo.org/records/25511174"
+    },
+    {
+      "authors": [
+        "Reed, W. Robert",
+        "Tipton, Elizabeth",
+        "Bartoš, František"
+      ],
+      "category": "Software",
+      "date": "2026-12-22",
+      "id": "25511461",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Protocol for Meta-Analysis with Dependent Effect Sizes",
+      "url": "https://zenodo.org/records/25511461"
+    },
+    {
+      "authors": [
+        "Truong, Hai Bang"
+      ],
+      "category": "Software",
+      "date": "2026-12-22",
+      "id": "25511079",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Replication materials: Does Going Back to a Prerequisite Help After an Error? A Three-Stage Audit of Prerequisite Advice in an Adaptive Mathematics Platform",
+      "url": "https://zenodo.org/records/25511079"
+    },
+    {
+      "authors": [
+        "Martínez Román, Rosana",
+        "Rodríguez Castro, Yolanda"
+      ],
+      "category": "Book",
+      "date": "2025",
+      "id": "25507822",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "La educación social en el sistema educativo: de la teoría a la práctica",
+      "url": "https://zenodo.org/records/25507822"
+    },
+    {
+      "authors": [
+        "Horta-Rangel, Francisco Antonio",
+        "De Arcia-Solís, Roberto",
+        "Calderón-Rivas, Luis Eduardo",
+        "Díaz-Cuesta, Roberto"
+      ],
+      "category": "Software",
+      "date": "2026-12-22",
+      "id": "25509512",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code and data for \"Why does glass break and steel bend? A length that links the atomic bond to Griffith's equation\"",
+      "url": "https://zenodo.org/records/25509512"
+    },
+    {
+      "authors": [
+        "Baladi, Samir"
+      ],
+      "category": "Software",
+      "date": "2026-12-21",
+      "id": "25484738",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Q-EPISTEMIC: Epistemic Limits of Large Language Models under Quantum Measurement Uncertainty",
+      "url": "https://zenodo.org/records/25484738"
+    },
+    {
+      "authors": [
+        "Zeng, Boyi"
+      ],
+      "category": "Software",
+      "date": "2026-12-22",
+      "id": "25510947",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Replication code for: Beyond the mean and beyond the sample: predictive dispersion and external-validity transportability of autonomy-supportive physical education",
+      "url": "https://zenodo.org/records/25510947"
+    },
+    {
+      "authors": [
+        "Telles, Yan Alves de Matos"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-18",
+      "id": "25510544",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Business Intelligence na Educação Gerencial: Construção e Avaliação de um Painel Analítico Multinível para Apoio Decisório",
+      "url": "https://zenodo.org/records/25510544"
+    },
+    {
+      "authors": [
+        "Shri. Nishant Ramnath Kute",
+        "Dr. Sujata Gadakh"
+      ],
+      "category": "Journal",
+      "date": "2026-12-07",
+      "id": "25510652",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TECHNOLOGY-DRIVEN AND SUSTAINABLE MARKETING STRATEGIES ADOPTED BY STOCKBROKERS: PROMOTING FINANCIAL INCLUSION AND INVESTOR PARTICIPATION IN THE STOCK MARKET – A STUDY WITH SPECIAL REFERENCE TO NASHIK DISTRICT",
+      "url": "https://zenodo.org/records/25510652"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

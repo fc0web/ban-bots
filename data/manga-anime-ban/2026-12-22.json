@@ -1,23 +1,23 @@
 {
   "ban": "manga-anime-ban",
   "fetch_stats": {
-    "after_filter": 8,
+    "after_filter": 10,
     "by_source": {
       "arxiv": {
-        "after_filter": 2,
+        "after_filter": 3,
         "raw": 15
       },
       "rss": {
-        "after_filter": 6,
+        "after_filter": 7,
         "raw": 10
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
+    "new_today": 2,
+    "newly_added_this_run": 2,
     "raw_fetched": 25,
     "seen_previously": 8
   },
-  "fetched_at": "2026-11-22T11:30:00+09:00",
+  "fetched_at": "2026-12-22T12:26:50+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -59,8 +59,38 @@
       ],
       "include_keywords": [],
       "limit_per_feed": 10
-    }
+    },
+    "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "wakamatsu"
+      ],
+      "category": "Info",
+      "date": "Mon, 21 Dec 2026 08:30:14 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "id": "https://aja.gr.jp/?p=2841",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "【活動報告】東京都予算編成に関する要望書を提出しました（令和９年度）",
+      "url": "https://aja.gr.jp/info/2841"
+    },
+    {
+      "authors": [
+        "wakamatsu"
+      ],
+      "category": "Info",
+      "date": "Fri, 18 Dec 2026 08:15:49 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "id": "https://aja.gr.jp/?p=2822",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "【お知らせ】年末年始休業について",
+      "url": "https://aja.gr.jp/info/2822"
+    }
+  ],
   "source": "arxiv+rss"
 }

@@ -1,9 +1,39 @@
 {
   "ban": "manga-anime-ban",
   "cap": 50,
-  "count": 3,
-  "generated_at": "2026-12-21T10:28:59+09:00",
+  "count": 5,
+  "generated_at": "2026-12-22T12:26:50+09:00",
   "records": [
+    {
+      "authors": [
+        "wakamatsu"
+      ],
+      "category": "Info",
+      "date": "Mon, 21 Dec 2026 08:30:14 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "first_seen_date": "2026-12-22",
+      "id": "https://aja.gr.jp/?p=2841",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "【活動報告】東京都予算編成に関する要望書を提出しました（令和９年度）",
+      "url": "https://aja.gr.jp/info/2841"
+    },
+    {
+      "authors": [
+        "wakamatsu"
+      ],
+      "category": "Info",
+      "date": "Fri, 18 Dec 2026 08:15:49 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "first_seen_date": "2026-12-22",
+      "id": "https://aja.gr.jp/?p=2822",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "【お知らせ】年末年始休業について",
+      "url": "https://aja.gr.jp/info/2822"
+    },
     {
       "authors": [
         "Qin Sun"
@@ -49,5 +79,5 @@
       "url": "https://aja.gr.jp/info/2817"
     }
   ],
-  "total_before_cap": 3
+  "total_before_cap": 5
 }

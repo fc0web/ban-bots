@@ -1,8 +1,28 @@
 {
   "ban": "game-ban",
   "cap": 50,
-  "count": 0,
-  "generated_at": "2026-12-21T10:28:51+09:00",
-  "records": [],
-  "total_before_cap": 0
+  "count": 1,
+  "generated_at": "2026-12-22T12:26:41+09:00",
+  "records": [
+    {
+      "authors": [
+        "Jonathan Rosenthal",
+        "Ananth Shreekumar",
+        "Ruoyu Song",
+        "Raymond Muller",
+        "Zengxiang Lei",
+        "Z. Berkay Celik"
+      ],
+      "category": "cs.AI",
+      "date": "2026-12-18T17:59:10Z",
+      "first_seen_date": "2026-12-22",
+      "id": "http://arxiv.org/abs/2612.31237v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31237v1",
+      "source": "arxiv",
+      "title": "Discovery of Adversarial Endgame Chess Positions",
+      "url": "https://arxiv.org/abs/2612.31237v1"
+    }
+  ],
+  "total_before_cap": 1
 }
