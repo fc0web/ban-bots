@@ -4,11 +4,11 @@
  "kind": "検査票",
  "scope": "summary",
  "source_artifact": "https://claude.ai/artifact/WsfMFZC2qfhv1gzDThGs2Z",
- "exported_at": "2026-12-22T11:23:41+09:00",
+ "exported_at": "2026-12-23T11:23:41+09:00",
  "summary": {
   "verdict": "注意",
   "count": null,
-  "last_updated": "2026-12-22",
-  "note": "Round 127、総合判定 注意（正常 21・異常 2）。日次スナップショットが 8 回続けて未生成。"
+  "last_updated": "2026-12-23",
+  "note": "Round 128、総合判定 注意（正常 20・注意 1・異常 2）。get_theory が 1 回無応答、日次スナップショットは 9 回続けて未生成。"
  }
 }

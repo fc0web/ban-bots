@@ -4,15 +4,69 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-22T11:23:41+09:00",
+ "exported_at": "2026-12-23T11:23:41+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-22",
-  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-22。件数は前回と同じ。"
+  "last_updated": "2026-12-23",
+  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-23。件数は前回と同じで、3 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2512.18418",
+    "title": "Development of Testing Methodology in Mathematics Education in the Context of Digitalization",
+    "authors": "I. V. Orlovskyi, O. A. Tymoshenko",
+    "date": "2025-12-20",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "デジタル化が進む中で、数学の授業で使うテストの作り方・進め方をどう発展させるかを扱った論文。",
+     "en": "A paper on how the design and use of tests in mathematics teaching can be developed as classrooms go digital."
+    },
+    "ex": null,
+    "use": {
+     "ja": "同じ単元の紙のテストとオンライン小テストを生徒と見比べ、どちらがどんな力を測っているかを話し合う。",
+     "en": "Have students compare a paper test and an online quiz on the same unit and discuss which skills each one actually measures."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "24674397",
+    "title": "Mathematics Learning: A Shared SIG Vision for Meaningful Learning in Engineering Education",
+    "authors": "Deolinda Maria L. Dias Rasteiro, Kathrin Thiele, Marie Demlova et al.",
+    "date": "2026-11-30",
+    "cat": "Conference paper",
+    "note": "CC BY-NC-SA 4.0",
+    "para": {
+     "ja": "工学部の数学の学びで「外せないもの」を、研究会の参加者が一緒に考えて出し合った記録。",
+     "en": "A record of a workshop where members of a special interest group jointly worked out what is essential in mathematics learning for engineering students."
+    },
+    "ex": null,
+    "use": {
+     "ja": "工学系の学生に「この数学だけは手放せない」と思う項目を三つ書かせ、班で比べて共通点を探す。",
+     "en": "Ask engineering students to write the three pieces of mathematics they consider indispensable, then compare in groups to find common ground."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "23086717",
+    "title": "Innovative Educational Practices in Teaching, Learning, and Evaluation Mathematics",
+    "authors": "M.Sindhu; S.Chandra Kumar",
+    "date": "2026-08-31",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の教え方・学び方・評価の仕方について、新しい実践のやり方をまとめた論文。",
+     "en": "A paper surveying new practices for teaching, learning and assessing mathematics."
+    },
+    "ex": null,
+    "use": {
+     "ja": "反転授業の短い動画を一本予習させ、授業では評価表を使って生徒同士で解き方を見合う。",
+     "en": "Assign one short flipped-classroom video before class, then use a rubric in class for students to review each other’s solutions."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2610.34803",
@@ -461,60 +515,6 @@
     "use": {
      "ja": "方程式の解を二分法とニュートン法の両方で近似させ、何回で何桁合うかを表にして比べさせる。",
      "en": "Have students approximate a root by both bisection and Newton's method and tabulate how many correct digits each gains per step."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "24034533",
-    "title": "Maths Meets Code: Teaching Calculus, Trigonometry and Logarithms with Data, Technology and Real Life",
-    "authors": "Firdous, Jannathul",
-    "date": "2026-11-07",
-    "cat": "Book",
-    "note": "CC BY-NC-ND 4.0",
-    "para": {
-     "ja": "微積分・三角関数・対数を、実際のデータやコンピュータの道具と結びつけて教えるための中等教育の教員向けの本。",
-     "en": "A book for secondary teachers on teaching calculus, trigonometry and logarithms by linking them to real data and computing tools."
-    },
-    "ex": null,
-    "use": {
-     "ja": "スマートフォンで測った振り子の動きのデータに正弦関数を当てはめさせ、周期と振幅を読み取らせる。",
-     "en": "Have students fit a sine function to pendulum data recorded on a phone and read off the period and amplitude."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "22768295",
-    "title": "Методика навчання математики в ЗВО: теорія, технології та практика» для здобувачів вищої освіти другого (магістерського) рівня спеціальності А4.08 Середня освіта (Фізика та астрономія), ОК 5, А4.04 Середня освіта (Математика), ОК 9 : навчальний посібник",
-    "authors": "Задоріна, Ольга; Моторіна, Валентина; Папач, Ольга",
-    "date": "2026-09-15",
-    "cat": "Book",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "大学で数学をどう教えるかの理論・方法・実践を、教員養成の修士課程の学生向けにまとめたウクライナ語の教科書。",
-     "en": "A Ukrainian-language textbook for master's students in teacher education on the theory, methods and practice of teaching university mathematics."
-    },
-    "ex": null,
-    "use": {
-     "ja": "同じ線形代数の一題を「講義型」と「演習先行型」で教える計画を二通り書かせ、利点と欠点を比べさせる。",
-     "en": "Have trainee teachers write two plans for the same linear algebra problem, lecture-first and practice-first, and compare their strengths and weaknesses."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2510.00223",
-    "title": "A case for teaching about parameters in calculus courses",
-    "authors": "Juliana Belding, Keaton Quinn",
-    "date": "2025-09-30",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "微積分の授業で、式の中の「パラメータ（定数のように見えて動かせる文字）」を正面から教えるべきだと主張する論考。",
-     "en": "An essay arguing that calculus courses should explicitly teach parameters, the letters that look fixed but can be varied."
-    },
-    "ex": null,
-    "use": {
-     "ja": "y = a·x² の a をスライダーで動かし、グラフの変化を言葉にさせてから、a を含んだまま微分させる。",
-     "en": "Let students move a in y = a·x² with a slider, describe the change in words, then differentiate while keeping a as a letter."
     }
    },
    {
