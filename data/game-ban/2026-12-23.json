@@ -1,0 +1,49 @@
+{
+  "ban": "game-ban",
+  "fetch_stats": {
+    "after_filter": 4,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 4,
+        "raw": 15
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 15,
+    "seen_previously": 3
+  },
+  "fetched_at": "2026-12-23T11:43:04+09:00",
+  "params": {
+    "categories": [
+      "cs.GT",
+      "cs.AI",
+      "math.CO"
+    ],
+    "keywords": [
+      "strongly solved",
+      "weakly solved",
+      "endgame tablebase",
+      "retrograde analysis"
+    ],
+    "limit": 15,
+    "reldate": 365,
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "David Y. Liu"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-20T15:09:14Z",
+      "id": "http://arxiv.org/abs/2612.35534v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.35534v1",
+      "source": "arxiv",
+      "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+      "url": "https://arxiv.org/abs/2612.35534v1"
+    }
+  ],
+  "source": "arxiv"
+}

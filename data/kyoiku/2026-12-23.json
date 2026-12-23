@@ -1,0 +1,193 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
+  },
+  "fetched_at": "2026-12-23T11:43:09+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Pablo Diniz Batista"
+      ],
+      "category": "cond-mat.stat-mech",
+      "date": "2026-12-20T12:17:07Z",
+      "id": "http://arxiv.org/abs/2612.33184v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33184v1",
+      "source": "arxiv",
+      "title": "Before reaching infinity: the Tsallis logarithm as a finite stage of the Briggs-Halley construction",
+      "url": "https://arxiv.org/abs/2612.33184v1"
+    },
+    {
+      "authors": [
+        "Chuan-Shen Hu"
+      ],
+      "category": "math.AT",
+      "date": "2026-12-20T08:31:03Z",
+      "id": "http://arxiv.org/abs/2612.33017v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33017v1",
+      "source": "arxiv",
+      "title": "The Bottleneck Distance: Clarifications, Examples, and Limitations",
+      "url": "https://arxiv.org/abs/2612.33017v1"
+    },
+    {
+      "authors": [
+        "Romain Speciel"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-16T22:21:50Z",
+      "id": "http://arxiv.org/abs/2612.31902v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31902v1",
+      "source": "arxiv",
+      "title": "The Bessel and Basel problems",
+      "url": "https://arxiv.org/abs/2612.31902v1"
+    },
+    {
+      "authors": [
+        "Ruxshona Rakhmonova Umidovna Samarkand State Pedagogical Institute Theory and Methodology of Education and Upbringing  (Primary Education) Programme First-Year Master's Student"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549942",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODOLOGY FOR DEVELOPING INDEPENDENT LEARNING SKILLS IN GRADE 2 PUPILS THROUGH METACOGNITIVE STRATEGIES",
+      "url": "https://zenodo.org/records/25549942"
+    },
+    {
+      "authors": [
+        "KONG, Tak-kwan"
+      ],
+      "category": "Presentation",
+      "date": "2011-02-23",
+      "id": "25549591",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Geriatric Services in Princess Margaret Hospital, the Cradle of Geriatrics in Hong Kong",
+      "url": "https://zenodo.org/records/25549591"
+    },
+    {
+      "authors": [
+        "Marjona Suvanova Samarkand State Pedagogical Institute, \"Theory and Methodology of Education and Upbringing\"  (Primary Education) Programme, First-Year Master's Student, Group 103"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549903",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "USING DIFFERENTIATED TASKS TO DEVELOP INCLUSIVE COLLABORATION IN GRADE 2 MATHEMATICS LESSONS",
+      "url": "https://zenodo.org/records/25549903"
+    },
+    {
+      "authors": [
+        "Asrorova Shaxzoda Asliddinovna 1st-year Master's student in the field of \"Theory and Methodology of Education and Upbringing\" (Primary Education) at SamDPI"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549867",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING PRIMARY SCHOOL PUPILS' VISUAL THINKING THROUGH INFOGRAPHIC TASKS",
+      "url": "https://zenodo.org/records/25549867"
+    },
+    {
+      "authors": [
+        "Samandarova Tursunoy Abror qizi Master's student, Specialty of Theory and Methodology of Education and Upbringing, Samarkand State Pedagogical Institute"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549839",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' CREATIVE THINKING THROUGH POETIC WORKS (A CASE STUDY OF GRADE 4)",
+      "url": "https://zenodo.org/records/25549839"
+    },
+    {
+      "authors": [
+        "Truong, Hai Bang"
+      ],
+      "category": "Software",
+      "date": "2026-12-23",
+      "id": "25549567",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Traceable Fuzzy Consensus for Graded Prerequisite Graphs in Tutoring Systems: Construction, Provenance and an Empirical Audit",
+      "url": "https://zenodo.org/records/25549567"
+    },
+    {
+      "authors": [
+        "Connor, Andy M."
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549755",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Research Design: A Grammar-Based Pattern Approach",
+      "url": "https://zenodo.org/records/25549755"
+    },
+    {
+      "authors": [
+        "Abduraximova Damira Farruxovna Samarkand State Pedagogical Institute, \"Theory and Methodology of Education and Upbringing\" (Primary Education) Programme, First-Year Master's Student"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549788",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "IMPROVING THE METHODOLOGY OF USING ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN NATIVE LANGUAGE TEACHING IN PRIMARY GRADES",
+      "url": "https://zenodo.org/records/25549788"
+    },
+    {
+      "authors": [
+        "Khayrullayev Sevinch Izzatillo qizi 1st-year Master's student in the field of \"Theory and Methodology of Education and Upbringing\" (Primary Education) at SamDPI"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549747",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AGE-SPECIFIC CHARACTERISTICS, STRUCTURAL COMPONENTS, AND DEVELOPMENT INDICATORS OF CRITICAL THINKING IN FOURTH-GRADE STUDENTS",
+      "url": "https://zenodo.org/records/25549747"
+    },
+    {
+      "authors": [
+        "Norbutayeva Nodira Muzaffar qizi Master's Student in Theory and Methodology of Education  and Upbringing (Primary Education),  Samarkand State Pedagogical Institute"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "id": "25549711",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE EDUCATIONAL SIGNIFICANCE OF ORAL FOLK ART GENRES AND OPPORTUNITIES FOR TEACHING THEM IN PRIMARY EDUCATION USING ARTIFICIAL INTELLIGENCE TOOLS",
+      "url": "https://zenodo.org/records/25549711"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

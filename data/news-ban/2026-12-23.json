@@ -1,0 +1,324 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 204,
+    "by_source": {
+      "rss": {
+        "after_filter": 204,
+        "raw": 204
+      }
+    },
+    "new_today": 21,
+    "newly_added_this_run": 21,
+    "raw_fetched": 204,
+    "seen_previously": 19
+  },
+  "fetched_at": "2026-12-23T11:43:14+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-22T15:30:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048615@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)",
+      "url": "https://www.caa.go.jp/notice/entry/048615/"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-23T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78267.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第７回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78267.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-23T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-iryouanzentaisakusenmonkan.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（医療安全対策専門官）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-iryouanzentaisakusenmonkan.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-23T10:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kokusaikakokusaihokenkyouryokusitsusyusa.0007html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（任期付職員（国際課国際保健・協力室主査）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kokusaikakokusaihokenkyouryokusitsusyusa.0007html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-23T09:52:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78278.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第３９回厚生科学審議会がん登録部会（資料）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78278.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-23T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-nenkinkyoku01.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（期間業務職員（年金局）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-nenkinkyoku01.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-23T08:30:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "毎月勤労統計調査ー2026（令和８）年10月分結果確報",
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-22T21:12:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_021225156_00117.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第230回労働政策審議会職業安定分科会を開催します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_021225156_00117.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-22T21:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78235.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "労働政策審議会勤労者生活分科会とりまとめ文書",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78235.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-22T20:05:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78276.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第７回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78276.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-22T14:21:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
+      "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000133.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計局総務課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000133.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000132.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計局総務課（障害者雇用） 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000132.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000131.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計局総務課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000131.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban04_04000359.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "総合通信基盤局データ通信課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban04_04000359.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "国際戦略局国際協力課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "国際戦略局国際戦略課国際機関室 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban15_04000574.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "総合通信基盤局電波部 基幹・衛星移動通信課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban15_04000574.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban01_04000339.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "総合通信基盤局総務課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban01_04000339.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02ryutsu14_04000237.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "情報流通行政局郵政行政部郵便課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02ryutsu14_04000237.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-23T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000153.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "国際戦略局国際戦略課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000153.html"
+    }
+  ],
+  "source": "rss"
+}

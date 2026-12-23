@@ -1,8 +1,8 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 22,
-  "generated_at": "2026-12-22T12:26:59+09:00",
+  "count": 21,
+  "generated_at": "2026-12-23T11:43:23+09:00",
   "records": [
     {
       "authors": [
@@ -411,35 +411,7 @@
       "source": "pubmed",
       "title": "Socio-ecological perspective and ethnobotanical significance of timber-yielding plants in the ritual practices of Jagannath temple, Puri, India.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099569/"
-    },
-    {
-      "authors": [
-        "Eche-Ugwu IJ",
-        "Herold BT",
-        "Aronowitz T",
-        "Jackson AJ",
-        "White-Hammond GE",
-        "Bullock K",
-        "Asley A",
-        "Jette N",
-        "Edson J",
-        "Milomoe N",
-        "Arciprete EB",
-        "Umaretiya PJ",
-        "Wolfe J",
-        "Feraco AM"
-      ],
-      "category": "Journal of pain and symptom management",
-      "date": "2026 Nov 20",
-      "first_seen_date": "2026-11-22",
-      "id": "pubmed:43064322",
-      "license": "",
-      "mark": "未測",
-      "query": "divination",
-      "source": "pubmed",
-      "title": "ACCOMPANI: A Psychosocial Nurse Intervention for African American Families in Pediatric Oncology.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43064322/"
     }
   ],
-  "total_before_cap": 22
+  "total_before_cap": 21
 }

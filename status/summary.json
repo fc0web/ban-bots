@@ -3,32 +3,32 @@
     "fx-ban": {
       "after_filter": 4,
       "new": 0,
-      "raw": 93
+      "raw": 97
     },
     "game-ban": {
-      "after_filter": 3,
+      "after_filter": 4,
       "new": 1,
       "raw": 15
     },
     "kokoku-ban": {
       "after_filter": 0,
       "new": 0,
-      "raw": 200
+      "raw": 204
     },
     "kyoiku": {
       "after_filter": 30,
-      "new": 12,
+      "new": 13,
       "raw": 30
     },
     "manga-anime-ban": {
       "after_filter": 10,
-      "new": 2,
+      "new": 0,
       "raw": 25
     },
     "news-ban": {
-      "after_filter": 200,
-      "new": 22,
-      "raw": 200
+      "after_filter": 204,
+      "new": 21,
+      "raw": 204
     },
     "puzzle-ban": {
       "after_filter": 4,
@@ -36,9 +36,9 @@
       "raw": 20
     },
     "senkou-kenkyuu-kanshi": {
-      "after_filter": 45,
-      "new": 30,
-      "raw": 45
+      "after_filter": 46,
+      "new": 31,
+      "raw": 46
     },
     "uranai": {
       "after_filter": 8,
@@ -49,14 +49,14 @@
   "disabled": 3,
   "forecast": {
     "calibration_window_workdays": 14,
-    "generated_at": "2026-12-22T12:27:14+09:00",
+    "generated_at": "2026-12-23T11:43:44+09:00",
     "per_ban": {
       "fx-ban": {
         "baseline_last_avg_brier": 0.0,
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
+        "forecaster_avg_brier": 0.05182108138030139,
         "hit_rate_ranges": 0.9642857142857143,
         "proximity_to_80pct": 0.8357142857142857,
         "status": "calibrated",
@@ -80,9 +80,9 @@
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
-        "hit_rate_ranges": 0.9285714285714286,
-        "proximity_to_80pct": 0.8714285714285714,
+        "forecaster_avg_brier": 0.05182108138030139,
+        "hit_rate_ranges": 0.8571428571428571,
+        "proximity_to_80pct": 0.942857142857143,
         "status": "calibrated",
         "vs_last": "loss",
         "vs_med7": "loss"
@@ -92,7 +92,7 @@
         "baseline_med7_avg_brier": 0.5714285714285714,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.7409998397954081,
+        "forecaster_avg_brier": 0.7695034953768866,
         "hit_rate_ranges": 1.0,
         "proximity_to_80pct": 0.8,
         "status": "calibrated",
@@ -104,7 +104,7 @@
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
+        "forecaster_avg_brier": 0.05182108138030139,
         "hit_rate_ranges": 1.0,
         "proximity_to_80pct": 0.8,
         "status": "calibrated",
@@ -116,9 +116,9 @@
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
-        "hit_rate_ranges": 0.75,
-        "proximity_to_80pct": 0.95,
+        "forecaster_avg_brier": 0.05182108138030139,
+        "hit_rate_ranges": 0.7142857142857143,
+        "proximity_to_80pct": 0.9142857142857143,
         "status": "calibrated",
         "vs_last": "loss",
         "vs_med7": "loss"
@@ -128,9 +128,9 @@
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
-        "hit_rate_ranges": 0.75,
-        "proximity_to_80pct": 0.95,
+        "forecaster_avg_brier": 0.05182108138030139,
+        "hit_rate_ranges": 0.7142857142857143,
+        "proximity_to_80pct": 0.9142857142857143,
         "status": "calibrated",
         "vs_last": "loss",
         "vs_med7": "loss"
@@ -140,7 +140,7 @@
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
+        "forecaster_avg_brier": 0.05182108138030139,
         "hit_rate_ranges": 1.0,
         "proximity_to_80pct": 0.8,
         "status": "calibrated",
@@ -152,9 +152,9 @@
         "baseline_med7_avg_brier": 0.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.05797005022552591,
-        "hit_rate_ranges": 0.7142857142857143,
-        "proximity_to_80pct": 0.9142857142857143,
+        "forecaster_avg_brier": 0.05182108138030139,
+        "hit_rate_ranges": 0.6785714285714286,
+        "proximity_to_80pct": 0.8785714285714286,
         "status": "calibrated",
         "vs_last": "loss",
         "vs_med7": "loss"
@@ -164,7 +164,7 @@
         "baseline_med7_avg_brier": 1.0,
         "days_scored": 14,
         "excluded_lowdata_days": 0,
-        "forecaster_avg_brier": 0.6122338006552928,
+        "forecaster_avg_brier": 0.6215426201572739,
         "hit_rate_ranges": 1.0,
         "proximity_to_80pct": 0.8,
         "status": "calibrated",
@@ -174,38 +174,38 @@
     },
     "quantile_level": 0.8,
     "scoring": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "fingerprint": {
         "detail": "ok",
         "ok": true
       },
       "scored_bans": 9
     },
-    "today": "2026-12-22",
-    "tomorrow": "2026-12-23",
-    "wrote_prediction_for": "2026-12-23"
+    "today": "2026-12-23",
+    "tomorrow": "2026-12-24",
+    "wrote_prediction_for": "2026-12-24"
   },
-  "generated_at": "2026-12-22T12:27:14+09:00",
+  "generated_at": "2026-12-23T11:43:44+09:00",
   "last_seen": {
-    "fx-ban": "2026-12-22T12:26:39+09:00",
+    "fx-ban": "2026-12-23T11:42:56+09:00",
     "gaku-no-hajimari": "2026-12-21T10:28:49+09:00",
-    "game-ban": "2026-12-22T12:26:41+09:00",
-    "kokoku-ban": "2026-12-22T12:26:45+09:00",
-    "kyoiku": "2026-12-22T12:26:46+09:00",
-    "manga-anime-ban": "2026-12-22T12:26:50+09:00",
-    "news-ban": "2026-12-22T12:26:52+09:00",
-    "puzzle-ban": "2026-12-22T12:26:52+09:00",
-    "senkou-kenkyuu-kanshi": "2026-12-22T12:26:57+09:00",
-    "uranai": "2026-12-22T12:26:59+09:00"
+    "game-ban": "2026-12-23T11:43:04+09:00",
+    "kokoku-ban": "2026-12-23T11:43:07+09:00",
+    "kyoiku": "2026-12-23T11:43:09+09:00",
+    "manga-anime-ban": "2026-12-23T11:43:12+09:00",
+    "news-ban": "2026-12-23T11:43:14+09:00",
+    "puzzle-ban": "2026-12-23T11:43:14+09:00",
+    "senkou-kenkyuu-kanshi": "2026-12-23T11:43:20+09:00",
+    "uranai": "2026-12-23T11:43:23+09:00"
   },
   "ng": 0,
   "ok": 9,
   "problems": [
     {
       "ban": "kokoku-ban",
-      "checked_at": "2026-12-22T12:26:45+09:00",
+      "checked_at": "2026-12-23T11:43:07+09:00",
       "freq": "daily",
-      "reason": "after_filter=0 for 11 workdays",
+      "reason": "after_filter=0 for 12 workdays",
       "status": "warn"
     }
   ],
@@ -215,7 +215,7 @@
   "streaks": {
     "fx-ban": {
       "zero_filter": 0,
-      "zero_new": 8
+      "zero_new": 9
     },
     "gaku-no-hajimari": {
       "zero_filter": 0,
@@ -226,7 +226,7 @@
       "zero_new": 0
     },
     "kokoku-ban": {
-      "zero_filter": 11,
+      "zero_filter": 12,
       "zero_new": 0
     },
     "kyoiku": {
@@ -235,7 +235,7 @@
     },
     "manga-anime-ban": {
       "zero_filter": 0,
-      "zero_new": 0
+      "zero_new": 1
     },
     "news-ban": {
       "zero_filter": 0,
@@ -243,7 +243,7 @@
     },
     "puzzle-ban": {
       "zero_filter": 0,
-      "zero_new": 5
+      "zero_new": 6
     },
     "senkou-kenkyuu-kanshi": {
       "zero_filter": 0,
@@ -251,7 +251,7 @@
     },
     "uranai": {
       "zero_filter": 0,
-      "zero_new": 1
+      "zero_new": 2
     }
   },
   "total": 13,

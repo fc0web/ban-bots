@@ -2,8 +2,180 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-22T12:26:46+09:00",
+  "generated_at": "2026-12-23T11:43:09+09:00",
   "records": [
+    {
+      "authors": [
+        "Pablo Diniz Batista"
+      ],
+      "category": "cond-mat.stat-mech",
+      "date": "2026-12-20T12:17:07Z",
+      "first_seen_date": "2026-12-23",
+      "id": "http://arxiv.org/abs/2612.33184v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33184v1",
+      "source": "arxiv",
+      "title": "Before reaching infinity: the Tsallis logarithm as a finite stage of the Briggs-Halley construction",
+      "url": "https://arxiv.org/abs/2612.33184v1"
+    },
+    {
+      "authors": [
+        "Chuan-Shen Hu"
+      ],
+      "category": "math.AT",
+      "date": "2026-12-20T08:31:03Z",
+      "first_seen_date": "2026-12-23",
+      "id": "http://arxiv.org/abs/2612.33017v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33017v1",
+      "source": "arxiv",
+      "title": "The Bottleneck Distance: Clarifications, Examples, and Limitations",
+      "url": "https://arxiv.org/abs/2612.33017v1"
+    },
+    {
+      "authors": [
+        "Romain Speciel"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-16T22:21:50Z",
+      "first_seen_date": "2026-12-23",
+      "id": "http://arxiv.org/abs/2612.31902v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31902v1",
+      "source": "arxiv",
+      "title": "The Bessel and Basel problems",
+      "url": "https://arxiv.org/abs/2612.31902v1"
+    },
+    {
+      "authors": [
+        "Ruxshona Rakhmonova Umidovna Samarkand State Pedagogical Institute Theory and Methodology of Education and Upbringing  (Primary Education) Programme First-Year Master's Student"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549942",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODOLOGY FOR DEVELOPING INDEPENDENT LEARNING SKILLS IN GRADE 2 PUPILS THROUGH METACOGNITIVE STRATEGIES",
+      "url": "https://zenodo.org/records/25549942"
+    },
+    {
+      "authors": [
+        "KONG, Tak-kwan"
+      ],
+      "category": "Presentation",
+      "date": "2011-02-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549591",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Geriatric Services in Princess Margaret Hospital, the Cradle of Geriatrics in Hong Kong",
+      "url": "https://zenodo.org/records/25549591"
+    },
+    {
+      "authors": [
+        "Marjona Suvanova Samarkand State Pedagogical Institute, \"Theory and Methodology of Education and Upbringing\"  (Primary Education) Programme, First-Year Master's Student, Group 103"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549903",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "USING DIFFERENTIATED TASKS TO DEVELOP INCLUSIVE COLLABORATION IN GRADE 2 MATHEMATICS LESSONS",
+      "url": "https://zenodo.org/records/25549903"
+    },
+    {
+      "authors": [
+        "Asrorova Shaxzoda Asliddinovna 1st-year Master's student in the field of \"Theory and Methodology of Education and Upbringing\" (Primary Education) at SamDPI"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549867",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "DEVELOPING PRIMARY SCHOOL PUPILS' VISUAL THINKING THROUGH INFOGRAPHIC TASKS",
+      "url": "https://zenodo.org/records/25549867"
+    },
+    {
+      "authors": [
+        "Samandarova Tursunoy Abror qizi Master's student, Specialty of Theory and Methodology of Education and Upbringing, Samarkand State Pedagogical Institute"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549839",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' CREATIVE THINKING THROUGH POETIC WORKS (A CASE STUDY OF GRADE 4)",
+      "url": "https://zenodo.org/records/25549839"
+    },
+    {
+      "authors": [
+        "Truong, Hai Bang"
+      ],
+      "category": "Software",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549567",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Traceable Fuzzy Consensus for Graded Prerequisite Graphs in Tutoring Systems: Construction, Provenance and an Empirical Audit",
+      "url": "https://zenodo.org/records/25549567"
+    },
+    {
+      "authors": [
+        "Connor, Andy M."
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549755",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Research Design: A Grammar-Based Pattern Approach",
+      "url": "https://zenodo.org/records/25549755"
+    },
+    {
+      "authors": [
+        "Abduraximova Damira Farruxovna Samarkand State Pedagogical Institute, \"Theory and Methodology of Education and Upbringing\" (Primary Education) Programme, First-Year Master's Student"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549788",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "IMPROVING THE METHODOLOGY OF USING ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN NATIVE LANGUAGE TEACHING IN PRIMARY GRADES",
+      "url": "https://zenodo.org/records/25549788"
+    },
+    {
+      "authors": [
+        "Khayrullayev Sevinch Izzatillo qizi 1st-year Master's student in the field of \"Theory and Methodology of Education and Upbringing\" (Primary Education) at SamDPI"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549747",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AGE-SPECIFIC CHARACTERISTICS, STRUCTURAL COMPONENTS, AND DEVELOPMENT INDICATORS OF CRITICAL THINKING IN FOURTH-GRADE STUDENTS",
+      "url": "https://zenodo.org/records/25549747"
+    },
+    {
+      "authors": [
+        "Norbutayeva Nodira Muzaffar qizi Master's Student in Theory and Methodology of Education  and Upbringing (Primary Education),  Samarkand State Pedagogical Institute"
+      ],
+      "category": "Publication",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-23",
+      "id": "25549711",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE EDUCATIONAL SIGNIFICANCE OF ORAL FOLK ART GENRES AND OPPORTUNITIES FOR TEACHING THEM IN PRIMARY EDUCATION USING ARTIFICIAL INTELLIGENCE TOOLS",
+      "url": "https://zenodo.org/records/25549711"
+    },
     {
       "authors": [
         "Kiumars Kaveh",
@@ -536,183 +708,7 @@
       "source": "zenodo",
       "title": "The Thought Construction of KH. Hasyim Asy'ari on Teacher Professionalism in the Book Adab Al-'Alim Wa Al- Muta'alim",
       "url": "https://zenodo.org/records/25439986"
-    },
-    {
-      "authors": [
-        "Zaynidin Abduvaliyevich Karshiyev"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25439847",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "KORPORATIV MA'LUMOTLAR TAHLILINI SIFAT, VAQT VA RESURS SARFI BO'YICHA BAHOLASH",
-      "url": "https://zenodo.org/records/25439847"
-    },
-    {
-      "authors": [
-        "A.A. Akhatov",
-        "F.M. Nazarov"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25439812",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "ADAPTIVE CLASS WEIGHTING METHOD FOR CROP CLASSIFICATION BASED ON SOIL DATA UNDER CLASS IMBALANCE",
-      "url": "https://zenodo.org/records/25439812"
-    },
-    {
-      "authors": [
-        "Farrux Abdukaxarovich Muradov",
-        "Nigora Ulugbekovna Narzullayeva",
-        "Olimjon Ruzimurotovich Kucharov",
-        "Shuxrat Rashitovich Mirbabayev"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25439806",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "YO'L BO'YI HUDUDIDA AVTOTRANSPORT CHIQINDILARI TARQALISHINING MATEMATIK MODELI VA SONLI TAHLILI",
-      "url": "https://zenodo.org/records/25439806"
-    },
-    {
-      "authors": [
-        "Muhammadmullo Abdullajon o'g'li Asrayev",
-        "Sadoqat Jumavoy qizi Abdurazaqova"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25439787",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "FANLARNI OʻQITISHDA VIRTUAL REALLIK (VR) DASTURIY VOSITALARIDAN FOYDALANISH",
-      "url": "https://zenodo.org/records/25439787"
-    },
-    {
-      "authors": [
-        "Ramzida Xujabekova, Dilnura Qodirova, Saida Aliyeva"
-      ],
-      "category": "Conference paper",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25439353",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "DEVELOPING CREATIVE QUALITIES IN FUTURE ENGLISH LANGUAGE TEACHERS: A REVIEW OF MODERN PEDAGOGICAL APPROACHES",
-      "url": "https://zenodo.org/records/25439353"
-    },
-    {
-      "authors": [
-        "König, Matthias"
-      ],
-      "category": "Software",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401963",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "sbmlsim: SBML simulation made easy",
-      "url": "https://zenodo.org/records/25401963"
-    },
-    {
-      "authors": [
-        "داي, وسام",
-        "بن طلحة, عبد الغني"
-      ],
-      "category": "Conference paper",
-      "date": "2025-12-09",
-      "first_seen_date": "2026-12-19",
-      "id": "25126110",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "تقييم الاستراتيجية الوطنية لادارة المواهب على ضوء الرؤية الاستشرافية لدول الخليج في ظل حرب مواهب الذكاء الاصطناعي",
-      "url": "https://zenodo.org/records/25126110"
-    },
-    {
-      "authors": [
-        "Prep4Uni.Online"
-      ],
-      "category": "Lesson",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-19",
-      "id": "25339744",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Real-Time Embedded Systems in Robotics: RTOS, Scheduling and Fieldbuses",
-      "url": "https://zenodo.org/records/25339744"
-    },
-    {
-      "authors": [
-        "Flis, Alexander Luka"
-      ],
-      "category": "Publication",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-19",
-      "id": "25401514",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Scientific TOE and Riemann Hypothesis",
-      "url": "https://zenodo.org/records/25401514"
-    },
-    {
-      "authors": [
-        "Zhang, Baoyu"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401448",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Brauer's Problem 41 and character conductors",
-      "url": "https://zenodo.org/records/25401448"
-    },
-    {
-      "authors": [
-        "Sam, Coole",
-        "Sam, Coole"
-      ],
-      "category": "Publication",
-      "date": "2026-12-19",
-      "first_seen_date": "2026-12-19",
-      "id": "25401242",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Sanitary Intelligence: Urban Streets, Wind, and Rain as a Ticking Aerosol Clock Bomb for Zoonotic and Anthropogenic Infectious Disease Emergence by Sam Coole / Analytical Atlas of Infectious Diseases and Environmental Virology, Global Health Issue 2026",
-      "url": "https://zenodo.org/records/25401242"
-    },
-    {
-      "authors": [
-        "Cyr, Geneviève"
-      ],
-      "category": "Presentation",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-19",
-      "id": "25401016",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Apprendre d'abord, accélérer ensuite : une trousse pour parler d'IA générative en classe de génie",
-      "url": "https://zenodo.org/records/25401016"
-    },
-    {
-      "authors": [
-        "STORM, JEREMY"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-19",
-      "id": "25401000",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A Special Theory of Space, Time, and Reality: Master Theories of Space and Time, P=NP, Riemann, Navier-Stokes, Yang-Mills, an Electromagnetic Field Theory, the General Relativity-Gravity Bridge, Galactic-Microscopic Quantum Evolution, Boundary Crossing, the Worldline, Global Optimality, and the Singularity",
-      "url": "https://zenodo.org/records/25401000"
     }
   ],
-  "total_before_cap": 361
+  "total_before_cap": 364
 }
