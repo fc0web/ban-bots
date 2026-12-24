@@ -1,9 +1,23 @@
 {
   "ban": "fx-ban",
   "cap": 50,
-  "count": 1,
-  "generated_at": "2026-12-23T11:42:56+09:00",
+  "count": 2,
+  "generated_at": "2026-12-24T11:51:58+09:00",
   "records": [
+    {
+      "authors": [
+        "James B. Glattfelder"
+      ],
+      "category": "q-fin.TR",
+      "date": "2026-11-23T09:44:20Z",
+      "first_seen_date": "2026-12-24",
+      "id": "http://arxiv.org/abs/2612.37698v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.37698v1",
+      "source": "arxiv",
+      "title": "The Liquidity Engine: Engineering Financial Markets as Complex Adaptive Systems",
+      "url": "https://arxiv.org/abs/2612.37698v1"
+    },
     {
       "authors": [],
       "category": "",
@@ -18,5 +32,5 @@
       "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
     }
   ],
-  "total_before_cap": 1
+  "total_before_cap": 2
 }

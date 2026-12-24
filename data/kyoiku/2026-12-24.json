@@ -1,0 +1,183 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 11,
+    "newly_added_this_run": 11,
+    "raw_fetched": 30,
+    "seen_previously": 19
+  },
+  "fetched_at": "2026-12-24T11:52:04+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Luís M. S. Russo"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-22T10:22:19Z",
+      "id": "http://arxiv.org/abs/2612.36706v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.36706v1",
+      "source": "arxiv",
+      "title": "Human Methods for the Rubik's Cube: A Survey with Exact Move Counts",
+      "url": "https://arxiv.org/abs/2612.36706v1"
+    },
+    {
+      "authors": [
+        "Nurhidayah",
+        "Mochamad Nursalim",
+        "Utari Dewi"
+      ],
+      "category": "Other",
+      "date": "2026-12-24",
+      "id": "25586685",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "PRISMA 2020 checklist and flow diagram for \"From Screens to Streets: Designing Location-Based Mobile Learning for Mathematical Reasoning and Problem Solving—A Systematic Review\"",
+      "url": "https://zenodo.org/records/25586685"
+    },
+    {
+      "authors": [
+        "Baiti, Ahmad Awaluddin"
+      ],
+      "category": "Software",
+      "date": "2026-12-24",
+      "id": "25586649",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code, trained weights and energy measurements for \"Measured, not assumed: platform-dependent energy of compact CNNs for recognising look-alike electronic components on edge devices\"",
+      "url": "https://zenodo.org/records/25586649"
+    },
+    {
+      "authors": [
+        "Nurhidayah",
+        "Mochamad Nursalim",
+        "Utari Dewi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "id": "25586526",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Extended data for \"From Screens to Streets: Designing Location-Based Mobile Learning for Mathematical Reasoning and Problem Solving—A Systematic Review\"",
+      "url": "https://zenodo.org/records/25586526"
+    },
+    {
+      "authors": [
+        "Álvarez Mancilla, Christian Rodrigo"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "id": "25586456",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Asymmetries in the Governance of Generative Tools at 149 Latin American Universities",
+      "url": "https://zenodo.org/records/25586456"
+    },
+    {
+      "authors": [
+        "Murphy, Helen T",
+        "Metcalfe, Daniel J",
+        "Ford, Andrew",
+        "Butler, Don",
+        "Francis, David",
+        "Halford, Jason",
+        "Styger, Jennifer",
+        "Prober, Suzanne",
+        "Schmidt, Rebecca K",
+        "Piper, Melissa",
+        "O'Donnell, Alison",
+        "Richards, Anna E"
+      ],
+      "category": "Book",
+      "date": "2026-12-24",
+      "id": "21127286",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NatureStates: Rainforests and vine thickets",
+      "url": "https://zenodo.org/records/21127286"
+    },
+    {
+      "authors": [
+        "Kotak, Bhavin"
+      ],
+      "category": "Software",
+      "date": "2026-12-23",
+      "id": "25585173",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "wicket_dls: Duckworth-Lewis Resources for Rain-Shortened Cricket and a Test of Wicket Coupling on Cricsheet ODI Data",
+      "url": "https://zenodo.org/records/25585173"
+    },
+    {
+      "authors": [
+        "Tagliaferri, Marco"
+      ],
+      "category": "Software",
+      "date": "2026-12-24",
+      "id": "25584342",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "TractEdit v3.8.0: A Python-based Open-Source Interactive Tool for Virtual Dissection and Manual Refinement of Diffusion MRI Tractography",
+      "url": "https://zenodo.org/records/25584342"
+    },
+    {
+      "authors": [
+        "Lund, Brady"
+      ],
+      "category": "Book",
+      "date": "2026-12-24",
+      "id": "25584993",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AI Literacy, Ethics, and Policy in Libraries and Higher Education: Collected Research, 2020–2026",
+      "url": "https://zenodo.org/records/25584993"
+    },
+    {
+      "authors": [
+        "Nowicki, Maciej",
+        "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki"
+      ],
+      "category": "Publication",
+      "date": "2026-12-24",
+      "id": "25585016",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Vaéliri VI - Weighted Stealthiness and the Optimal Fourier Gap of Stationary Point Configurations: Exact Finite Variational Reductions, Positive Periodic Extension, All-Dimensional Translation Rigidity and Quantitative Obstructions to Unequal Weights",
+      "url": "https://zenodo.org/records/25585016"
+    },
+    {
+      "authors": [
+        "Smith, Maria"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-24",
+      "id": "25584988",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Rank-Correct Append Bounds, NoDupVec Invariants, and a Conditional General Dimension Bound for Unison's CNF Rank Machine",
+      "url": "https://zenodo.org/records/25584988"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

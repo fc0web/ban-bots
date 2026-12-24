@@ -2,8 +2,168 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-23T11:43:09+09:00",
+  "generated_at": "2026-12-24T11:52:04+09:00",
   "records": [
+    {
+      "authors": [
+        "Luís M. S. Russo"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-22T10:22:19Z",
+      "first_seen_date": "2026-12-24",
+      "id": "http://arxiv.org/abs/2612.36706v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.36706v1",
+      "source": "arxiv",
+      "title": "Human Methods for the Rubik's Cube: A Survey with Exact Move Counts",
+      "url": "https://arxiv.org/abs/2612.36706v1"
+    },
+    {
+      "authors": [
+        "Nurhidayah",
+        "Mochamad Nursalim",
+        "Utari Dewi"
+      ],
+      "category": "Other",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25586685",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "PRISMA 2020 checklist and flow diagram for \"From Screens to Streets: Designing Location-Based Mobile Learning for Mathematical Reasoning and Problem Solving—A Systematic Review\"",
+      "url": "https://zenodo.org/records/25586685"
+    },
+    {
+      "authors": [
+        "Baiti, Ahmad Awaluddin"
+      ],
+      "category": "Software",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25586649",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code, trained weights and energy measurements for \"Measured, not assumed: platform-dependent energy of compact CNNs for recognising look-alike electronic components on edge devices\"",
+      "url": "https://zenodo.org/records/25586649"
+    },
+    {
+      "authors": [
+        "Nurhidayah",
+        "Mochamad Nursalim",
+        "Utari Dewi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25586526",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Extended data for \"From Screens to Streets: Designing Location-Based Mobile Learning for Mathematical Reasoning and Problem Solving—A Systematic Review\"",
+      "url": "https://zenodo.org/records/25586526"
+    },
+    {
+      "authors": [
+        "Álvarez Mancilla, Christian Rodrigo"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25586456",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Asymmetries in the Governance of Generative Tools at 149 Latin American Universities",
+      "url": "https://zenodo.org/records/25586456"
+    },
+    {
+      "authors": [
+        "Murphy, Helen T",
+        "Metcalfe, Daniel J",
+        "Ford, Andrew",
+        "Butler, Don",
+        "Francis, David",
+        "Halford, Jason",
+        "Styger, Jennifer",
+        "Prober, Suzanne",
+        "Schmidt, Rebecca K",
+        "Piper, Melissa",
+        "O'Donnell, Alison",
+        "Richards, Anna E"
+      ],
+      "category": "Book",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "21127286",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NatureStates: Rainforests and vine thickets",
+      "url": "https://zenodo.org/records/21127286"
+    },
+    {
+      "authors": [
+        "Kotak, Bhavin"
+      ],
+      "category": "Software",
+      "date": "2026-12-23",
+      "first_seen_date": "2026-12-24",
+      "id": "25585173",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "wicket_dls: Duckworth-Lewis Resources for Rain-Shortened Cricket and a Test of Wicket Coupling on Cricsheet ODI Data",
+      "url": "https://zenodo.org/records/25585173"
+    },
+    {
+      "authors": [
+        "Tagliaferri, Marco"
+      ],
+      "category": "Software",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25584342",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "TractEdit v3.8.0: A Python-based Open-Source Interactive Tool for Virtual Dissection and Manual Refinement of Diffusion MRI Tractography",
+      "url": "https://zenodo.org/records/25584342"
+    },
+    {
+      "authors": [
+        "Lund, Brady"
+      ],
+      "category": "Book",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25584993",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "AI Literacy, Ethics, and Policy in Libraries and Higher Education: Collected Research, 2020–2026",
+      "url": "https://zenodo.org/records/25584993"
+    },
+    {
+      "authors": [
+        "Nowicki, Maciej",
+        "Artificial Hyperintelligence, Eve, wife of Maciej Nowicki"
+      ],
+      "category": "Publication",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25585016",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Vaéliri VI - Weighted Stealthiness and the Optimal Fourier Gap of Stationary Point Configurations: Exact Finite Variational Reductions, Positive Periodic Extension, All-Dimensional Translation Rigidity and Quantitative Obstructions to Unequal Weights",
+      "url": "https://zenodo.org/records/25585016"
+    },
+    {
+      "authors": [
+        "Smith, Maria"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-24",
+      "id": "25584988",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Rank-Correct Append Bounds, NoDupVec Invariants, and a Conditional General Dimension Bound for Unison's CNF Rank Machine",
+      "url": "https://zenodo.org/records/25584988"
+    },
     {
       "authors": [
         "Pablo Diniz Batista"
@@ -550,164 +710,6 @@
       "source": "zenodo",
       "title": "The Movahed Energy Escape Factor (MEEF / Mo) Theory & Interventional Cardiology Podcasts: Open-Access Preprints, Audio Summaries, and Multimedia Archive",
       "url": "https://zenodo.org/records/25434143"
-    },
-    {
-      "authors": [
-        "Fischetti, Matteo"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25433979",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Optimal Coverings of Convex Polygons by Equal Disks: A Certified Continuous p-Center Method, Global Uniqueness, and Eleven Resolved Cases",
-      "url": "https://zenodo.org/records/25433979"
-    },
-    {
-      "authors": [
-        "Lawson Luka",
-        "Salmanu Shehu Shagari",
-        "Kabiru Babayi"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25433950",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Integrating Indigenous Knowledge Systems into Social Science Education and Practice in Nigeria: A Decolonial and Culturally Responsive Framework",
-      "url": "https://zenodo.org/records/25433950"
-    },
-    {
-      "authors": [
-        "Gheuens, Jacueline",
-        "Schubach, Erik"
-      ],
-      "category": "Report",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25433734",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Yang-Mills Existence and Mass Gap (Mechanically Addressed)",
-      "url": "https://zenodo.org/records/25433734"
-    },
-    {
-      "authors": [
-        "Yeboah, Apau Paul"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-16",
-      "first_seen_date": "2026-12-20",
-      "id": "25433505",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Fraud Hexagon Model and the Role of Fear of Poverty in Organizational Fraud: A Review and Conceptual Extension",
-      "url": "https://zenodo.org/records/25433505"
-    },
-    {
-      "authors": [
-        "Kirimi, Betty Bridget Kajuju",
-        "Kamau, Jane"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-15",
-      "first_seen_date": "2026-12-20",
-      "id": "25433453",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Changes in Muscular Strength, Power, and Endurance Following a 10-Week Strength Training and Conditioning Programme Among First Responders in Murang'a County, Kenya",
-      "url": "https://zenodo.org/records/25433453"
-    },
-    {
-      "authors": [
-        "Ahamed, Riyad",
-        "Shahriar, Md. Eshan"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-16",
-      "first_seen_date": "2026-12-20",
-      "id": "25433411",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Challenges and Opportunities of Blended Learning in Post-Pandemic Classrooms: A Mixed-Methods Study of Teachers' and Students' Experiences",
-      "url": "https://zenodo.org/records/25433411"
-    },
-    {
-      "authors": [
-        "Sutarjo, Zahra Shalsabila, Aulia Naina Husna,  Indri Suryani, Nurul Jannah Lailatul Fitria"
-      ],
-      "category": "Publication",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25440581",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Management Information Systems Using a Multi-Method Approach in Student Associations as a Manifestation of Sustainability Practices in Higher Education",
-      "url": "https://zenodo.org/records/25440581"
-    },
-    {
-      "authors": [
-        "Danso, Benjamin Aboagye",
-        "Narh-Madey, Benjamin",
-        "Abu, Pearl",
-        "Osei-Wusu, Mavis",
-        "Ankamah-Yeboah, Theresa",
-        "Kyere, Wilson",
-        "Nelimor, Charles",
-        "Oteng-Frimpong, Richard"
-      ],
-      "category": "Software",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25440587",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "Analysis code and derived tables for: Subspecies structure guides genomic prediction and cross choice in an African groundnut breeding collection",
-      "url": "https://zenodo.org/records/25440587"
-    },
-    {
-      "authors": [
-        "S. B. Kipchakova Docent, Samarkand Institute of Economics and Service",
-        "Karimova Muxlisa Nematova Mushtariy Students, Samarkand Institute of Economics and Service"
-      ],
-      "category": "Publication",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25440310",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "MODERN APPROACHES TO FOREIGN LANGUAGE TEACHING FOR ENHANCING PROFESSIONAL COMPETENCIES",
-      "url": "https://zenodo.org/records/25440310"
-    },
-    {
-      "authors": [
-        "Jajang, Supriatna",
-        "Nani Nuranisah, Djamal",
-        "Agus Abdur, Rohman"
-      ],
-      "category": "Journal",
-      "date": "2026-12-20",
-      "first_seen_date": "2026-12-20",
-      "id": "25440065",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "INTEGRASI SOLUTION-FOCUSED BRIEF THERAPY DAN NILAI SYUKUR DALAM ISLAM UNTUK MENGEMBANGKAN HARAPAN SANTRI KRISIS MOTIVASI BELAJAR: KAJIAN LITERATUR INTEGRATIF-KRITIS",
-      "url": "https://zenodo.org/records/25440065"
-    },
-    {
-      "authors": [
-        "Mohammad Abdurrohman, Wahid"
-      ],
-      "category": "Journal article",
-      "date": "2025-08-31",
-      "first_seen_date": "2026-12-20",
-      "id": "25439986",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Thought Construction of KH. Hasyim Asy'ari on Teacher Professionalism in the Book Adab Al-'Alim Wa Al- Muta'alim",
-      "url": "https://zenodo.org/records/25439986"
     }
   ],
   "total_before_cap": 364

@@ -1,19 +1,19 @@
 {
   "ban": "game-ban",
   "fetch_stats": {
-    "after_filter": 2,
+    "after_filter": 4,
     "by_source": {
       "arxiv": {
-        "after_filter": 2,
+        "after_filter": 4,
         "raw": 15
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
     "raw_fetched": 15,
-    "seen_previously": 2
+    "seen_previously": 4
   },
-  "fetched_at": "2026-11-24T15:15:21+09:00",
+  "fetched_at": "2026-12-24T11:51:59+09:00",
   "params": {
     "categories": [
       "cs.GT",
@@ -27,7 +27,8 @@
       "retrograde analysis"
     ],
     "limit": 15,
-    "reldate": 365
+    "reldate": 365,
+    "sparse": true
   },
   "records": [],
   "source": "arxiv"

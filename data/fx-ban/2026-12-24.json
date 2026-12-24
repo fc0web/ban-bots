@@ -1,0 +1,73 @@
+{
+  "ban": "fx-ban",
+  "fetch_stats": {
+    "after_filter": 5,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 5,
+        "raw": 15
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 84
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 99,
+    "seen_previously": 4
+  },
+  "fetched_at": "2026-12-24T11:51:58+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ],
+      "keywords": [
+        "foreign exchange",
+        "exchange rate",
+        "FX market",
+        "currency pair",
+        "carry trade"
+      ],
+      "limit": 15,
+      "reldate": 180
+    },
+    "rss": {
+      "exclude_keywords": [
+        "基準外国為替相場",
+        "裁定外国為替相場"
+      ],
+      "feeds": [
+        "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+        "https://www.boj.or.jp/rss/whatsnew.xml"
+      ],
+      "include_keywords": [
+        "FX",
+        "外国為替",
+        "為替",
+        "証拠金",
+        "相場"
+      ],
+      "limit_per_feed": 15
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "James B. Glattfelder"
+      ],
+      "category": "q-fin.TR",
+      "date": "2026-11-23T09:44:20Z",
+      "id": "http://arxiv.org/abs/2612.37698v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.37698v1",
+      "source": "arxiv",
+      "title": "The Liquidity Engine: Engineering Financial Markets as Complex Adaptive Systems",
+      "url": "https://arxiv.org/abs/2612.37698v1"
+    }
+  ],
+  "source": "arxiv+rss"
+}

@@ -1,19 +1,19 @@
 {
   "ban": "puzzle-ban",
   "fetch_stats": {
-    "after_filter": 3,
+    "after_filter": 4,
     "by_source": {
       "arxiv": {
-        "after_filter": 3,
+        "after_filter": 4,
         "raw": 20
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
     "raw_fetched": 20,
-    "seen_previously": 3
+    "seen_previously": 4
   },
-  "fetched_at": "2026-11-24T15:15:31+09:00",
+  "fetched_at": "2026-12-24T11:52:12+09:00",
   "params": {
     "categories": [
       "cs.CC",
@@ -34,7 +34,8 @@
     "reldate": 180,
     "required_keywords": [
       "puzzle"
-    ]
+    ],
+    "sparse": true
   },
   "records": [],
   "source": "arxiv"

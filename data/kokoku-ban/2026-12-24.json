@@ -1,19 +1,19 @@
 {
   "ban": "kokoku-ban",
   "fetch_stats": {
-    "after_filter": 1,
+    "after_filter": 0,
     "by_source": {
       "rss": {
-        "after_filter": 1,
-        "raw": 162
+        "after_filter": 0,
+        "raw": 211
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
-    "raw_fetched": 162,
-    "seen_previously": 1
+    "raw_fetched": 211,
+    "seen_previously": 0
   },
-  "fetched_at": "2026-11-24T15:15:23+09:00",
+  "fetched_at": "2026-12-24T11:52:02+09:00",
   "params": {
     "feeds": [
       "https://www.caa.go.jp/news.rss",
@@ -35,7 +35,8 @@
       "定期購入",
       "特定商取引法"
     ],
-    "limit_per_feed": 20
+    "limit_per_feed": 20,
+    "sparse": true
   },
   "records": [],
   "source": "rss"
