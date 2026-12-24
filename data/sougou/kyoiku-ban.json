@@ -4,15 +4,51 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-23T11:23:41+09:00",
+ "exported_at": "2026-12-24T11:23:36+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-23",
-  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-23。件数は前回と同じで、3 件が入れ替わった。"
+  "last_updated": "2026-12-24",
+  "note": "記録 30 件（arXiv 15・Zenodo 15）、取得日 2026-12-24。件数は前回と同じで、2 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2610.39769",
+    "title": "The Gleason--Kahane--Zelazko theorem: a gentle introduction",
+    "authors": "Catalin Badea",
+    "date": "2026-10-30",
+    "cat": "math.FA; math.HO; math.NT",
+    "note": "",
+    "para": {
+     "ja": "関数解析のある定理（グリーソン・カハネ・ジェラツコの定理）を、初めて学ぶ人向けにやさしく導入する解説。",
+     "en": "An expository piece that eases newcomers into a theorem of functional analysis, the Gleason–Kahane–Zelazko theorem."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学の解析の演習で、定理の主張を小さな具体例（2×2 行列など）で確かめさせてから、仮定を一つ外すと何が崩れるかを班で探させる。",
+     "en": "In a university analysis tutorial, have students test the statement on small concrete cases (such as 2×2 matrices), then look in groups for what breaks when one hypothesis is dropped."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "20551977",
+    "title": "USING NEW PEDAGOGICAL TECHNOLOGIES AND ARTIFICIAL INTELLIGENCE IN TEACHING MATHEMATICS",
+    "authors": "Zulfiya Matmuratova, Mirzabek Quronboyev, Islombek Kalmuratov",
+    "date": "2026-06-05",
+    "cat": "Dataset",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "新しい教え方の技術と AI を、数学の授業にどう取り入れるかを論じたもの。",
+     "en": "A piece on bringing new teaching techniques and AI into mathematics lessons."
+    },
+    "ex": null,
+    "use": {
+     "ja": "AI の即時のフィードバックを使う小テストと、教師が後で採点する小テストを一度ずつ行い、生徒の直し方の違いを振り返る。",
+     "en": "Run one quiz with instant AI feedback and one marked later by the teacher, then reflect on how students corrected their work in each case."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2512.18418",
@@ -479,42 +515,6 @@
     "use": {
      "ja": "授業で使っているデジタルの道具を教員同士で持ち寄り、個別の学び・問題解決・協働のどれに役立っているかを表にして話し合う。",
      "en": "Have teachers bring the digital tools they use and tabulate whether each helps personalised learning, problem solving or collaboration."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2611.38854",
-    "title": "From Pixels to Light Rays: Exploring Matrix Operations and Transformations Through Interactive Visualizations - MathLens: An Educational Application for Learning Linear Algebra",
-    "authors": "Krishana Yadav, Naman Kumar, Mayank Soni et al.",
-    "date": "2026-12-01",
-    "cat": "physics.ed-ph",
-    "note": "",
-    "para": {
-     "ja": "行列の演算と変換を、画素や光線の動きとして画面で確かめながら線形代数を学ぶための教育用アプリの報告。",
-     "en": "A report on an educational app for learning linear algebra by watching matrix operations act on pixels and light rays on screen."
-    },
-    "ex": null,
-    "use": {
-     "ja": "2×2 行列で画像を回転・拡大する前後を見比べさせ、行列の各成分が何を動かしているかを言葉で説明させる。",
-     "en": "Have students compare an image before and after a 2×2 matrix rotates or scales it, then explain in words what each entry controls."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2611.06938",
-    "title": "Support in the domain of numerical algorithms in the education of future secondary school mathematics teachers",
-    "authors": "Josef Daněk",
-    "date": "2026-11-03",
-    "cat": "math.HO; cs.NA; math.NA",
-    "note": "",
-    "para": {
-     "ja": "数学の教員を目指す学生向けに、数値計算の方法（近似解の求め方）の教え方を支える教材をまとめた論文。",
-     "en": "A paper presenting teaching support on numerical methods (ways of finding approximate solutions) for students training to be secondary mathematics teachers."
-    },
-    "ex": null,
-    "use": {
-     "ja": "方程式の解を二分法とニュートン法の両方で近似させ、何回で何桁合うかを表にして比べさせる。",
-     "en": "Have students approximate a root by both bisection and Newton's method and tabulate how many correct digits each gains per step."
     }
    },
    {
