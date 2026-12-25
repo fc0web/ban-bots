@@ -4,15 +4,69 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-24T11:23:36+09:00",
+ "exported_at": "2026-12-25T11:23:39+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-24",
-  "note": "記録 30 件（arXiv 15・Zenodo 15）、取得日 2026-12-24。件数は前回と同じで、2 件が入れ替わった。"
+  "last_updated": "2026-12-25",
+  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-25。件数は前回と同じで、3 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2610.35487",
+    "title": "A Mathematical Murmuration",
+    "authors": "Mathison Knight, Shanti Pise",
+    "date": "2026-10-26",
+    "cat": "math.HO",
+    "note": "7 pages",
+    "para": {
+     "ja": "鳥の群れ（ムクドリの群舞）のように、みんなで動きながら数学を体で味わう活動を紹介した短い報告。",
+     "en": "A short report on an activity where a group moves together, like a flock of starlings, to experience mathematics with their bodies."
+    },
+    "ex": null,
+    "use": {
+     "ja": "小学生の算数で、全員が「隣の人を見て同じ向きに動く」などの簡単な規則で歩き、規則を変えると群れの形がどう変わるかを話し合う。",
+     "en": "In a primary maths lesson, have everyone walk by a simple rule such as 'follow your neighbour's direction', then discuss how the group's shape changes when the rule changes."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.35944",
+    "title": "When Polynomial Multiplication Counts Geometry: Schubert Polynomials and Monk's Rule",
+    "authors": "Ryan Bansal",
+    "date": "2026-10-26",
+    "cat": "math.HO; math.AG; math.CO",
+    "note": "",
+    "para": {
+     "ja": "ある種の多項式（シューベルト多項式）を掛け合わせると図形の数え上げになる、という仕組みを入門向けに解説したもの。",
+     "en": "An introductory explanation of how multiplying certain polynomials (Schubert polynomials) ends up counting geometric configurations."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学の組合せ論の演習で、小さな場合の掛け算を手で展開させ、出てきた項の数と図の数え上げが一致するかを班で確かめる。",
+     "en": "In a university combinatorics tutorial, have groups expand small products by hand and check whether the resulting terms match a count of pictures."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "17896892",
+    "title": "Towards a Digital Frontier: Exploring Challenges and Opportunities in ICT Integration for Mathematics Learning",
+    "authors": "Kahkashan Qaisar, Dr. Danish Nadim",
+    "date": "2025-12-10",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の学びに情報機器（ICT）を取り入れるときの難しさと可能性を探った論文。",
+     "en": "A paper exploring the difficulties and possibilities of bringing information and communication technology into mathematics learning."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、自分の授業で使える端末・ソフトと、使うときの障害（時間・機器・慣れ）を二列の表に書き出して話し合う。",
+     "en": "In teacher training, list in two columns the devices and software usable in your lessons and the obstacles to using them (time, equipment, familiarity), then discuss."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2610.39769",
@@ -461,60 +515,6 @@
     "use": {
      "ja": "大学の授業で「証明や計算に AI をどこまで使ってよいか」を学生同士で話し合い、自分たちの使い方の決まりを作る題材にする。",
      "en": "Use it in a university class as a prompt for students to discuss how far AI may be used in proofs and calculations, and to draft their own usage rules."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.35990",
-    "title": "Quadratic Reciprocity via Vandermonde Matrix",
-    "authors": "Hongshen Chua",
-    "date": "2026-10-27",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "平方剰余の相互法則を、ヴァンデルモンド行列（行列式）を使って示す一つの道筋を述べた論文。",
-     "en": "A paper giving a route to the law of quadratic reciprocity using the Vandermonde matrix (its determinant)."
-    },
-    "ex": null,
-    "use": {
-     "ja": "整数論の授業で、小さな素数の組について平方剰余を手で表にして確かめてから、線形代数と整数論がつながる例として紹介する。",
-     "en": "In a number theory class, have students tabulate quadratic residues for small prime pairs by hand, then present it as an example linking linear algebra and number theory."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "24132702",
-    "title": "REFLECTIONS ON THE DRAFT NATIONAL CURRICULUM FOR MATHEMATICS IN PRIMARY EDUCATION",
-    "authors": "Djumayev Mamanazar",
-    "date": "2026-11-11",
-    "cat": "Journal article",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "小学校の算数の新しい国の教育課程の案について、その組み立てや目標を考察した論文。",
-     "en": "An article reflecting on the structure and aims of a proposed national primary mathematics curriculum."
-    },
-    "ex": null,
-    "use": {
-     "ja": "教員研修で、自分の学校の算数の年間計画と案の目標を並べ、推論・データの扱い・問題解決がどこで扱われているかを確かめる。",
-     "en": "In teacher training, set your school's yearly maths plan beside the draft's aims and check where reasoning, data handling and problem solving are covered."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "23910915",
-    "title": "Digital innovations in mathematics education: empowering teaching and learning",
-    "authors": "Martin L. Nobis Jr., Ronato S. Ballado, Jabel Phillip L. Irinco et al.",
-    "date": "2026-08-01",
-    "cat": "Journal article",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "数学の教え方・学び方を支えるデジタルの道具について、教員への聞き取りから考えた論文。",
-     "en": "A paper that draws on teacher interviews to examine digital tools supporting mathematics teaching and learning."
-    },
-    "ex": null,
-    "use": {
-     "ja": "授業で使っているデジタルの道具を教員同士で持ち寄り、個別の学び・問題解決・協働のどれに役立っているかを表にして話し合う。",
-     "en": "Have teachers bring the digital tools they use and tabulate whether each helps personalised learning, problem solving or collaboration."
     }
    },
    {

@@ -4,11 +4,11 @@
  "kind": "検査票",
  "scope": "summary",
  "source_artifact": "https://claude.ai/artifact/WsfMFZC2qfhv1gzDThGs2Z",
- "exported_at": "2026-12-24T11:23:36+09:00",
+ "exported_at": "2026-12-25T11:23:39+09:00",
  "summary": {
   "verdict": "注意",
   "count": null,
-  "last_updated": "2026-12-24",
-  "note": "Round 129、総合判定 注意（正常 21・注意 0・異常 2）。検査票側の逸脱 2 件で Repair 21 が reopen、get_theory は回復。"
+  "last_updated": "2026-12-25",
+  "note": "Round 130、総合判定 注意（正常 21・注意 0・異常 2）。Repair 0b/7 を再 close、Repair 16・21 は reopen のまま。"
  }
 }

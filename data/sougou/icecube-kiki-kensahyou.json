@@ -4,11 +4,11 @@
  "kind": "検査票",
  "scope": "summary",
  "source_artifact": "https://claude.ai/artifact/5y6WhGks865aHGLNxTqzTQ",
- "exported_at": "2026-12-24T11:23:36+09:00",
+ "exported_at": "2026-12-25T11:23:39+09:00",
  "summary": {
   "verdict": "正常",
   "count": 60,
-  "last_updated": "2026-12-24",
-  "note": "Round 78、判定 正常。2 機器とも状態は ok。"
+  "last_updated": "2026-12-25",
+  "note": "Round 79、判定 正常。2 機器とも状態は ok。"
  }
 }
