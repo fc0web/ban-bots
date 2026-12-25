@@ -12,12 +12,12 @@
         "raw": 20
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
+    "new_today": 1,
+    "newly_added_this_run": 1,
     "raw_fetched": 28,
-    "seen_previously": 8
+    "seen_previously": 7
   },
-  "fetched_at": "2026-11-25T13:58:50+09:00",
+  "fetched_at": "2026-12-25T11:42:29+09:00",
   "params": {
     "pubmed": {
       "queries": [
@@ -52,6 +52,22 @@
     },
     "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "Çobanoğlu N",
+        "Gökalp S"
+      ],
+      "category": "Acta psychologica",
+      "date": "2026 Dec 23",
+      "id": "pubmed:43234674",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Corrigendum to \"Examining primary school students' critical-thinking, problem-solving and decision-making skills\" [Acta Psychologica 272 (2027) 108255].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234674/"
+    }
+  ],
   "source": "pubmed+rss"
 }

@@ -1,9 +1,25 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 21,
-  "generated_at": "2026-12-24T11:52:21+09:00",
+  "count": 22,
+  "generated_at": "2026-12-25T11:42:29+09:00",
   "records": [
+    {
+      "authors": [
+        "Çobanoğlu N",
+        "Gökalp S"
+      ],
+      "category": "Acta psychologica",
+      "date": "2026 Dec 23",
+      "first_seen_date": "2026-12-25",
+      "id": "pubmed:43234674",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Corrigendum to \"Examining primary school students' critical-thinking, problem-solving and decision-making skills\" [Acta Psychologica 272 (2027) 108255].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234674/"
+    },
     {
       "authors": [
         "Oyinlola O",
@@ -413,5 +429,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099569/"
     }
   ],
-  "total_before_cap": 21
+  "total_before_cap": 22
 }

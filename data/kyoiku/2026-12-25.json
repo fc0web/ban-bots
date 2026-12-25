@@ -1,0 +1,196 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
+  },
+  "fetched_at": "2026-12-25T11:42:15+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Olivier Collin"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-23T15:01:32Z",
+      "id": "http://arxiv.org/abs/2612.39273v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39273v1",
+      "source": "arxiv",
+      "title": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
+      "url": "https://arxiv.org/abs/2612.39273v1"
+    },
+    {
+      "authors": [
+        "Vesa Halava"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-23T08:24:37Z",
+      "id": "http://arxiv.org/abs/2612.38560v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.38560v1",
+      "source": "arxiv",
+      "title": "Undecidability Beyond the Turing Machine: Finite Means, Infinite Evolution, and Observation",
+      "url": "https://arxiv.org/abs/2612.38560v1"
+    },
+    {
+      "authors": [
+        "Anatoly Eydelzon"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-12T02:32:35Z",
+      "id": "http://arxiv.org/abs/2612.19572v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.19572v2",
+      "source": "arxiv",
+      "title": "A Sharp Refinement and an Exact Symmetric Identity for an Inequality on the Sides of a Triangle",
+      "url": "https://arxiv.org/abs/2612.19572v2"
+    },
+    {
+      "authors": [
+        "Nuriddinov, Baxtiyor Shovkat ugli"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-25",
+      "id": "25618919",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ENHANCING PEDAGOGICAL OPPORTUNITIES FOR OPTIMISING THE LEARNING ACTIVITIES OF PRIMARY SCHOOL PUPILS",
+      "url": "https://zenodo.org/records/25618919"
+    },
+    {
+      "authors": [
+        "muslihah, nurul"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "id": "25618886",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Initial Acceptance of Si-Cegah Hebat, a Mobile Nutrition Education App for Stunting Prevention, among Mothers of Young Children in Indonesia: A Formative Cross-Sectional Study",
+      "url": "https://zenodo.org/records/25618886"
+    },
+    {
+      "authors": [
+        "Buriyeva Muyassar Furqat qizi Jizzakh State Pedagogical University Faculty of Primary Education and Preschool Education Pedagogy Third-year student, Primary Education programme",
+        "Scientific supervisor: Kuttibekova Guljan Tulepbayevna"
+      ],
+      "category": "Publication",
+      "date": "2026-12-25",
+      "id": "25618901",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "METHODOLOGY FOR DEVELOPING STUDENTS' CREATIVE ACTIVITY THROUGH WORKING WITH DIFFERENT MATERIALS IN TECHNOLOGY LESSONS",
+      "url": "https://zenodo.org/records/25618901"
+    },
+    {
+      "authors": [
+        "Ang, Uijin"
+      ],
+      "category": "Book chapter",
+      "date": "2026-12-25",
+      "id": "25618452",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reconstructing the History of Southern Min Phonology through Dialect Maps: A Study in Geo-Historical Linguistics",
+      "url": "https://zenodo.org/records/25618452"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-25",
+      "id": "25618591",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Differentiability of the first passage percolation time constant at the coordinate directions",
+      "url": "https://zenodo.org/records/25618591"
+    },
+    {
+      "authors": [
+        "Burkhart, Joshua"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-24",
+      "id": "25618459",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ten Open Questions Across the Sciences: A Curated Prospectus of Verifiable Problems for Students of Science",
+      "url": "https://zenodo.org/records/25618459"
+    },
+    {
+      "authors": [
+        "Dedato, Kalid M.",
+        "Salvacion, Jr., Arnaldo B."
+      ],
+      "category": "Journal article",
+      "date": "2026-12-25",
+      "id": "25618431",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THE ODYSSEY OF NON-MAPEH JUNIOR HIGH SCHOOL TEACHERS: A PHENOMENOLOGICAL INQUIRY",
+      "url": "https://zenodo.org/records/25618431"
+    },
+    {
+      "authors": [
+        "Vaid, Krishiv"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-25",
+      "id": "25618126",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Sorting Pairs in Bins: Exact Values Through 39 and a Recurrence for Odd Sizes",
+      "url": "https://zenodo.org/records/25618126"
+    },
+    {
+      "authors": [
+        "Zhang, Mingge"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-25",
+      "id": "25617925",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "NO DIFFUSION: Generate the World, Then Render the Image — From Semantic Compression to World Modeling, Leave Determinism to Mathematics and Physics",
+      "url": "https://zenodo.org/records/25617925"
+    },
+    {
+      "authors": [
+        "Baiti, Ahmad Awaluddin",
+        "Walipranoto, Ponco"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-25",
+      "id": "25617748",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Look-alike electronic components: smartphone photographs from 39 phone models for cross-device recognition",
+      "url": "https://zenodo.org/records/25617748"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

@@ -323,3 +323,12 @@
 {"af": 4, "ban": "puzzle-ban", "date": "2026-12-24", "new": 0, "status": "ok"}
 {"af": 49, "ban": "senkou-kenkyuu-kanshi", "date": "2026-12-24", "new": 33, "status": "ok"}
 {"af": 8, "ban": "uranai", "date": "2026-12-24", "new": 0, "status": "ok"}
+{"af": 5, "ban": "fx-ban", "date": "2026-12-25", "new": 0, "status": "ok"}
+{"af": 4, "ban": "game-ban", "date": "2026-12-25", "new": 0, "status": "ok"}
+{"af": 0, "ban": "kokoku-ban", "date": "2026-12-25", "new": 0, "status": "warn"}
+{"af": 30, "ban": "kyoiku", "date": "2026-12-25", "new": 13, "status": "ok"}
+{"af": 10, "ban": "manga-anime-ban", "date": "2026-12-25", "new": 0, "status": "ok"}
+{"af": 217, "ban": "news-ban", "date": "2026-12-25", "new": 31, "status": "ok"}
+{"af": 4, "ban": "puzzle-ban", "date": "2026-12-25", "new": 0, "status": "ok"}
+{"af": 30, "ban": "senkou-kenkyuu-kanshi", "date": "2026-12-25", "new": 30, "status": "ok"}
+{"af": 8, "ban": "uranai", "date": "2026-12-25", "new": 1, "status": "ok"}

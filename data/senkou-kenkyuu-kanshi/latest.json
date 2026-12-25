@@ -2,8 +2,457 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-24T11:52:18+09:00",
+  "generated_at": "2026-12-25T11:42:25+09:00",
   "records": [
+    {
+      "authors": [
+        "Xiao Zheng",
+        "Wenchi Cheng",
+        "Jingqing Wang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-24T01:40:16Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40154v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40154v1",
+      "source": "arxiv",
+      "title": "Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS",
+      "url": "https://arxiv.org/abs/2612.40154v1"
+    },
+    {
+      "authors": [
+        "Charles Cao"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-24T00:53:24Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40124v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40124v1",
+      "source": "arxiv",
+      "title": "A $Θ(\\log k)$ Worst-Case Gap Between Network Coding and Fractional Routing in Undirected Multiple-Unicast Networks",
+      "url": "https://arxiv.org/abs/2612.40124v1"
+    },
+    {
+      "authors": [
+        "I. Zakir Ahmed",
+        "Hamid Sadjadpour"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T23:51:04Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40086v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40086v1",
+      "source": "arxiv",
+      "title": "An Information-Theoretic Perspective on Cooperative and Independent Orchestration: A~3GPP Channel-Estimation Case Study",
+      "url": "https://arxiv.org/abs/2612.40086v1"
+    },
+    {
+      "authors": [
+        "Roxana Smarandache",
+        "Vahid Nourozi",
+        "David G. M. Mitchell"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T23:25:36Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40077v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40077v1",
+      "source": "arxiv",
+      "title": "Modular Design of Sparse Quantum CSS Codes with Improved Minimum Distance",
+      "url": "https://arxiv.org/abs/2612.40077v1"
+    },
+    {
+      "authors": [
+        "Kirill Osipov"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T23:12:29Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40068v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40068v1",
+      "source": "arxiv",
+      "title": "Exact Counting and Quantum Simulation on Grids and Graphs of Polynomial Growth",
+      "url": "https://arxiv.org/abs/2612.40068v1"
+    },
+    {
+      "authors": [
+        "Tom Kuipers",
+        "Amirmohammad Farzaneh",
+        "Osvaldo Simeone"
+      ],
+      "category": "cs.CR",
+      "date": "2026-12-23T22:13:04Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40035v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40035v1",
+      "source": "arxiv",
+      "title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.40035v1"
+    },
+    {
+      "authors": [
+        "Akbar Rafiey",
+        "Ashkan Soleymani",
+        "Patrick Jaillet"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-23T21:45:43Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.40016v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40016v1",
+      "source": "arxiv",
+      "title": "A Dichotomy Theorem for CSP-Based Ideal Membership",
+      "url": "https://arxiv.org/abs/2612.40016v1"
+    },
+    {
+      "authors": [
+        "Shrinivas Kudekar",
+        "Ruediger Urbanke"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T21:12:01Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39978v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39978v1",
+      "source": "arxiv",
+      "title": "Degree Scaling Near Capacity for Uncoupled LDPC Ensembles under Belief Propagation",
+      "url": "https://arxiv.org/abs/2612.39978v1"
+    },
+    {
+      "authors": [
+        "Marcel Mordarski",
+        "Ismail Akhalwaya"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T20:43:29Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39952v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39952v1",
+      "source": "arxiv",
+      "title": "What It Costs Quantum Observers to Disagree",
+      "url": "https://arxiv.org/abs/2612.39952v1"
+    },
+    {
+      "authors": [
+        "Yiwen Kou",
+        "Yimeng Wang",
+        "Raghu Meka"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-23T19:36:37Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39885v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39885v1",
+      "source": "arxiv",
+      "title": "Learning with Erasures",
+      "url": "https://arxiv.org/abs/2612.39885v1"
+    },
+    {
+      "authors": [
+        "Sahan Liyanaarachchi",
+        "Sennur Ulukus"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T19:00:51Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39811v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39811v1",
+      "source": "arxiv",
+      "title": "Timeliness: A Metric Whose Time Has Come",
+      "url": "https://arxiv.org/abs/2612.39811v1"
+    },
+    {
+      "authors": [
+        "Young Kun Ko"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-23T18:59:26Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39761v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39761v1",
+      "source": "arxiv",
+      "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
+      "url": "https://arxiv.org/abs/2612.39761v1"
+    },
+    {
+      "authors": [
+        "Huanjian Zhou",
+        "Chengchang Liu",
+        "Taiji Suzuki"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-23T18:30:30Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39689v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39689v1",
+      "source": "arxiv",
+      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+      "url": "https://arxiv.org/abs/2612.39689v1"
+    },
+    {
+      "authors": [
+        "Aaron Trowbridge"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T18:22:57Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39674v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39674v1",
+      "source": "arxiv",
+      "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+      "url": "https://arxiv.org/abs/2612.39674v1"
+    },
+    {
+      "authors": [
+        "Sanjeev Manivannan",
+        "Vinay Chennamolla",
+        "Sharanya Gupta Shathavelli",
+        "Ashish Reddy Tummuri"
+      ],
+      "category": "cs.CV",
+      "date": "2026-12-23T18:15:34Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39658v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39658v1",
+      "source": "arxiv",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "url": "https://arxiv.org/abs/2612.39658v1"
+    },
+    {
+      "authors": [
+        "Yiming Li",
+        "Zimu Li",
+        "Zhengyi Han",
+        "Han Zheng",
+        "Zi-Wen Liu"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T17:57:22Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39619v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39619v1",
+      "source": "arxiv",
+      "title": "Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory",
+      "url": "https://arxiv.org/abs/2612.39619v1"
+    },
+    {
+      "authors": [
+        "Sudais Arif"
+      ],
+      "category": "cs.FL",
+      "date": "2026-12-23T17:40:39Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39593v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39593v1",
+      "source": "arxiv",
+      "title": "The Exact State Complexity of Complementing Two-Way Deterministic Finite Automata",
+      "url": "https://arxiv.org/abs/2612.39593v1"
+    },
+    {
+      "authors": [
+        "Antonio Sannia",
+        "Barbara Jasser",
+        "Seth Lloyd",
+        "Roberto Menta"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T17:33:17Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39580v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39580v1",
+      "source": "arxiv",
+      "title": "Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation",
+      "url": "https://arxiv.org/abs/2612.39580v1"
+    },
+    {
+      "authors": [
+        "Xiang Rao"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-23T17:31:59Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39574v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39574v1",
+      "source": "arxiv",
+      "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
+      "url": "https://arxiv.org/abs/2612.39574v1"
+    },
+    {
+      "authors": [
+        "Zimu Li",
+        "Zhengyi Han",
+        "Hexuan Li",
+        "Yiming Li",
+        "Zi-Wen Liu"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T17:17:17Z",
+      "first_seen_date": "2026-12-25",
+      "id": "http://arxiv.org/abs/2612.39543v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39543v1",
+      "source": "arxiv",
+      "title": "High-order unitary designs with optimal gate count and depth",
+      "url": "https://arxiv.org/abs/2612.39543v1"
+    },
+    {
+      "authors": [
+        "Liao, Chuchu",
+        "Mai, Jingyun",
+        "Pan, Liping",
+        "Guan, Yilin",
+        "Lu, Liying",
+        "Huang, Dongmin",
+        "Lai, Huailei",
+        "Lu, Hongzhou",
+        "Lin, Zhenlang",
+        "Wang, Wenjin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-25",
+      "id": "25588119",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Video-PSG: Synchronized Camera and PSG Signals for Neonatal Sleep Staging",
+      "url": "https://zenodo.org/records/25588119"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Other",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618708",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Table of Contents, Part by Part (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618708"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618706",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Introduction: The Root Misconception of Exogenous Accentual Metrics (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618706"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618700",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 1. Epistemological Preliminaries: Datasets and the Exo-African Postulate (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618700"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618696",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 2. The Accentual School of Classical Swahili Poetry (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618696"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618694",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 3. Graphic Reason, Swahili Phonology, and the 3-Layer Theory of Swahili Poetics (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618694"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618692",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 4. The Terminological Proof: The Accentual Lexical Void amid the Swahili Metrical Lexicon (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618692"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618686",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 7. The Cost of Formal and Scientific Methods: Epistemological Rupture and Academic Inertia (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618686"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618682",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 9. Empirical Proofs: Experimental Verification of the Formal Syllabic and Accentual Models (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618682"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "first_seen_date": "2026-12-25",
+      "id": "25618678",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 11. General Conclusion: The Dismantling of the Procrustean Bed and the Call for Open Science (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618678"
+    },
     {
       "authors": [
         "Corinthia Beatrix Aberlé"
@@ -318,464 +767,6 @@
       "source": "arxiv",
       "title": "Achieving Optimal Age of Information in Discontinuous Reception Devices",
       "url": "https://arxiv.org/abs/2612.37621v1"
-    },
-    {
-      "authors": [
-        "Mamadjanov Ma'ruf Maxmudjanovich"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586743",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "SCIENTIFIC AND METHODOLOGICAL FOUNDATIONS FOR ASSESSING THE DEFORMATION OF BUILDINGS AND STRUCTURES THROUGH PHOTOGRAMMETRIC MONITORING IN GEODESY",
-      "url": "https://zenodo.org/records/25586743"
-    },
-    {
-      "authors": [
-        "Prizmic, Mark Vladimir"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586780",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Erdős–Gyárfás conjecture for triangle-free graphs of treewidth at most seven",
-      "url": "https://zenodo.org/records/25586780"
-    },
-    {
-      "authors": [
-        "Yu, Byunggu"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586710",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-      "url": "https://zenodo.org/records/25586710"
-    },
-    {
-      "authors": [
-        "Anonymous"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586175",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "A computer-assisted proof of the Martel–Merle virial estimate for the critical generalized KdV equation",
-      "url": "https://zenodo.org/records/25586175"
-    },
-    {
-      "authors": [
-        "Sofyan, Sofyan"
-      ],
-      "category": "Computational notebook",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25585772",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A Discrete-Move L-SHADE for Joint Photovoltaic Hosting Capacity and Passive Filter Placement",
-      "url": "https://zenodo.org/records/25585772"
-    },
-    {
-      "authors": [
-        "Nuril, Muhammad Hayyu Hani",
-        "Aulia, Yoosita",
-        "Sayidah, Nur",
-        "Tampubolon, Liosten Rianna Roosida Ully"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586378",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Filing Online, Meeting Offline: Electronic Tax Filing and the Compliance Burden of Small Firms across 164 Economies",
-      "url": "https://zenodo.org/records/25586378"
-    },
-    {
-      "authors": [
-        "Wang, Zhong-Li",
-        "Yang, Chun"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586437",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Open science deposit for cross-database RA-OXPHOS coupling meta-analysis",
-      "url": "https://zenodo.org/records/25586437"
-    },
-    {
-      "authors": [
-        "Daeho, Han",
-        "Akimov, Alexey V."
-      ],
-      "category": "Software",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586549",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "Quantum Dynamics With Local Diabatic Representation Using Distributed Gaussian Bases: data and scripts",
-      "url": "https://zenodo.org/records/25586549"
-    },
-    {
-      "authors": [
-        "Nuril, Muhammad Hayyu Hani",
-        "Tampubolon, Liosten Rianna Roosida Ully",
-        "Suyanto",
-        "Dwiningwarni, Sayekti Suindyah"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586372",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Farm Jobs or Lagging Places? Indonesia's Workforce Digital Divide",
-      "url": "https://zenodo.org/records/25586372"
-    },
-    {
-      "authors": [
-        "Anonymous"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-24",
-      "id": "25586001",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "A computer-assisted proof of the spectral conditions for smooth type II blow-up of the four-dimensional energy-critical wave equation",
-      "url": "https://zenodo.org/records/25586001"
-    },
-    {
-      "authors": [
-        "Changzheng Zhou",
-        "Ziqing Zhou"
-      ],
-      "category": "Computability, Logic, AI Algorithms",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-24",
-      "id": "https://openalex.org/W7254001127",
-      "license": "cc-by",
-      "phrase": "minimum description length",
-      "source": "openalex",
-      "title": "Generative Boundary H- Minimum Description Length as a Candidate for Generative Order- A Falsification Structure",
-      "url": "https://doi.org/10.5281/zenodo.25548141"
-    },
-    {
-      "authors": [
-        "Anastasios Kontogiorgis",
-        "Mélanie Bouroche"
-      ],
-      "category": "Traffic control and management",
-      "date": "2026-12-22",
-      "first_seen_date": "2026-12-24",
-      "id": "https://openalex.org/W7254002639",
-      "license": "",
-      "phrase": "emergent communication",
-      "source": "openalex",
-      "title": "CAV Unsignalised Intersection Crossing with Unreliable Emergent Communication: A Comprehensive Analysis Under Diverse Disruptions",
-      "url": "https://doi.org/10.1177/30504554261510966"
-    },
-    {
-      "authors": [
-        "Yuqi Cheng",
-        "Boshuai Zhang",
-        "Yijin Li",
-        "Chandra Sekhar Reddy Edula",
-        "Xiuwei Zhang"
-      ],
-      "category": "Multi-Agent Systems and Negotiation",
-      "date": "2026-12-21",
-      "first_seen_date": "2026-12-24",
-      "id": "https://openalex.org/W7253974330",
-      "license": "cc-by",
-      "phrase": "emergent communication",
-      "source": "openalex",
-      "title": "Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2612.34994"
-    },
-    {
-      "authors": [
-        "Xiao Shao"
-      ],
-      "category": "stat.ML",
-      "date": "2026-12-22T02:17:14Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.36135v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.36135v1",
-      "source": "arxiv",
-      "title": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
-      "url": "https://arxiv.org/abs/2612.36135v1"
-    },
-    {
-      "authors": [
-        "Tahmid Zaman Tahi",
-        "Syed Samiul Alam",
-        "Haolin Tang",
-        "Changqing Luo",
-        "Wei Wang",
-        "Yanxiao Zhao"
-      ],
-      "category": "eess.SP",
-      "date": "2026-12-22T01:09:11Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.36076v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.36076v1",
-      "source": "arxiv",
-      "title": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
-      "url": "https://arxiv.org/abs/2612.36076v1"
-    },
-    {
-      "authors": [
-        "Tristan Shin"
-      ],
-      "category": "math.CO",
-      "date": "2026-12-22T00:20:40Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.36044v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.36044v1",
-      "source": "arxiv",
-      "title": "A Gaussian lower bound construction for the sum-difference constant",
-      "url": "https://arxiv.org/abs/2612.36044v1"
-    },
-    {
-      "authors": [
-        "Bryan Ford"
-      ],
-      "category": "math.LO",
-      "date": "2026-12-22T00:06:11Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.36035v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.36035v1",
-      "source": "arxiv",
-      "title": "Strict Rule-Implication over Grounded Arithmetic",
-      "url": "https://arxiv.org/abs/2612.36035v1"
-    },
-    {
-      "authors": [
-        "Karan Tandon"
-      ],
-      "category": "cs.DS",
-      "date": "2026-12-21T23:31:13Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.36006v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.36006v1",
-      "source": "arxiv",
-      "title": "Exact subexponential counting of linear extensions",
-      "url": "https://arxiv.org/abs/2612.36006v1"
-    },
-    {
-      "authors": [
-        "Minyu Chen",
-        "Guoqiang Li"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-21T23:08:49Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35992v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35992v1",
-      "source": "arxiv",
-      "title": "Finite quasigroup isomorphism in $n^{O((\\log n)^{1-\\varepsilon})}$ time",
-      "url": "https://arxiv.org/abs/2612.35992v1"
-    },
-    {
-      "authors": [
-        "Yusuke Watanabe"
-      ],
-      "category": "math.AG",
-      "date": "2026-12-21T23:03:04Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35983v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35983v1",
-      "source": "arxiv",
-      "title": "The Geometry of Exact Recovery in Belief Propagation",
-      "url": "https://arxiv.org/abs/2612.35983v1"
-    },
-    {
-      "authors": [
-        "Minyu Chen",
-        "Guoqiang Li"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-21T23:00:16Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35979v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35979v1",
-      "source": "arxiv",
-      "title": "Graph Isomorphism in $2^{o(\\log^2 n)}$ Time via Common Extensions of Local Bijections",
-      "url": "https://arxiv.org/abs/2612.35979v1"
-    },
-    {
-      "authors": [
-        "Son Ho",
-        "Guillaume Boisseau",
-        "Aymeric Fromherz"
-      ],
-      "category": "cs.PL",
-      "date": "2026-12-21T22:58:25Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35978v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35978v1",
-      "source": "arxiv",
-      "title": "Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking",
-      "url": "https://arxiv.org/abs/2612.35978v1"
-    },
-    {
-      "authors": [
-        "Max A. Deppert",
-        "Klaus Jansen",
-        "Yan Loose",
-        "Lis Pirotton",
-        "Nils Schiller"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-21T21:41:15Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35888v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35888v1",
-      "source": "arxiv",
-      "title": "Extending the Liu-Layland Bound to Release Jitter",
-      "url": "https://arxiv.org/abs/2612.35888v1"
-    },
-    {
-      "authors": [
-        "Xin Li"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-21T20:59:18Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35847v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35847v1",
-      "source": "arxiv",
-      "title": "More on Correlation Bounds for Polynomials",
-      "url": "https://arxiv.org/abs/2612.35847v1"
-    },
-    {
-      "authors": [
-        "Noga Zemer",
-        "Yishay Mansour",
-        "Shai Fine"
-      ],
-      "category": "cs.LG",
-      "date": "2026-12-21T20:38:14Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35825v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35825v1",
-      "source": "arxiv",
-      "title": "Convex Information-Theoretic Formulation for Source-Free Multiple-Source Domain Adaptation",
-      "url": "https://arxiv.org/abs/2612.35825v1"
-    },
-    {
-      "authors": [
-        "Christoph Grüne",
-        "Dorothee Henke",
-        "Berit Johannes",
-        "Eva Ley",
-        "Maximilian Merkert",
-        "James B. Orlin",
-        "Lasse Wulf"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-21T19:24:03Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35701v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35701v1",
-      "source": "arxiv",
-      "title": "On the Complexity of Partial Inverse Problems",
-      "url": "https://arxiv.org/abs/2612.35701v1"
-    },
-    {
-      "authors": [
-        "Joshveer Grewal",
-        "Cyrus Desai",
-        "Eric Ni",
-        "Sam Desai"
-      ],
-      "category": "cs.LG",
-      "date": "2026-12-21T19:12:56Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35687v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35687v1",
-      "source": "arxiv",
-      "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch",
-      "url": "https://arxiv.org/abs/2612.35687v1"
-    },
-    {
-      "authors": [
-        "Bader Ammari",
-        "Shohei Nakamura",
-        "Hiroshi Tsuji"
-      ],
-      "category": "math.FA",
-      "date": "2026-12-21T18:56:07Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35500v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35500v1",
-      "source": "arxiv",
-      "title": "A Brascamp--Lieb inequality for the Gaussian relative entropy power",
-      "url": "https://arxiv.org/abs/2612.35500v1"
-    },
-    {
-      "authors": [
-        "Rabsan Galib Ahmed",
-        "Sujeet Bhalerao",
-        "Sungjai Lee",
-        "Felix Leditzky",
-        "Debbie Leung",
-        "Luke Schaeffer",
-        "Graeme Smith"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-21T18:49:06Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35474v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35474v1",
-      "source": "arxiv",
-      "title": "Quantum capacity of qubit channels in Gaussian-land",
-      "url": "https://arxiv.org/abs/2612.35474v1"
-    },
-    {
-      "authors": [
-        "Idris Delsol",
-        "Omar Fawzi",
-        "Akshay Ramachandran"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-21T18:25:13Z",
-      "first_seen_date": "2026-12-23",
-      "id": "http://arxiv.org/abs/2612.35413v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.35413v1",
-      "source": "arxiv",
-      "title": "Computational Complexity of Optimally Encoding a Qubit",
-      "url": "https://arxiv.org/abs/2612.35413v1"
     }
   ],
   "total_before_cap": 715

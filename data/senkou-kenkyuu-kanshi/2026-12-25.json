@@ -1,0 +1,476 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 0,
+        "raw": 0
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 30,
+    "newly_added_this_run": 30,
+    "raw_fetched": 30,
+    "seen_previously": 0
+  },
+  "fetched_at": "2026-12-25T11:42:25+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Xiao Zheng",
+        "Wenchi Cheng",
+        "Jingqing Wang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-24T01:40:16Z",
+      "id": "http://arxiv.org/abs/2612.40154v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40154v1",
+      "source": "arxiv",
+      "title": "Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS",
+      "url": "https://arxiv.org/abs/2612.40154v1"
+    },
+    {
+      "authors": [
+        "Charles Cao"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-24T00:53:24Z",
+      "id": "http://arxiv.org/abs/2612.40124v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40124v1",
+      "source": "arxiv",
+      "title": "A $Θ(\\log k)$ Worst-Case Gap Between Network Coding and Fractional Routing in Undirected Multiple-Unicast Networks",
+      "url": "https://arxiv.org/abs/2612.40124v1"
+    },
+    {
+      "authors": [
+        "I. Zakir Ahmed",
+        "Hamid Sadjadpour"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T23:51:04Z",
+      "id": "http://arxiv.org/abs/2612.40086v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40086v1",
+      "source": "arxiv",
+      "title": "An Information-Theoretic Perspective on Cooperative and Independent Orchestration: A~3GPP Channel-Estimation Case Study",
+      "url": "https://arxiv.org/abs/2612.40086v1"
+    },
+    {
+      "authors": [
+        "Roxana Smarandache",
+        "Vahid Nourozi",
+        "David G. M. Mitchell"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T23:25:36Z",
+      "id": "http://arxiv.org/abs/2612.40077v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40077v1",
+      "source": "arxiv",
+      "title": "Modular Design of Sparse Quantum CSS Codes with Improved Minimum Distance",
+      "url": "https://arxiv.org/abs/2612.40077v1"
+    },
+    {
+      "authors": [
+        "Kirill Osipov"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T23:12:29Z",
+      "id": "http://arxiv.org/abs/2612.40068v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40068v1",
+      "source": "arxiv",
+      "title": "Exact Counting and Quantum Simulation on Grids and Graphs of Polynomial Growth",
+      "url": "https://arxiv.org/abs/2612.40068v1"
+    },
+    {
+      "authors": [
+        "Tom Kuipers",
+        "Amirmohammad Farzaneh",
+        "Osvaldo Simeone"
+      ],
+      "category": "cs.CR",
+      "date": "2026-12-23T22:13:04Z",
+      "id": "http://arxiv.org/abs/2612.40035v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40035v1",
+      "source": "arxiv",
+      "title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.40035v1"
+    },
+    {
+      "authors": [
+        "Akbar Rafiey",
+        "Ashkan Soleymani",
+        "Patrick Jaillet"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-23T21:45:43Z",
+      "id": "http://arxiv.org/abs/2612.40016v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.40016v1",
+      "source": "arxiv",
+      "title": "A Dichotomy Theorem for CSP-Based Ideal Membership",
+      "url": "https://arxiv.org/abs/2612.40016v1"
+    },
+    {
+      "authors": [
+        "Shrinivas Kudekar",
+        "Ruediger Urbanke"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T21:12:01Z",
+      "id": "http://arxiv.org/abs/2612.39978v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39978v1",
+      "source": "arxiv",
+      "title": "Degree Scaling Near Capacity for Uncoupled LDPC Ensembles under Belief Propagation",
+      "url": "https://arxiv.org/abs/2612.39978v1"
+    },
+    {
+      "authors": [
+        "Marcel Mordarski",
+        "Ismail Akhalwaya"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T20:43:29Z",
+      "id": "http://arxiv.org/abs/2612.39952v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39952v1",
+      "source": "arxiv",
+      "title": "What It Costs Quantum Observers to Disagree",
+      "url": "https://arxiv.org/abs/2612.39952v1"
+    },
+    {
+      "authors": [
+        "Yiwen Kou",
+        "Yimeng Wang",
+        "Raghu Meka"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-23T19:36:37Z",
+      "id": "http://arxiv.org/abs/2612.39885v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39885v1",
+      "source": "arxiv",
+      "title": "Learning with Erasures",
+      "url": "https://arxiv.org/abs/2612.39885v1"
+    },
+    {
+      "authors": [
+        "Sahan Liyanaarachchi",
+        "Sennur Ulukus"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-23T19:00:51Z",
+      "id": "http://arxiv.org/abs/2612.39811v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39811v1",
+      "source": "arxiv",
+      "title": "Timeliness: A Metric Whose Time Has Come",
+      "url": "https://arxiv.org/abs/2612.39811v1"
+    },
+    {
+      "authors": [
+        "Young Kun Ko"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-23T18:59:26Z",
+      "id": "http://arxiv.org/abs/2612.39761v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39761v1",
+      "source": "arxiv",
+      "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
+      "url": "https://arxiv.org/abs/2612.39761v1"
+    },
+    {
+      "authors": [
+        "Huanjian Zhou",
+        "Chengchang Liu",
+        "Taiji Suzuki"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-23T18:30:30Z",
+      "id": "http://arxiv.org/abs/2612.39689v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39689v1",
+      "source": "arxiv",
+      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+      "url": "https://arxiv.org/abs/2612.39689v1"
+    },
+    {
+      "authors": [
+        "Aaron Trowbridge"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T18:22:57Z",
+      "id": "http://arxiv.org/abs/2612.39674v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39674v1",
+      "source": "arxiv",
+      "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+      "url": "https://arxiv.org/abs/2612.39674v1"
+    },
+    {
+      "authors": [
+        "Sanjeev Manivannan",
+        "Vinay Chennamolla",
+        "Sharanya Gupta Shathavelli",
+        "Ashish Reddy Tummuri"
+      ],
+      "category": "cs.CV",
+      "date": "2026-12-23T18:15:34Z",
+      "id": "http://arxiv.org/abs/2612.39658v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39658v1",
+      "source": "arxiv",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "url": "https://arxiv.org/abs/2612.39658v1"
+    },
+    {
+      "authors": [
+        "Yiming Li",
+        "Zimu Li",
+        "Zhengyi Han",
+        "Han Zheng",
+        "Zi-Wen Liu"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T17:57:22Z",
+      "id": "http://arxiv.org/abs/2612.39619v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39619v1",
+      "source": "arxiv",
+      "title": "Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory",
+      "url": "https://arxiv.org/abs/2612.39619v1"
+    },
+    {
+      "authors": [
+        "Sudais Arif"
+      ],
+      "category": "cs.FL",
+      "date": "2026-12-23T17:40:39Z",
+      "id": "http://arxiv.org/abs/2612.39593v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39593v1",
+      "source": "arxiv",
+      "title": "The Exact State Complexity of Complementing Two-Way Deterministic Finite Automata",
+      "url": "https://arxiv.org/abs/2612.39593v1"
+    },
+    {
+      "authors": [
+        "Antonio Sannia",
+        "Barbara Jasser",
+        "Seth Lloyd",
+        "Roberto Menta"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T17:33:17Z",
+      "id": "http://arxiv.org/abs/2612.39580v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39580v1",
+      "source": "arxiv",
+      "title": "Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation",
+      "url": "https://arxiv.org/abs/2612.39580v1"
+    },
+    {
+      "authors": [
+        "Xiang Rao"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-23T17:31:59Z",
+      "id": "http://arxiv.org/abs/2612.39574v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39574v1",
+      "source": "arxiv",
+      "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
+      "url": "https://arxiv.org/abs/2612.39574v1"
+    },
+    {
+      "authors": [
+        "Zimu Li",
+        "Zhengyi Han",
+        "Hexuan Li",
+        "Yiming Li",
+        "Zi-Wen Liu"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-23T17:17:17Z",
+      "id": "http://arxiv.org/abs/2612.39543v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39543v1",
+      "source": "arxiv",
+      "title": "High-order unitary designs with optimal gate count and depth",
+      "url": "https://arxiv.org/abs/2612.39543v1"
+    },
+    {
+      "authors": [
+        "Liao, Chuchu",
+        "Mai, Jingyun",
+        "Pan, Liping",
+        "Guan, Yilin",
+        "Lu, Liying",
+        "Huang, Dongmin",
+        "Lai, Huailei",
+        "Lu, Hongzhou",
+        "Lin, Zhenlang",
+        "Wang, Wenjin"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-24",
+      "id": "25588119",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Video-PSG: Synchronized Camera and PSG Signals for Neonatal Sleep Staging",
+      "url": "https://zenodo.org/records/25588119"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Other",
+      "date": "2026-10-02",
+      "id": "25618708",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Table of Contents, Part by Part (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618708"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618706",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Introduction: The Root Misconception of Exogenous Accentual Metrics (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618706"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618700",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 1. Epistemological Preliminaries: Datasets and the Exo-African Postulate (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618700"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618696",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 2. The Accentual School of Classical Swahili Poetry (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618696"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618694",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 3. Graphic Reason, Swahili Phonology, and the 3-Layer Theory of Swahili Poetics (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618694"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618692",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 4. The Terminological Proof: The Accentual Lexical Void amid the Swahili Metrical Lexicon (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618692"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618686",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 7. The Cost of Formal and Scientific Methods: Epistemological Rupture and Academic Inertia (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618686"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618682",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 9. Empirical Proofs: Experimental Verification of the Formal Syllabic and Accentual Models (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618682"
+    },
+    {
+      "authors": [
+        "Roy, Mathieu"
+      ],
+      "category": "Book chapter",
+      "date": "2026-10-02",
+      "id": "25618678",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Chapter 11. General Conclusion: The Dismantling of the Procrustean Bed and the Call for Open Science (The Procrustean Bed)",
+      "url": "https://zenodo.org/records/25618678"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

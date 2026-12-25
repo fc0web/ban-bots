@@ -1,0 +1,464 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 217,
+    "by_source": {
+      "rss": {
+        "after_filter": 217,
+        "raw": 217
+      }
+    },
+    "new_today": 31,
+    "newly_added_this_run": 31,
+    "raw_fetched": 217,
+    "seen_previously": 9
+  },
+  "fetched_at": "2026-12-25T11:42:21+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-25T10:19:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048676@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。",
+      "url": "https://www.caa.go.jp/notice/entry/048676/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-25T10:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048649@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "法執行専門職員(期間業務職員)の募集について",
+      "url": "https://www.caa.go.jp/notice/entry/048649/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-25T10:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048645@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "照会専門員(非常勤一般職国家公務員)募集について",
+      "url": "https://www.caa.go.jp/notice/entry/048645/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-25T10:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048630@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じな...",
+      "url": "https://www.caa.go.jp/notice/entry/048630/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-25T10:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048566@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
+      "url": "https://www.caa.go.jp/notice/entry/048566/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-24T15:30:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048664@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "消費者安全法の重大事故等に係る公表について(12月24日)",
+      "url": "https://www.caa.go.jp/notice/entry/048664/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-24T15:30:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "048620@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起",
+      "url": "https://www.caa.go.jp/notice/entry/048620/"
+    },
+    {
+      "authors": [
+        "消費者庁"
+      ],
+      "category": "",
+      "date": "2026-12-24T14:00:00+09:00",
+      "feed": "https://www.caa.go.jp/news.rss",
+      "id": "047855@www.caa.go.jp",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "食品、添加物等の規格基準の一部を改正する告示について(イミダクロプリド等)",
+      "url": "https://www.caa.go.jp/notice/entry/047855/"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T10:45:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78322.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和９年度 厚生労働省機構・定員査定について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78322.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T09:50:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和９年度厚生労働省所管予算案関係",
+      "url": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T09:50:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度厚生労働省第二次補正予算案の概要",
+      "url": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78355.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78355.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78226.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和9年度 厚生労働科学研究費補助金公募要項（1次）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78226.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（期間業務職員（健康・生活衛生局）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T08:30:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78177.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "一般職業紹介状況(令和8年11月分)について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78177.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-24T17:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第１４回社会保障審議会年金記録訂正分科会資料",
+      "url": "https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-24T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78309.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度地域医療介護総合確保基金（医療分）の第２回内示について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78309.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-24T15:21:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-24T15:21:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "人工知能（AI）技術の利用と消費者問題に関する消費者委員会意見【12月23日付】",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-24T15:21:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.cao.go.jp/consumer/iinkai/2026/504/shiryou/index.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第504回消費者委員会本会議【12月23日開催】",
+      "url": "https://www.cao.go.jp/consumer/iinkai/2026/504/shiryou/index.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-24T14:42:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai2_senmon_57.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "農薬第二専門調査会（第57回）の開催について（非公開）【1月7日開催】",
+      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai2_senmon_57.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第77回独立行政法人評価制度委員会評価部会 議事概要",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第59回独立行政法人評価制度委員会 議事概要",
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01kanbo05_02000204.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和9年度税制改正要望の結果",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01kanbo05_02000204.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000382.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "地方公共団体の官公需における価格転嫁の取組促進に関する総務大臣書簡の発出",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000382.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban12_04000440.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "総合通信基盤局基幹通信室 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban12_04000440.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000267.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "地方公務員における働き方改革に係る状況 ―令和7年度地方公共団体の勤務条件等に関する調査結果の概要―",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000267.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000266.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和7年度における地方公務員の懲戒処分等の状況（令和7年4月1日〜令和8年3月31日）",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000266.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000170.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年地方公務員給与実態調査結果等の概要",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000170.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000169.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年地方公共団体定員管理調査結果の概要",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000169.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html"
+    }
+  ],
+  "source": "rss"
+}
