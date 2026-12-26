@@ -1,23 +1,23 @@
 {
   "ban": "fx-ban",
   "fetch_stats": {
-    "after_filter": 4,
+    "after_filter": 6,
     "by_source": {
       "arxiv": {
-        "after_filter": 4,
+        "after_filter": 5,
         "raw": 15
       },
       "rss": {
-        "after_filter": 0,
-        "raw": 85
+        "after_filter": 1,
+        "raw": 97
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
-    "raw_fetched": 100,
-    "seen_previously": 4
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 112,
+    "seen_previously": 5
   },
-  "fetched_at": "2026-11-26T13:16:03+09:00",
+  "fetched_at": "2026-12-26T11:29:40+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -54,6 +54,19 @@
     },
     "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [],
+      "category": "",
+      "date": "Fri, 25 Dec 2026 16:00:00 JST",
+      "feed": "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+      "id": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
+      "url": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02"
+    }
+  ],
   "source": "arxiv+rss"
 }

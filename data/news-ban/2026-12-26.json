@@ -1,0 +1,282 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 219,
+    "by_source": {
+      "rss": {
+        "after_filter": 219,
+        "raw": 219
+      }
+    },
+    "new_today": 18,
+    "newly_added_this_run": 18,
+    "raw_fetched": 219,
+    "seen_previously": 12
+  },
+  "fetched_at": "2026-12-26T11:30:06+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T21:10:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78404.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T19:50:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "がん検診ポータルサイトを新設しました",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T18:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "職業紹介事業における職種別手数料、離職状況について",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T15:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78369.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度（令和７年度からの繰越分）医療施設等施設整備費補助金の交付額について（５回目内示）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78369.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T15:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78362.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（３次募集）の交付額の内示について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78362.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T14:30:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78204.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "介護職員数の推移の更新（令和７年分）について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78204.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_20261225.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "MCM戦略を踏まえた必要な支援・法制度等の在り方について",
+      "url": "https://www.mhlw.go.jp/stf/newpage_20261225.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78350.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "2025年度「家庭用品に係る健康被害の</br>年次とりまとめ報告」を公表します",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78350.html"
+    },
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-25T14:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/newpage_78339.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78339.html"
+    },
+    {
+      "authors": [
+        "内閣府"
+      ],
+      "category": "",
+      "date": "2026-12-25T16:17:00+09:00",
+      "feed": "https://www.cao.go.jp/rss/news.rdf",
+      "id": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/016/gijiroku/index.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "第16回人工知能（AI）技術の利用と消費者問題に関する専門調査会 議事録掲載【12月10日開催】",
+      "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/016/gijiroku/index.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001605.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "藤井総務大臣閣議後記者会見の概要",
+      "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001605.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "マイナポータルの一部機能停止に伴う各種手続きへの影響について",
+      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和8年度補正予算（第2号）に伴う対応等",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban18_02000542.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "総合通信基盤局電気通信事業部利用環境課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban18_02000542.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/kenkyu/residential_proxy/02cyber01_04000001_00367.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "レジデンシャルプロキシ対策アライアンス（第2回）",
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/residential_proxy/02cyber01_04000001_00367.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001335.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "危険物の規制に関する規則の一部を改正する省令（案）等に対する意見公募の結果及び改正省令等の公布",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001335.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00322.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "「電子政府における調達のために参照すべき暗号のリスト（CRYPTREC暗号リスト）」の改定(PQC対応)に対する意見募集の結果及びCRYPTREC暗号リストの改定版の公表",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00322.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-25T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000986.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "情報通信審議会 情報通信技術分科会 電波利用環境委員会（第71回）開催案内",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000986.html"
+    }
+  ],
+  "source": "rss"
+}

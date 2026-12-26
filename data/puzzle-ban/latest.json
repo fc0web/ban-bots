@@ -1,8 +1,8 @@
 {
   "ban": "puzzle-ban",
   "cap": 50,
-  "count": 2,
-  "generated_at": "2026-12-25T11:42:22+09:00",
+  "count": 1,
+  "generated_at": "2026-12-26T11:30:06+09:00",
   "records": [
     {
       "authors": [
@@ -18,25 +18,7 @@
       "source": "arxiv",
       "title": "Cal's Favourite Game Is NP-Hard: On the Hardness of Tenebrae Lux's Sliding Puzzles",
       "url": "https://arxiv.org/abs/2611.40233v1"
-    },
-    {
-      "authors": [
-        "Utkarsh Tiwari",
-        "Utkarsh Thanvi",
-        "Armaan Sethi",
-        "Aalok Thakkar",
-        "Neeldhara Misra"
-      ],
-      "category": "cs.CC",
-      "date": "2026-11-18T18:49:27Z",
-      "first_seen_date": "2026-11-25",
-      "id": "http://arxiv.org/abs/2611.24918v2",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2611.24918v2",
-      "source": "arxiv",
-      "title": "Hardness of \"Infinite Energy\" Puzzles",
-      "url": "https://arxiv.org/abs/2611.24918v2"
     }
   ],
-  "total_before_cap": 2
+  "total_before_cap": 1
 }

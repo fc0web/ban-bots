@@ -1,0 +1,172 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 11,
+    "newly_added_this_run": 11,
+    "raw_fetched": 30,
+    "seen_previously": 19
+  },
+  "fetched_at": "2026-12-26T11:30:02+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Olivier Collin"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-23T15:01:32Z",
+      "id": "http://arxiv.org/abs/2612.39273v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39273v2",
+      "source": "arxiv",
+      "title": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
+      "url": "https://arxiv.org/abs/2612.39273v2"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-26",
+      "id": "25645338",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Quantum Transport Through Resonant Pairs in Critical Random Hopping Strips",
+      "url": "https://zenodo.org/records/25645338"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-26",
+      "id": "25645165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Two Symmetry Crossovers, Prime-Tick Field Reversals, and Universal Second-Order Laws in the Wave Trace of Signed Metric Lifts",
+      "url": "https://zenodo.org/records/25645165"
+    },
+    {
+      "authors": [
+        "Paiva, Richard Batista de",
+        "Silva, Maria Clara Pereira e",
+        "Vieira, Iasmim de Araujo",
+        "Nascimento, Carlos Alexandre do",
+        "Rosa, Luciane de Fatima Giroto",
+        "Mantovani, Daielly Melina Nassif"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "id": "25644377",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Mapeamento e Transcrição de Entrevistas – Produção de Materiais Didáticos na EAD: Tensões entre Autoria Docente, Direitos Autorais e Uso de Inteligência Artificial.",
+      "url": "https://zenodo.org/records/25644377"
+    },
+    {
+      "authors": [
+        "Zhang, Youqiang"
+      ],
+      "category": "Software",
+      "date": "2026-12-26",
+      "id": "25645122",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Replication code for: Decomposing two-stage preference compression in participatory public-space renovation: subgroup specification, loss reweighting, and collective choice",
+      "url": "https://zenodo.org/records/25645122"
+    },
+    {
+      "authors": [
+        "Zhang, Youqiang"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "id": "25645119",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Decomposing two-stage preference compression in participatory public-space renovation: subgroup specification, loss reweighting, and collective choice",
+      "url": "https://zenodo.org/records/25645119"
+    },
+    {
+      "authors": [
+        "Kim, Changman"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "id": "25644476",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data, Code and Extended Notes for \"When Does Oxygen Uptake Flexibility Affect Blower Retrofit Economics? A Scenario Analysis for SO-1\"",
+      "url": "https://zenodo.org/records/25644476"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-26",
+      "id": "25644410",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Tours in the mean-field random metric and the nearest-unvisited-vertex walk",
+      "url": "https://zenodo.org/records/25644410"
+    },
+    {
+      "authors": [
+        "Dai, Qingyuan"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "id": "25643911",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Spillover biases contamination audits and decontaminated comparisons of foundation models: code, SpillCheck, item scores and frozen records",
+      "url": "https://zenodo.org/records/25643911"
+    },
+    {
+      "authors": [
+        "Rojas de Delvalle, Gabina Concepción"
+      ],
+      "category": "Journal article",
+      "date": "2026-06-30",
+      "id": "21044808",
+      "license": "cc-by-nc-sa-4.0",
+      "source": "zenodo",
+      "title": "Formación y condiciones de docentes asuncenos para los primeros auxilios",
+      "url": "https://zenodo.org/records/21044808"
+    },
+    {
+      "authors": [
+        "Kim, Seongdae"
+      ],
+      "category": "Software",
+      "date": "2026-12-26",
+      "id": "25643702",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Code for: Education, welfare dependence and persistent high-suicide areas across South Korean districts, 2011 to 2024",
+      "url": "https://zenodo.org/records/25643702"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

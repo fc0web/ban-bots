@@ -2,8 +2,157 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-25T11:42:15+09:00",
+  "generated_at": "2026-12-26T11:30:02+09:00",
   "records": [
+    {
+      "authors": [
+        "Olivier Collin"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-23T15:01:32Z",
+      "first_seen_date": "2026-12-26",
+      "id": "http://arxiv.org/abs/2612.39273v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39273v2",
+      "source": "arxiv",
+      "title": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
+      "url": "https://arxiv.org/abs/2612.39273v2"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25645338",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Quantum Transport Through Resonant Pairs in Critical Random Hopping Strips",
+      "url": "https://zenodo.org/records/25645338"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25645165",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Two Symmetry Crossovers, Prime-Tick Field Reversals, and Universal Second-Order Laws in the Wave Trace of Signed Metric Lifts",
+      "url": "https://zenodo.org/records/25645165"
+    },
+    {
+      "authors": [
+        "Paiva, Richard Batista de",
+        "Silva, Maria Clara Pereira e",
+        "Vieira, Iasmim de Araujo",
+        "Nascimento, Carlos Alexandre do",
+        "Rosa, Luciane de Fatima Giroto",
+        "Mantovani, Daielly Melina Nassif"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25644377",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Mapeamento e Transcrição de Entrevistas – Produção de Materiais Didáticos na EAD: Tensões entre Autoria Docente, Direitos Autorais e Uso de Inteligência Artificial.",
+      "url": "https://zenodo.org/records/25644377"
+    },
+    {
+      "authors": [
+        "Zhang, Youqiang"
+      ],
+      "category": "Software",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25645122",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Replication code for: Decomposing two-stage preference compression in participatory public-space renovation: subgroup specification, loss reweighting, and collective choice",
+      "url": "https://zenodo.org/records/25645122"
+    },
+    {
+      "authors": [
+        "Zhang, Youqiang"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25645119",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Decomposing two-stage preference compression in participatory public-space renovation: subgroup specification, loss reweighting, and collective choice",
+      "url": "https://zenodo.org/records/25645119"
+    },
+    {
+      "authors": [
+        "Kim, Changman"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25644476",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data, Code and Extended Notes for \"When Does Oxygen Uptake Flexibility Affect Blower Retrofit Economics? A Scenario Analysis for SO-1\"",
+      "url": "https://zenodo.org/records/25644476"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25644410",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Tours in the mean-field random metric and the nearest-unvisited-vertex walk",
+      "url": "https://zenodo.org/records/25644410"
+    },
+    {
+      "authors": [
+        "Dai, Qingyuan"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25643911",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Spillover biases contamination audits and decontaminated comparisons of foundation models: code, SpillCheck, item scores and frozen records",
+      "url": "https://zenodo.org/records/25643911"
+    },
+    {
+      "authors": [
+        "Rojas de Delvalle, Gabina Concepción"
+      ],
+      "category": "Journal article",
+      "date": "2026-06-30",
+      "first_seen_date": "2026-12-26",
+      "id": "21044808",
+      "license": "cc-by-nc-sa-4.0",
+      "source": "zenodo",
+      "title": "Formación y condiciones de docentes asuncenos para los primeros auxilios",
+      "url": "https://zenodo.org/records/21044808"
+    },
+    {
+      "authors": [
+        "Kim, Seongdae"
+      ],
+      "category": "Software",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-26",
+      "id": "25643702",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Code for: Education, welfare dependence and persistent high-suicide areas across South Korean districts, 2011 to 2024",
+      "url": "https://zenodo.org/records/25643702"
+    },
     {
       "authors": [
         "Olivier Collin"
@@ -539,157 +688,7 @@
       "source": "arxiv",
       "title": "This Week's Finds in Mathematical Physics (151-200)",
       "url": "https://arxiv.org/abs/2612.30424v1"
-    },
-    {
-      "authors": [
-        "STORM, JEREMY"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-15",
-      "first_seen_date": "2026-12-22",
-      "id": "25511739",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Existence and Evolution of the Infinite Galactic Universe: The Energy-Envelope of the Infinite Unoverse, and Its Electromagnetic Gravitational Angular Current as the Governing Theory of Space, Time, and Reality",
-      "url": "https://zenodo.org/records/25511739"
-    },
-    {
-      "authors": [
-        "Li, Manhua"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-22",
-      "first_seen_date": "2026-12-22",
-      "id": "25511174",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Replication package for \"Does Funding for Small, Remote Schools Reach Staff? Evidence from England's 2022 Sparsity Funding Reform\"",
-      "url": "https://zenodo.org/records/25511174"
-    },
-    {
-      "authors": [
-        "Reed, W. Robert",
-        "Tipton, Elizabeth",
-        "Bartoš, František"
-      ],
-      "category": "Software",
-      "date": "2026-12-22",
-      "first_seen_date": "2026-12-22",
-      "id": "25511461",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A Protocol for Meta-Analysis with Dependent Effect Sizes",
-      "url": "https://zenodo.org/records/25511461"
-    },
-    {
-      "authors": [
-        "Truong, Hai Bang"
-      ],
-      "category": "Software",
-      "date": "2026-12-22",
-      "first_seen_date": "2026-12-22",
-      "id": "25511079",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Replication materials: Does Going Back to a Prerequisite Help After an Error? A Three-Stage Audit of Prerequisite Advice in an Adaptive Mathematics Platform",
-      "url": "https://zenodo.org/records/25511079"
-    },
-    {
-      "authors": [
-        "Martínez Román, Rosana",
-        "Rodríguez Castro, Yolanda"
-      ],
-      "category": "Book",
-      "date": "2025",
-      "first_seen_date": "2026-12-22",
-      "id": "25507822",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "La educación social en el sistema educativo: de la teoría a la práctica",
-      "url": "https://zenodo.org/records/25507822"
-    },
-    {
-      "authors": [
-        "Horta-Rangel, Francisco Antonio",
-        "De Arcia-Solís, Roberto",
-        "Calderón-Rivas, Luis Eduardo",
-        "Díaz-Cuesta, Roberto"
-      ],
-      "category": "Software",
-      "date": "2026-12-22",
-      "first_seen_date": "2026-12-22",
-      "id": "25509512",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Code and data for \"Why does glass break and steel bend? A length that links the atomic bond to Griffith's equation\"",
-      "url": "https://zenodo.org/records/25509512"
-    },
-    {
-      "authors": [
-        "Baladi, Samir"
-      ],
-      "category": "Software",
-      "date": "2026-12-21",
-      "first_seen_date": "2026-12-22",
-      "id": "25484738",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Q-EPISTEMIC: Epistemic Limits of Large Language Models under Quantum Measurement Uncertainty",
-      "url": "https://zenodo.org/records/25484738"
-    },
-    {
-      "authors": [
-        "Zeng, Boyi"
-      ],
-      "category": "Software",
-      "date": "2026-12-22",
-      "first_seen_date": "2026-12-22",
-      "id": "25510947",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "Replication code for: Beyond the mean and beyond the sample: predictive dispersion and external-validity transportability of autonomy-supportive physical education",
-      "url": "https://zenodo.org/records/25510947"
-    },
-    {
-      "authors": [
-        "Telles, Yan Alves de Matos"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-18",
-      "first_seen_date": "2026-12-22",
-      "id": "25510544",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Business Intelligence na Educação Gerencial: Construção e Avaliação de um Painel Analítico Multinível para Apoio Decisório",
-      "url": "https://zenodo.org/records/25510544"
-    },
-    {
-      "authors": [
-        "Shri. Nishant Ramnath Kute",
-        "Dr. Sujata Gadakh"
-      ],
-      "category": "Journal",
-      "date": "2026-12-07",
-      "first_seen_date": "2026-12-22",
-      "id": "25510652",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "TECHNOLOGY-DRIVEN AND SUSTAINABLE MARKETING STRATEGIES ADOPTED BY STOCKBROKERS: PROMOTING FINANCIAL INCLUSION AND INVESTOR PARTICIPATION IN THE STOCK MARKET – A STUDY WITH SPECIAL REFERENCE TO NASHIK DISTRICT",
-      "url": "https://zenodo.org/records/25510652"
-    },
-    {
-      "authors": [
-        "Seamons, John"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-21",
-      "first_seen_date": "2026-12-21",
-      "id": "25467340",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "A Nine-Joint Counterexample to Whiteley's Conjecture 16.32",
-      "url": "https://zenodo.org/records/25467340"
     }
   ],
-  "total_before_cap": 356
+  "total_before_cap": 366
 }

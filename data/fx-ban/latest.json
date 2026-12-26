@@ -1,9 +1,22 @@
 {
   "ban": "fx-ban",
   "cap": 50,
-  "count": 2,
-  "generated_at": "2026-12-25T11:42:09+09:00",
+  "count": 3,
+  "generated_at": "2026-12-26T11:29:40+09:00",
   "records": [
+    {
+      "authors": [],
+      "category": "",
+      "date": "Fri, 25 Dec 2026 16:00:00 JST",
+      "feed": "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+      "first_seen_date": "2026-12-26",
+      "id": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
+      "url": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02"
+    },
     {
       "authors": [
         "James B. Glattfelder"
@@ -32,5 +45,5 @@
       "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
     }
   ],
-  "total_before_cap": 2
+  "total_before_cap": 3
 }

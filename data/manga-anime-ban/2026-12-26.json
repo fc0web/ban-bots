@@ -1,23 +1,23 @@
 {
   "ban": "manga-anime-ban",
   "fetch_stats": {
-    "after_filter": 8,
+    "after_filter": 11,
     "by_source": {
       "arxiv": {
-        "after_filter": 2,
+        "after_filter": 3,
         "raw": 15
       },
       "rss": {
-        "after_filter": 6,
+        "after_filter": 8,
         "raw": 10
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
+    "new_today": 1,
+    "newly_added_this_run": 1,
     "raw_fetched": 25,
-    "seen_previously": 8
+    "seen_previously": 10
   },
-  "fetched_at": "2026-11-26T13:16:14+09:00",
+  "fetched_at": "2026-12-26T11:30:04+09:00",
   "params": {
     "arxiv": {
       "categories": [
@@ -62,6 +62,21 @@
     },
     "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "wakamatsu"
+      ],
+      "category": "Info",
+      "date": "Fri, 25 Dec 2026 06:29:06 +0000",
+      "feed": "https://aja.gr.jp/feed",
+      "id": "https://aja.gr.jp/?p=2853",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "【お知らせ】文化庁事業：「あにめたまご」「あにめのたね」のサイト閉鎖について",
+      "url": "https://aja.gr.jp/info/2853"
+    }
+  ],
   "source": "arxiv+rss"
 }
