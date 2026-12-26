@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/1EFGjTAzFtyvjMYTB59Zhq",
- "exported_at": "2026-12-25T11:23:39+09:00",
+ "exported_at": "2026-12-26T11:23:44+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 25,
-  "last_updated": "2026-12-25",
-  "note": "盤 25 件の目録。2026-12-25 の監視で 4 盤とも不一致 0・リンク切れ 0（教育盤は記録が 3 件入れ替わり）。"
+  "last_updated": "2026-12-26",
+  "note": "盤 25 件の目録。2026-12-26 の監視で 4 盤とも不一致 0・リンク切れ 0（教育盤は記録が 4 件入れ替わり）。"
  },
  "data": {
   "STAGE": [
@@ -650,7 +650,7 @@
   "STATUS": [
    {
     "ban": "daily",
-    "checked_at": "2026-12-25T08:37:23+09:00",
+    "checked_at": "2026-12-26T08:37:27+09:00",
     "records": 5,
     "records_delta": 0,
     "matched": 5,
@@ -661,7 +661,7 @@
    },
    {
     "ban": "shikaku",
-    "checked_at": "2026-12-25T08:37:23+09:00",
+    "checked_at": "2026-12-26T08:37:27+09:00",
     "records": 5,
     "records_delta": 0,
     "matched": 5,
@@ -672,9 +672,9 @@
    },
    {
     "ban": "kyoiku",
-    "checked_at": "2026-12-25T08:37:23+09:00",
+    "checked_at": "2026-12-26T08:37:27+09:00",
     "records": 30,
-    "records_delta": 3,
+    "records_delta": 4,
     "matched": 2,
     "mismatch": 0,
     "source_ok": true,
@@ -683,7 +683,7 @@
    },
    {
     "ban": "mokuroku",
-    "checked_at": "2026-12-25T08:37:23+09:00",
+    "checked_at": "2026-12-26T08:37:27+09:00",
     "records": 25,
     "records_delta": 0,
     "matched": 25,

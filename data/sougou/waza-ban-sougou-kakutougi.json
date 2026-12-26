@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
- "exported_at": "2026-12-25T11:23:39+09:00",
+ "exported_at": "2026-12-26T11:23:44+09:00",
  "summary": {
   "verdict": "記録あり",
-  "count": 214,
-  "last_updated": "2026-12-25",
-  "note": "技 214 件を収録。前回（206 件）から 8 件増えた。"
+  "count": 222,
+  "last_updated": "2026-12-26",
+  "note": "技 222 件を収録。前回（214 件）から 8 件増えた。"
  },
  "data": {
   "KINDS": [
@@ -94,7 +94,7 @@
     "k": "打撃",
     "o": "ムエタイ",
     "l": "基本技",
-    "s": null,
+    "s": "muaythai",
     "p": null,
     "c": 0
    },
@@ -104,7 +104,7 @@
     "k": "打撃",
     "o": "ムエタイ",
     "l": "基本技",
-    "s": null,
+    "s": "muaythai",
     "p": null,
     "c": 0
    },
@@ -2220,6 +2220,88 @@
     "s": "submission",
     "p": null,
     "c": 0
+   },
+   {
+    "n": "エルボースラッシュ（斜めの肘打ち）",
+    "y": "えるぼーすらっしゅ elbow slash",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "水平の肘打ち",
+    "y": "すいへいのひじうち horizontal elbow",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "アッパーエルボー（突き上げる肘打ち）",
+    "y": "あっぱーえるぼー uppercut elbow",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "回転肘打ち",
+    "y": "かいてんひじうち spinning elbow",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "飛び肘打ち",
+    "y": "とびひじうち mid-air elbow strike jump elbow chop",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "変化形",
+    "s": "muaythai",
+    "p": null,
+    "c": 0,
+    "note": "跳び上がって打ち下ろす形"
+   },
+   {
+    "n": "回し蹴り",
+    "y": "まわしげり roundhouse kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "斜めの膝蹴り",
+    "y": "ななめのひざげり diagonal knee strike",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "飛び膝蹴り",
+    "y": "とびひざげり flying knee",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "変化形",
+    "s": "muaythai",
+    "p": null,
+    "c": 0,
+    "note": "跳び上がって入る膝蹴り"
    }
   ],
   "MARKS": [

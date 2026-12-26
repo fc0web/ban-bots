@@ -4,15 +4,87 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-25T11:23:39+09:00",
+ "exported_at": "2026-12-26T11:23:44+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-25",
-  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-25。件数は前回と同じで、3 件が入れ替わった。"
+  "last_updated": "2026-12-26",
+  "note": "記録 30 件（arXiv 17・Zenodo 13）、取得日 2026-12-26。件数は前回と同じで、4 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2510.00223",
+    "title": "A case for teaching about parameters in calculus courses",
+    "authors": "Juliana Belding, Keaton Quinn",
+    "date": "2025-09-30",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "微積分の授業で「パラメータ（媒介となる定数）」をきちんと教える意味を主張した論文。",
+     "en": "A paper arguing that calculus courses should explicitly teach about parameters."
+    },
+    "ex": null,
+    "use": {
+     "ja": "y = a·x² の a をスライダーで動かし、グラフと導関数がどう変わるかを生徒に言葉で説明させる。",
+     "en": "Let students move a slider for a in y = a·x² and explain in words how the graph and its derivative change."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2510.12902",
+    "title": "Teaching Mathematics and Sustainability (A narration of a rough journey)",
+    "authors": "Henrik Shahgholian",
+    "date": "2025-10-14",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "数学と持続可能性を組み合わせた授業を手探りで作ってきた経験を語った記録。",
+     "en": "A first-person account of the bumpy road to teaching a course combining mathematics and sustainability."
+    },
+    "ex": null,
+    "use": {
+     "ja": "身近な電気代やごみの量のデータを使って簡単な数式モデルを作り、仮定を変えると結論がどう動くかを班で話し合う。",
+     "en": "Build a simple model from everyday data such as electricity bills or waste amounts, and discuss in groups how conclusions shift when assumptions change."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2510.15933",
+    "title": "Nicht-algebraische Didaktik nicht-diagonalisierbarer Matrizen",
+    "authors": "Mario Teixeira Parente",
+    "date": "2025-10-06",
+    "cat": "math.HO",
+    "note": "19 pages, 1 figure, in German",
+    "para": {
+     "ja": "対角化できない行列を、式の操作に頼らない見せ方で教える方法を論じたもの（ドイツ語）。",
+     "en": "On teaching non-diagonalizable matrices without relying on algebraic manipulation (in German)."
+    },
+    "ex": null,
+    "use": {
+     "ja": "2×2 行列で平面上の点を何回も動かす図を描かせ、対角化できる行列とできない行列の動きの違いを見比べる。",
+     "en": "Have students plot repeated images of points under 2×2 matrices and compare how diagonalizable and non-diagonalizable ones move them."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18161890",
+    "title": "The Effects of Integrating PBL Teaching Strategies with Two-Tier Mandala Thinking on Innovation Education",
+    "authors": "KUO, YU-CHEN; LEE, SHIH-YING",
+    "date": "2026-01-06",
+    "cat": "Dataset",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "課題解決型学習（PBL）と二段のマンダラ思考を組み合わせた創造性教育の効果について、調べたデータを公開したもの。",
+     "en": "Data from a study on combining project-based learning with a two-tier mandala thinking chart in innovation education."
+    },
+    "ex": null,
+    "use": {
+     "ja": "3×3 のマンダラの中心に課題を書き、周りの8マスに解き方の案を広げてから、班で一つ選んで試す。",
+     "en": "Write a problem in the centre of a 3×3 mandala chart, fill the eight cells with solution ideas, then pick one as a group and try it."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2610.35487",
@@ -443,78 +515,6 @@
     "use": {
      "ja": "百年前の数学教育の考え方と今の学習指導要領を並べ、変わったところ・変わっていないところを班で書き出す。",
      "en": "Compare this century-old view of math education with today's curriculum and list in groups what has and hasn't changed."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.40698",
-    "title": "A Diophantine generalization of Fourier's irrationality trick",
-    "authors": "Archan Chattopadhyay, Chandan Chattopadhyay",
-    "date": "2026-10-30",
-    "cat": "math.HO; math.NT",
-    "note": "",
-    "para": {
-     "ja": "e が無理数であることを示すフーリエの古典的な手口を、ディオファントス近似の形に広げて考えた論文。",
-     "en": "A paper extending Fourier's classic trick for proving e irrational into a Diophantine-approximation setting."
-    },
-    "ex": null,
-    "use": {
-     "ja": "解析の授業で、まず e の無理数性のフーリエの証明を少人数で一行ずつ追わせ、どの不等式が効いているかを言葉で説明させる。",
-     "en": "In an analysis class, have small groups follow Fourier's proof that e is irrational line by line and explain in words which inequality does the work."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "20564052",
-    "title": "Digital education and AI Innovation Roadmap",
-    "authors": "Timlon, Joachim; Bhatti, Ahmad; Pokorska-Zare, Joanna et al.",
-    "date": "2026-06-06",
-    "cat": "Other",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "デジタル教育と AI の取り入れ方について、これからの進め方の道筋を示した計画書。",
-     "en": "A roadmap document setting out next steps for digital education and the use of AI."
-    },
-    "ex": null,
-    "use": {
-     "ja": "教員研修で、自分の学校の端末・AI の使い方を「今できている／次の一年／その先」の三段に分けて書き出し、道筋づくりの練習にする。",
-     "en": "In teacher training, sort your school's device and AI use into now / next year / later, as practice in drafting a roadmap."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "18258673",
-    "title": "Education's Digest, Edition 2",
-    "authors": "IEEE Portuguese Education Society Chapter",
-    "date": "2025-09-01",
-    "cat": "Journal",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "工学系の教育団体が出している、教育の話題をまとめた冊子の第2号（英語・ポルトガル語）。",
-     "en": "The second issue of a digest on education topics from an engineering education society chapter (English and Portuguese)."
-    },
-    "ex": null,
-    "use": {
-     "ja": "工学系の授業を担当する教員どうしで記事を一本ずつ選び、自分の授業で試せる工夫を一つずつ持ち寄る。",
-     "en": "Have engineering instructors each pick one article and bring one idea they could try in their own course."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.40584",
-    "title": "Early career researcher responses to AI in math",
-    "authors": "Anna Brandenberger, Hanna Mularczyk, Dora Woodruff",
-    "date": "2026-10-30",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "研究を始めたばかりの数学者たちが、数学の研究に AI が入ってきたことをどう受け止めているかをまとめた論文。",
-     "en": "A paper on how early-career mathematicians are reacting to AI entering mathematical research."
-    },
-    "ex": null,
-    "use": {
-     "ja": "大学の授業で「証明や計算に AI をどこまで使ってよいか」を学生同士で話し合い、自分たちの使い方の決まりを作る題材にする。",
-     "en": "Use it in a university class as a prompt for students to discuss how far AI may be used in proofs and calculations, and to draft their own usage rules."
     }
    },
    {
