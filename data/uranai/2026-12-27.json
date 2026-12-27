@@ -9,15 +9,15 @@
       },
       "rss": {
         "after_filter": 0,
-        "raw": 20
+        "raw": 0
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
-    "raw_fetched": 28,
+    "raw_fetched": 8,
     "seen_previously": 8
   },
-  "fetched_at": "2026-11-27T13:26:08+09:00",
+  "fetched_at": "2026-12-27T10:46:40+09:00",
   "params": {
     "pubmed": {
       "queries": [

@@ -2,8 +2,157 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-26T11:30:15+09:00",
+  "generated_at": "2026-12-27T10:46:38+09:00",
   "records": [
+    {
+      "authors": [
+        "Cao, Phuong M."
+      ],
+      "category": "Dataset",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-27",
+      "id": "25672820",
+      "license": "",
+      "source": "zenodo",
+      "title": "CT1R289 (CT1): Two-Night Trans-Neptunian Object Candidate at 36.4 AU in Nancy Grace Roman Space Telescope (289) WFI Commissioning Imaging",
+      "url": "https://zenodo.org/records/25672820"
+    },
+    {
+      "authors": [
+        "Sor, Darayuth",
+        "Nouhin, Janin",
+        "Hem, Sopheak",
+        "Chea, Sophana",
+        "Eng, Lengsea"
+      ],
+      "category": "Publication",
+      "date": "2026-01-08",
+      "first_seen_date": "2026-12-27",
+      "id": "25672488",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Molecular detection and exposure risk of tick-borne pathogens in rural community of Cambodia",
+      "url": "https://zenodo.org/records/25672488"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672694",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The localizer gap of a disordered chiral chain",
+      "url": "https://zenodo.org/records/25672694"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672638",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Invariant countable uniformization for equality of countable sets and actions of closed subgroups of S∞",
+      "url": "https://zenodo.org/records/25672638"
+    },
+    {
+      "authors": [
+        "Treglia, Joseph"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-27",
+      "id": "25672461",
+      "license": "cc-by-nc-nd-4.0",
+      "source": "zenodo",
+      "title": "TOPA Origins and Understanding: An Issue Brief on the Theory of Preferred Action",
+      "url": "https://zenodo.org/records/25672461"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672613",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The variance exponent for exponential passage times on mesoscopic spread-out cycles",
+      "url": "https://zenodo.org/records/25672613"
+    },
+    {
+      "authors": [
+        "Mitra, Ayan",
+        "Cao, Phuong M."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672605",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reflected Sunlight of 326 Known Asteroids in Public DESI DR1 Fibres, 20 Vetted ZWARN=0 Misclassifications, and 98 Serendipitous Reflectance Spectra",
+      "url": "https://zenodo.org/records/25672605"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-27",
+      "id": "25672588",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reduced excitatory-neuron CUL9 expression in Alzheimer's disease implicates impaired proteasomal clearance of cytosolic cytochrome c [Hypothesis #040 · CUL9]",
+      "url": "https://zenodo.org/records/25672588"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-26",
+      "first_seen_date": "2026-12-27",
+      "id": "25672573",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Declining LIN52 in somatostatin interneurons implicates disrupted p130–DREAM repression in Alzheimer vulnerability [Hypothesis #039 · LIN52]",
+      "url": "https://zenodo.org/records/25672573"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672567",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exact cover-time comparison is #P-hard on graphs of maximum degree three",
+      "url": "https://zenodo.org/records/25672567"
+    },
+    {
+      "authors": [
+        "Sebastian Schepis"
+      ],
+      "category": "Advanced Mathematical Theories and Applications",
+      "date": "2026-12-24",
+      "first_seen_date": "2026-12-27",
+      "id": "https://openalex.org/W7254673134",
+      "license": "cc-by",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "Minimum Description Length Pruning, Zero-Parameter Mixing Holdouts, and Cryogenic Benchtop Falsification Protocols for the Prime Superfluid Vacuum",
+      "url": "https://doi.org/10.5281/zenodo.25614996"
+    },
     {
       "authors": [
         "Po-Shen Hsin",
@@ -599,177 +748,7 @@
       "source": "arxiv",
       "title": "Degree Scaling Near Capacity for Uncoupled LDPC Ensembles under Belief Propagation",
       "url": "https://arxiv.org/abs/2612.39978v1"
-    },
-    {
-      "authors": [
-        "Marcel Mordarski",
-        "Ismail Akhalwaya"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-23T20:43:29Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39952v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39952v1",
-      "source": "arxiv",
-      "title": "What It Costs Quantum Observers to Disagree",
-      "url": "https://arxiv.org/abs/2612.39952v1"
-    },
-    {
-      "authors": [
-        "Yiwen Kou",
-        "Yimeng Wang",
-        "Raghu Meka"
-      ],
-      "category": "cs.LG",
-      "date": "2026-12-23T19:36:37Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39885v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39885v1",
-      "source": "arxiv",
-      "title": "Learning with Erasures",
-      "url": "https://arxiv.org/abs/2612.39885v1"
-    },
-    {
-      "authors": [
-        "Sahan Liyanaarachchi",
-        "Sennur Ulukus"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-23T19:00:51Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39811v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39811v1",
-      "source": "arxiv",
-      "title": "Timeliness: A Metric Whose Time Has Come",
-      "url": "https://arxiv.org/abs/2612.39811v1"
-    },
-    {
-      "authors": [
-        "Young Kun Ko"
-      ],
-      "category": "cs.DS",
-      "date": "2026-12-23T18:59:26Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39761v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39761v1",
-      "source": "arxiv",
-      "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
-      "url": "https://arxiv.org/abs/2612.39761v1"
-    },
-    {
-      "authors": [
-        "Huanjian Zhou",
-        "Chengchang Liu",
-        "Taiji Suzuki"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-23T18:30:30Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39689v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39689v1",
-      "source": "arxiv",
-      "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
-      "url": "https://arxiv.org/abs/2612.39689v1"
-    },
-    {
-      "authors": [
-        "Aaron Trowbridge"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-23T18:22:57Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39674v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39674v1",
-      "source": "arxiv",
-      "title": "Complexity of Real-Time Quantum Impurity Dynamics",
-      "url": "https://arxiv.org/abs/2612.39674v1"
-    },
-    {
-      "authors": [
-        "Sanjeev Manivannan",
-        "Vinay Chennamolla",
-        "Sharanya Gupta Shathavelli",
-        "Ashish Reddy Tummuri"
-      ],
-      "category": "cs.CV",
-      "date": "2026-12-23T18:15:34Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39658v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39658v1",
-      "source": "arxiv",
-      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
-      "url": "https://arxiv.org/abs/2612.39658v1"
-    },
-    {
-      "authors": [
-        "Yiming Li",
-        "Zimu Li",
-        "Zhengyi Han",
-        "Han Zheng",
-        "Zi-Wen Liu"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-23T17:57:22Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39619v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39619v1",
-      "source": "arxiv",
-      "title": "Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory",
-      "url": "https://arxiv.org/abs/2612.39619v1"
-    },
-    {
-      "authors": [
-        "Sudais Arif"
-      ],
-      "category": "cs.FL",
-      "date": "2026-12-23T17:40:39Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39593v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39593v1",
-      "source": "arxiv",
-      "title": "The Exact State Complexity of Complementing Two-Way Deterministic Finite Automata",
-      "url": "https://arxiv.org/abs/2612.39593v1"
-    },
-    {
-      "authors": [
-        "Antonio Sannia",
-        "Barbara Jasser",
-        "Seth Lloyd",
-        "Roberto Menta"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-23T17:33:17Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39580v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39580v1",
-      "source": "arxiv",
-      "title": "Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation",
-      "url": "https://arxiv.org/abs/2612.39580v1"
-    },
-    {
-      "authors": [
-        "Xiang Rao"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-23T17:31:59Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39574v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39574v1",
-      "source": "arxiv",
-      "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
-      "url": "https://arxiv.org/abs/2612.39574v1"
     }
   ],
-  "total_before_cap": 726
+  "total_before_cap": 707
 }

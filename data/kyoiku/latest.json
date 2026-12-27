@@ -2,8 +2,144 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-26T11:30:02+09:00",
+  "generated_at": "2026-12-27T10:46:29+09:00",
   "records": [
+    {
+      "authors": [
+        "Sajor, Mary Jane"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672772",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INSTRUCTIONAL PRACTICES AND TIME MANAGEMENT CHALLENGES IN MULTIGRADE CLASSES IN PUBLIC ELEMENTARY SCHOOL: TEACHERS SUPPORT PLAN",
+      "url": "https://zenodo.org/records/25672772"
+    },
+    {
+      "authors": [
+        "Merdy, Kevin L."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672773",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Topological Condensation, Critical Fluctuations and Information Access in Random Hyperbolic Surfaces",
+      "url": "https://zenodo.org/records/25672773"
+    },
+    {
+      "authors": [
+        "Norova Nazokat Odiljonovna",
+        "Mamasharipova Dilnora Ulug'bekovna, Abdurazzoqova Ruxshona Shavkatovna, Abdujaliliva Sevinch Abdumo'min qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672798",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OLIY TA'LIM MUASSASALARIDA INKLYUZIV MADANIYATNI RIVOJLANTIRISHNING TALABALARNING IJTIMOIY-PSIXOLOGIK KOMPETENTLIGIGA TA'SIRI",
+      "url": "https://zenodo.org/records/25672798"
+    },
+    {
+      "authors": [
+        "Norova Nazokat Odiljonovna",
+        "Mamasharipova Dilnora Ulug'bekovna, Abdurazzoqova Ruxshona Shavkatovna, Abdujaliliva Sevinch Abdumo'min qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672743",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OLIY TA'LIM MUASSASALARIDA INKLYUZIV MADANIYATNI RIVOJLANTIRISHNING TALABALARNING IJTIMOIY-PSIXOLOGIK KOMPETENTLIGIGA TA'SIRI",
+      "url": "https://zenodo.org/records/25672743"
+    },
+    {
+      "authors": [
+        "Sor, Darayuth",
+        "Nouhin, Janin",
+        "Hem, Sopheak",
+        "Chea, Sophana",
+        "Eng, Lengsea"
+      ],
+      "category": "Publication",
+      "date": "2026-01-08",
+      "first_seen_date": "2026-12-27",
+      "id": "25672488",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Molecular detection and exposure risk of tick-borne pathogens in rural community of Cambodia",
+      "url": "https://zenodo.org/records/25672488"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672694",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The localizer gap of a disordered chiral chain",
+      "url": "https://zenodo.org/records/25672694"
+    },
+    {
+      "authors": [
+        "Kuchimova Norsuluv Muzaffar qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672682",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OLIY TA'LIMNING INKLYUZIV MUHITIDA TALABALARDA GENDER TENGLIK MADANIYATINI SHAKLLANTIRISHNING IJTIMOIY-PSIXOLOGIK ASOSLARI",
+      "url": "https://zenodo.org/records/25672682"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672638",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Invariant countable uniformization for equality of countable sets and actions of closed subgroups of S∞",
+      "url": "https://zenodo.org/records/25672638"
+    },
+    {
+      "authors": [
+        "Pulgar, Romilyn"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672592",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' DIGITAL COMPETENCE AND TECHNOLOGY INTEGRATION PRACTICES IN PUBLIC SECONDARY SCHOOLS: DEVELOPMENT PLAN",
+      "url": "https://zenodo.org/records/25672592"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "id": "25672613",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The variance exponent for exponential passage times on mesoscopic spread-out cycles",
+      "url": "https://zenodo.org/records/25672613"
+    },
     {
       "authors": [
         "Olivier Collin"
@@ -555,139 +691,6 @@
       "source": "zenodo",
       "title": "Geriatric Services in Princess Margaret Hospital, the Cradle of Geriatrics in Hong Kong",
       "url": "https://zenodo.org/records/25549591"
-    },
-    {
-      "authors": [
-        "Marjona Suvanova Samarkand State Pedagogical Institute, \"Theory and Methodology of Education and Upbringing\"  (Primary Education) Programme, First-Year Master's Student, Group 103"
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549903",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "USING DIFFERENTIATED TASKS TO DEVELOP INCLUSIVE COLLABORATION IN GRADE 2 MATHEMATICS LESSONS",
-      "url": "https://zenodo.org/records/25549903"
-    },
-    {
-      "authors": [
-        "Asrorova Shaxzoda Asliddinovna 1st-year Master's student in the field of \"Theory and Methodology of Education and Upbringing\" (Primary Education) at SamDPI"
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549867",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "DEVELOPING PRIMARY SCHOOL PUPILS' VISUAL THINKING THROUGH INFOGRAPHIC TASKS",
-      "url": "https://zenodo.org/records/25549867"
-    },
-    {
-      "authors": [
-        "Samandarova Tursunoy Abror qizi Master's student, Specialty of Theory and Methodology of Education and Upbringing, Samarkand State Pedagogical Institute"
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549839",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' CREATIVE THINKING THROUGH POETIC WORKS (A CASE STUDY OF GRADE 4)",
-      "url": "https://zenodo.org/records/25549839"
-    },
-    {
-      "authors": [
-        "Truong, Hai Bang"
-      ],
-      "category": "Software",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549567",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "Traceable Fuzzy Consensus for Graded Prerequisite Graphs in Tutoring Systems: Construction, Provenance and an Empirical Audit",
-      "url": "https://zenodo.org/records/25549567"
-    },
-    {
-      "authors": [
-        "Connor, Andy M."
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549755",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Research Design: A Grammar-Based Pattern Approach",
-      "url": "https://zenodo.org/records/25549755"
-    },
-    {
-      "authors": [
-        "Abduraximova Damira Farruxovna Samarkand State Pedagogical Institute, \"Theory and Methodology of Education and Upbringing\" (Primary Education) Programme, First-Year Master's Student"
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549788",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "IMPROVING THE METHODOLOGY OF USING ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN NATIVE LANGUAGE TEACHING IN PRIMARY GRADES",
-      "url": "https://zenodo.org/records/25549788"
-    },
-    {
-      "authors": [
-        "Khayrullayev Sevinch Izzatillo qizi 1st-year Master's student in the field of \"Theory and Methodology of Education and Upbringing\" (Primary Education) at SamDPI"
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549747",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "AGE-SPECIFIC CHARACTERISTICS, STRUCTURAL COMPONENTS, AND DEVELOPMENT INDICATORS OF CRITICAL THINKING IN FOURTH-GRADE STUDENTS",
-      "url": "https://zenodo.org/records/25549747"
-    },
-    {
-      "authors": [
-        "Norbutayeva Nodira Muzaffar qizi Master's Student in Theory and Methodology of Education  and Upbringing (Primary Education),  Samarkand State Pedagogical Institute"
-      ],
-      "category": "Publication",
-      "date": "2026-12-23",
-      "first_seen_date": "2026-12-23",
-      "id": "25549711",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THE EDUCATIONAL SIGNIFICANCE OF ORAL FOLK ART GENRES AND OPPORTUNITIES FOR TEACHING THEM IN PRIMARY EDUCATION USING ARTIFICIAL INTELLIGENCE TOOLS",
-      "url": "https://zenodo.org/records/25549711"
-    },
-    {
-      "authors": [
-        "Kiumars Kaveh",
-        "Vijay Patankar"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-18T15:08:14Z",
-      "first_seen_date": "2026-12-22",
-      "id": "http://arxiv.org/abs/2612.30941v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.30941v1",
-      "source": "arxiv",
-      "title": "Ideal elements in mathematics and Persian Sufi poetry",
-      "url": "https://arxiv.org/abs/2612.30941v1"
-    },
-    {
-      "authors": [
-        "John C. Baez"
-      ],
-      "category": "math-ph",
-      "date": "2026-12-18T10:04:13Z",
-      "first_seen_date": "2026-12-22",
-      "id": "http://arxiv.org/abs/2612.30424v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.30424v1",
-      "source": "arxiv",
-      "title": "This Week's Finds in Mathematical Physics (151-200)",
-      "url": "https://arxiv.org/abs/2612.30424v1"
     }
   ],
   "total_before_cap": 366

@@ -1,0 +1,160 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-27T10:46:29+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Sajor, Mary Jane"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-27",
+      "id": "25672772",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INSTRUCTIONAL PRACTICES AND TIME MANAGEMENT CHALLENGES IN MULTIGRADE CLASSES IN PUBLIC ELEMENTARY SCHOOL: TEACHERS SUPPORT PLAN",
+      "url": "https://zenodo.org/records/25672772"
+    },
+    {
+      "authors": [
+        "Merdy, Kevin L."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "id": "25672773",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Topological Condensation, Critical Fluctuations and Information Access in Random Hyperbolic Surfaces",
+      "url": "https://zenodo.org/records/25672773"
+    },
+    {
+      "authors": [
+        "Norova Nazokat Odiljonovna",
+        "Mamasharipova Dilnora Ulug'bekovna, Abdurazzoqova Ruxshona Shavkatovna, Abdujaliliva Sevinch Abdumo'min qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-27",
+      "id": "25672798",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OLIY TA'LIM MUASSASALARIDA INKLYUZIV MADANIYATNI RIVOJLANTIRISHNING TALABALARNING IJTIMOIY-PSIXOLOGIK KOMPETENTLIGIGA TA'SIRI",
+      "url": "https://zenodo.org/records/25672798"
+    },
+    {
+      "authors": [
+        "Norova Nazokat Odiljonovna",
+        "Mamasharipova Dilnora Ulug'bekovna, Abdurazzoqova Ruxshona Shavkatovna, Abdujaliliva Sevinch Abdumo'min qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-27",
+      "id": "25672743",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OLIY TA'LIM MUASSASALARIDA INKLYUZIV MADANIYATNI RIVOJLANTIRISHNING TALABALARNING IJTIMOIY-PSIXOLOGIK KOMPETENTLIGIGA TA'SIRI",
+      "url": "https://zenodo.org/records/25672743"
+    },
+    {
+      "authors": [
+        "Sor, Darayuth",
+        "Nouhin, Janin",
+        "Hem, Sopheak",
+        "Chea, Sophana",
+        "Eng, Lengsea"
+      ],
+      "category": "Publication",
+      "date": "2026-01-08",
+      "id": "25672488",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Molecular detection and exposure risk of tick-borne pathogens in rural community of Cambodia",
+      "url": "https://zenodo.org/records/25672488"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "id": "25672694",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The localizer gap of a disordered chiral chain",
+      "url": "https://zenodo.org/records/25672694"
+    },
+    {
+      "authors": [
+        "Kuchimova Norsuluv Muzaffar qizi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-27",
+      "id": "25672682",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "OLIY TA'LIMNING INKLYUZIV MUHITIDA TALABALARDA GENDER TENGLIK MADANIYATINI SHAKLLANTIRISHNING IJTIMOIY-PSIXOLOGIK ASOSLARI",
+      "url": "https://zenodo.org/records/25672682"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "id": "25672638",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Invariant countable uniformization for equality of countable sets and actions of closed subgroups of S∞",
+      "url": "https://zenodo.org/records/25672638"
+    },
+    {
+      "authors": [
+        "Pulgar, Romilyn"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-27",
+      "id": "25672592",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' DIGITAL COMPETENCE AND TECHNOLOGY INTEGRATION PRACTICES IN PUBLIC SECONDARY SCHOOLS: DEVELOPMENT PLAN",
+      "url": "https://zenodo.org/records/25672592"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-27",
+      "id": "25672613",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The variance exponent for exponential passage times on mesoscopic spread-out cycles",
+      "url": "https://zenodo.org/records/25672613"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

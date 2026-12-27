@@ -1,23 +1,23 @@
 {
   "ban": "fx-ban",
   "fetch_stats": {
-    "after_filter": 4,
+    "after_filter": 6,
     "by_source": {
       "arxiv": {
-        "after_filter": 4,
+        "after_filter": 5,
         "raw": 15
       },
       "rss": {
-        "after_filter": 0,
-        "raw": 89
+        "after_filter": 1,
+        "raw": 91
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
-    "raw_fetched": 104,
-    "seen_previously": 4
+    "raw_fetched": 106,
+    "seen_previously": 6
   },
-  "fetched_at": "2026-11-27T13:25:49+09:00",
+  "fetched_at": "2026-12-27T10:46:20+09:00",
   "params": {
     "arxiv": {
       "categories": [
