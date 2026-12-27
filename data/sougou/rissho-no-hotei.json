@@ -4,11 +4,11 @@
  "kind": "検査票",
  "scope": "summary",
  "source_artifact": "https://claude.ai/artifact/PfeakrnJHcsATcuYGAbPsS",
- "exported_at": "2026-12-26T11:23:44+09:00",
+ "exported_at": "2026-12-27T11:23:39+09:00",
  "summary": {
   "verdict": "正常",
   "count": null,
-  "last_updated": "2026-12-20",
-  "note": "2026-12-20 の週次、判定 正常。較正 52 件中 誤り 7 件で前回から違いなし。"
+  "last_updated": "2026-12-27",
+  "note": "2026-12-27 の週次、判定 正常。較正 52 件中 誤り 7 件で前回から違いなし。"
  }
 }

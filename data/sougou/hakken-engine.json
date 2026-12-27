@@ -4,11 +4,11 @@
  "kind": "検査票",
  "scope": "summary",
  "source_artifact": "https://claude.ai/artifact/32opVm379ZZMQ9vEHGvbUZ",
- "exported_at": "2026-12-26T11:23:44+09:00",
+ "exported_at": "2026-12-27T11:23:39+09:00",
  "summary": {
   "verdict": "新しい内容なし",
   "count": null,
-  "last_updated": "2026-12-20",
-  "note": "2026-12-20 の週次で新しい内容なし。再記録の割合 99.7%、異なる内容は 340 のまま。"
+  "last_updated": "2026-12-27",
+  "note": "2026-12-27 の週次で新しい内容なし。再記録の割合 99.7%、異なる内容は 340 のまま。"
  }
 }

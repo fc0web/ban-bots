@@ -4,15 +4,51 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-26T11:23:44+09:00",
+ "exported_at": "2026-12-27T11:23:39+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-26",
-  "note": "記録 30 件（arXiv 17・Zenodo 13）、取得日 2026-12-26。件数は前回と同じで、4 件が入れ替わった。"
+  "last_updated": "2026-12-27",
+  "note": "記録 30 件（arXiv 18・Zenodo 12）、取得日 2026-12-27。件数は前回と同じで、2 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2611.06938",
+    "title": "Support in the domain of numerical algorithms in the education of future secondary school mathematics teachers",
+    "authors": "Josef Daněk",
+    "date": "2026-10-30",
+    "cat": "math.HO; cs.NA; math.NA",
+    "note": "",
+    "para": {
+     "ja": "高校で教える数学の先生を目指す学生に、数値計算の方法（近似の解き方）をどう学ばせるかを支える工夫を扱った論文。",
+     "en": "A paper on supporting future secondary-school math teachers as they learn numerical methods for approximate solutions."
+    },
+    "ex": null,
+    "use": {
+     "ja": "方程式の解を二分法とニュートン法の両方で近似させ、何回の繰り返しでどこまで近づくかを表にして比べる。",
+     "en": "Have students approximate a root by bisection and by Newton's method, then tabulate how close each gets after each iteration."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "24668025",
+    "title": "Survey 2026, the Educational and the Math History Part",
+    "authors": "None (as listed)",
+    "date": "2026-11-30",
+    "cat": "Preprint",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "2026年時点の数学の動向をまとめた概観のうち、教育と数学史に当たる部分。",
+     "en": "The education and history-of-mathematics part of a 2026 survey of the field."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学1年の線形代数で、昔ながらの例題と今の計算機を使う例題を一つずつ解かせ、どちらが何を身につけさせるかを話し合う。",
+     "en": "In first-year linear algebra, solve one traditional exercise and one computer-based modern one, then discuss what each teaches."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2510.00223",
@@ -479,42 +515,6 @@
     "use": {
      "ja": "教員どうしで自分の授業の「毎回の流れ」を時間配分つきで書き出し、学生が手を動かす時間がどこにあるかを見比べる。",
      "en": "Have instructors write out their usual class routine with timings and compare where students actually work."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "18095727",
-    "title": "INTERNATIONAL JOURNAL OF EDUCATION AND RESEARCH",
-    "authors": "Instituto Internacional de Educação e Pesquisa",
-    "date": "2025-12-30",
-    "cat": "Journal",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "教育と研究を扱う国際誌の号（第1巻第3号）をまとめて公開したもの。",
-     "en": "A full issue (vol. 1, no. 3) of an international journal on education and research."
-    },
-    "ex": null,
-    "use": {
-     "ja": "教職課程のゼミで号の中から一本ずつ選び、研究の問い・方法・結論を三行で紹介し合う。",
-     "en": "In a teacher-education seminar, each student picks one article from the issue and presents its question, method and conclusion in three lines."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "2400970",
-    "title": "Mathematics and Education",
-    "authors": "Mensenkamp, L. E.",
-    "date": "1918-11-01",
-    "cat": "Journal article",
-    "note": "CC0 1.0",
-    "para": {
-     "ja": "約百年前に書かれた、数学と教育の関わりについての小論。",
-     "en": "A short essay from about a century ago on how mathematics relates to education."
-    },
-    "ex": null,
-    "use": {
-     "ja": "百年前の数学教育の考え方と今の学習指導要領を並べ、変わったところ・変わっていないところを班で書き出す。",
-     "en": "Compare this century-old view of math education with today's curriculum and list in groups what has and hasn't changed."
     }
    },
    {

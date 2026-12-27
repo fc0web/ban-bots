@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
- "exported_at": "2026-12-26T11:23:44+09:00",
+ "exported_at": "2026-12-27T11:23:39+09:00",
  "summary": {
   "verdict": "記録あり",
-  "count": 222,
-  "last_updated": "2026-12-26",
-  "note": "技 222 件を収録。前回（214 件）から 8 件増えた。"
+  "count": 230,
+  "last_updated": "2026-12-27",
+  "note": "技 230 件を収録。前回（222 件）から 8 件増えた。"
  },
  "data": {
   "KINDS": [
@@ -74,7 +74,7 @@
     "k": "打撃",
     "o": "ムエタイ・空手",
     "l": "基本技",
-    "s": null,
+    "s": "muaythai",
     "p": "front",
     "c": 1
    },
@@ -2302,6 +2302,86 @@
     "p": null,
     "c": 0,
     "note": "跳び上がって入る膝蹴り"
+   },
+   {
+    "n": "前に突き出す肘打ち",
+    "y": "まえにつきだすひじうち forward elbow thrust",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "逆回りの水平肘打ち",
+    "y": "ぎゃくまわりのすいへいひじうち reverse horizontal elbow",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "両肘の打ち下ろし",
+    "y": "りょうひじのうちおろし double elbow chop",
+    "k": "打撃",
+    "o": "ムエタイ（肘）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "斜めの蹴り",
+    "y": "ななめのけり diagonal kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "後ろ回し蹴り",
+    "y": "うしろまわしげり reverse roundhouse kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "打ち下ろす回し蹴り",
+    "y": "うちおろすまわしげり down roundhouse kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "踵落とし",
+    "y": "かかとおとし axe heel kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "カーブする膝蹴り",
+    "y": "かーぶするひざげり curving knee strike",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
    }
   ],
   "MARKS": [
