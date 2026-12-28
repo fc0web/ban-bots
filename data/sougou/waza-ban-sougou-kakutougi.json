@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
- "exported_at": "2026-12-27T11:23:39+09:00",
+ "exported_at": "2026-12-28T11:23:35+09:00",
  "summary": {
   "verdict": "記録あり",
-  "count": 230,
-  "last_updated": "2026-12-27",
-  "note": "技 230 件を収録。前回（222 件）から 8 件増えた。"
+  "count": 238,
+  "last_updated": "2026-12-28",
+  "note": "技 238 件を収録。前回（230 件）から 8 件増えた。"
  },
  "data": {
   "KINDS": [
@@ -2378,6 +2378,86 @@
     "y": "かーぶするひざげり curving knee strike",
     "k": "打撃",
     "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "半すね半膝の蹴り",
+    "y": "はんすねはんひざのけり half-shin half-knee kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "跳び蹴り",
+    "y": "とびげり jump kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "踏み込み蹴り",
+    "y": "ふみこみげり step-up kick",
+    "k": "打撃",
+    "o": "ムエタイ（蹴り）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "水平の膝蹴り",
+    "y": "すいへいのひざげり horizontal knee strike",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "ニースラップ",
+    "y": "にーすらっぷ knee slap",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "ニーボム",
+    "y": "にーぼむ knee bomb",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "踏み込み膝蹴り",
+    "y": "ふみこみひざげり step-up knee strike",
+    "k": "打撃",
+    "o": "ムエタイ（膝）",
+    "l": "基本技",
+    "s": "muaythai",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "横への足裏蹴り",
+    "y": "よこへのあしうらげり sideways foot-thrust",
+    "k": "打撃",
+    "o": "ムエタイ（足裏の突き）",
     "l": "基本技",
     "s": "muaythai",
     "p": null,

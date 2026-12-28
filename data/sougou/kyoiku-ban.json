@@ -4,15 +4,87 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-27T11:23:39+09:00",
+ "exported_at": "2026-12-28T11:23:35+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-27",
-  "note": "記録 30 件（arXiv 18・Zenodo 12）、取得日 2026-12-27。件数は前回と同じで、2 件が入れ替わった。"
+  "last_updated": "2026-12-28",
+  "note": "記録 30 件（arXiv 18・Zenodo 12）、取得日 2026-12-28。件数は前回と同じで、4 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "zenodo",
+    "id": "25638661",
+    "title": "DEVELOPMENTAL MATHEMATICS EDUCATION IN HIGHER EDUCATION: THEORETICAL FOUNDATIONS AND MODERN INNOVATIVE APPROACHES",
+    "authors": "M. D. Sobitova",
+    "date": "2026-12-25",
+    "cat": "Conference paper",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "大学で小学校の先生を育てるときの、考える力を伸ばす数学教育の土台と新しいやり方を論じたもの。",
+     "en": "On the foundations and new approaches of thinking-centred mathematics education when training future primary teachers at university."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員養成の授業で、同じ文章題を「やり方を教える」型と「自分で筋道を立てさせる」型の二通りの指導案に書き分け、学生どうしで比べる。",
+     "en": "In teacher training, write one word problem into two lesson plans, one that shows the method and one that lets pupils build their own reasoning, and compare them in pairs."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.40584",
+    "title": "Early career researcher responses to AI in math",
+    "authors": "Anna Brandenberger, Hanna Mularczyk, Dora Woodruff",
+    "date": "2026-10-30",
+    "cat": "math.HO",
+    "note": "11 + 15 pages, 18 figures",
+    "para": {
+     "ja": "大学院生や若手の研究者が、数学の研究に入ってきた AI をどう受け止めているかを集めた報告。",
+     "en": "A report gathering how graduate students and early-career researchers are reacting to AI entering mathematical research."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学院のゼミで、AI に任せてよい作業と自分でやるべき作業を各自が書き出し、理由と一緒に見せ合う。",
+     "en": "In a graduate seminar, have each person list which tasks they would hand to AI and which they would keep, with reasons, then share."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.35990",
+    "title": "Quadratic Reciprocity via Vandermonde Matrix",
+    "authors": "Hongshen Chua",
+    "date": "2026-10-27",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "整数論の有名な定理（平方剰余の相互法則）を、ヴァンデルモンド行列を使った道筋で示す解説。",
+     "en": "An exposition that reaches a famous number-theory theorem, quadratic reciprocity, by a route using the Vandermonde matrix."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学の整数論の演習で、小さな素数の組について平方剰余の表を手で作らせ、相互法則が成り立つことを確かめてから証明の道筋を読む。",
+     "en": "In a number-theory tutorial, have students build quadratic-residue tables for small prime pairs by hand, confirm the law holds, then read the proof route."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18095727",
+    "title": "INTERNATIONAL JOURNAL OF EDUCATION AND RESEARCH",
+    "authors": "Instituto Internacional de Educação e Pesquisa",
+    "date": "2025-12-30",
+    "cat": "Journal",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "教育と研究を扱う学術誌の一号分をまとめて公開したもの。",
+     "en": "One whole issue of a journal on education and research, published as a single record."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で収録論文の題名を一覧にし、自分の授業に関係しそうなものを一本選んで、その理由を短く話し合う。",
+     "en": "In teacher training, list the issue's article titles, have each person pick one relevant to their teaching, and briefly discuss why."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2611.06938",
@@ -443,78 +515,6 @@
     "use": {
      "ja": "微分を2回に分けられるかを生徒に予想させ、規則を自分で組み立てさせる探究の授業",
      "en": "An inquiry lesson where students guess whether differentiation can be split in two and build the rule themselves"
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "24053530",
-    "title": "Innovative Technologies in Mathematics Education: Exploring Opportunities, Challenges, and Strategies for Effective Implementation.",
-    "authors": "Toktomamat kyzy, B",
-    "date": "2026-10-15",
-    "cat": "Journal",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "数学の授業に新しい技術を取り入れるときの機会・課題・進め方を整理した記事",
-     "en": "An article sorting out the chances, problems and ways forward when bringing new technology into math lessons"
-    },
-    "ex": null,
-    "use": {
-     "ja": "教員研修で、自分の授業に入れたい道具とつまずきそうな点を書き出す題材",
-     "en": "Material for teacher training: list the tools you want in your lessons and where they may go wrong"
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "19376017",
-    "title": "IMPROVING THE QUALITY OF MATHEMATICS EDUCATION FOR PRIMARY SCHOOL STUDENTS THROUGH INTERACTIVE AND DIDACTIC TEACHING METHODS",
-    "authors": "Yunusova Madina Lutfullaevna",
-    "date": "2026-04-01",
-    "cat": "Dataset",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "小学生の算数の質を、対話型・教授型の教え方で高める方法を論じたもの",
-     "en": "On raising the quality of primary school math through interactive and didactic teaching"
-    },
-    "ex": null,
-    "use": {
-     "ja": "同じ単元を対話型と説明型の二通りで計画し、違いを比べる授業づくりの練習",
-     "en": "Practice planning one unit two ways, interactive and lecture-style, and comparing them"
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2512.21045",
-    "title": "Synthetic Fluency and Epistemic Offloading in Undergraduate Mathematics in the Age of AI",
-    "authors": "Siyuan Wang, Qing Xia, Qiong Ye",
-    "date": "2025-12-24",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "生成 AI が広まった大学の数学で、学生が考える作業を AI に預けてしまうことと、すらすら書けて見えることの関係を扱った論文。",
-     "en": "A paper on how undergraduates in the AI era may hand off mathematical thinking to AI while appearing fluent."
-    },
-    "ex": null,
-    "use": {
-     "ja": "大学の数学の授業で、AI に解かせた答案と自分で書いた答案を並べ、どこまで自分で説明できるかを口頭で確かめ合う時間を設ける。",
-     "en": "In an undergraduate math class, compare an AI-written solution with a student's own and check aloud how much each student can explain."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2512.09952",
-    "title": "Developing a Learner-Centered Teaching Routine",
-    "authors": "Hyeeun Jang",
-    "date": "2025-12-09",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "大学の数学の授業で、学ぶ側を中心に据えた決まった授業の流れを作り上げていった実践の記録。",
-     "en": "A record of building a fixed, learner-centered class routine in undergraduate mathematics."
-    },
-    "ex": null,
-    "use": {
-     "ja": "教員どうしで自分の授業の「毎回の流れ」を時間配分つきで書き出し、学生が手を動かす時間がどこにあるかを見比べる。",
-     "en": "Have instructors write out their usual class routine with timings and compare where students actually work."
     }
    },
    {
