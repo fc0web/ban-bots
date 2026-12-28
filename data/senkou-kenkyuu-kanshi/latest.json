@@ -2,8 +2,143 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-27T10:46:38+09:00",
+  "generated_at": "2026-12-28T11:17:13+09:00",
   "records": [
+    {
+      "authors": [
+        "Seidu, Osimetha Isah"
+      ],
+      "category": "Journal article",
+      "date": "2026-10-31",
+      "first_seen_date": "2026-12-28",
+      "id": "25702752",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Librarians' Utilisation of Emerging Technologies in the Digital Library of the National Open University of Nigeria",
+      "url": "https://zenodo.org/records/25702752"
+    },
+    {
+      "authors": [
+        "Duy, Le"
+      ],
+      "category": "Other",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-28",
+      "id": "25693161",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for \"Vortex entry and rotational hysteresis in a self-bound unitary Fermi superfluid",
+      "url": "https://zenodo.org/records/25693161"
+    },
+    {
+      "authors": [
+        "Noel, Ruhul Amin"
+      ],
+      "category": "Technical note",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "id": "25702577",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THINK, PROMPT, PROVE (TPP): A FRAMEWORK FOR EVIDENCE-BASED USE OF GENERATIVE AI IN PROJECT-BASED LEARNING",
+      "url": "https://zenodo.org/records/25702577"
+    },
+    {
+      "authors": [
+        "Farahmand, Hossein"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "id": "25702603",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data for: Security without losing the price signal: Redesigning Norway's fixed-price electricity support",
+      "url": "https://zenodo.org/records/25702603"
+    },
+    {
+      "authors": [
+        "Tsuzurugi, Jun"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "id": "25702637",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Spin susceptibility and pressure at fixed density in a dilute Fermi gas with pseudoscalar exchange",
+      "url": "https://zenodo.org/records/25702637"
+    },
+    {
+      "authors": [
+        "Chen, Yixi",
+        "Huang, Haozun",
+        "Lu, Lijun",
+        "Ma, Kai Masiqi",
+        "Tang, Xuan",
+        "Yang, Yihao"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "id": "25702622",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Eliminating the Double-U Order-4 Subsquare Branch for Three Mutually Orthogonal Latin Squares of Order 10 in Pure-Kernel Lean 4",
+      "url": "https://zenodo.org/records/25702622"
+    },
+    {
+      "authors": [
+        "Mafimisebi, Peter"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "first_seen_date": "2026-12-28",
+      "id": "25452068",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Analysis code: rural–urban basic sanitation, seven African countries",
+      "url": "https://zenodo.org/records/25452068"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "id": "25702495",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "pkpdsim: building blocks of physiologically based pharmacokinetic and pharmacodynamic models in SBML",
+      "url": "https://zenodo.org/records/25702495"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-28",
+      "id": "25702462",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Lower CSF factor XIII-B in Alzheimer's disease implicates a balance between fibrin cross-linking and catalytic subunit persistence [Hypothesis #096 · F13B]",
+      "url": "https://zenodo.org/records/25702462"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-28",
+      "id": "25702452",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Pathology-linked DEDD2 expression implicates a stress response at the Alzheimer's blood–brain barrier [Hypothesis #095 · DEDD2]",
+      "url": "https://zenodo.org/records/25702452"
+    },
     {
       "authors": [
         "Cao, Phuong M."
@@ -599,155 +734,6 @@
       "source": "zenodo",
       "title": "Meaning, purpose, and religiosity in the lives of recovering alcoholics in India and its implications for social work practice",
       "url": "https://zenodo.org/records/25644799"
-    },
-    {
-      "authors": [
-        "Hoshaber, Batuhan"
-      ],
-      "category": "Software",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25644780",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Microglia agent-based simulators: Alzheimer-type amyloid model and Parkinson-type α-synuclein model (hypothesis models)",
-      "url": "https://zenodo.org/records/25644780"
-    },
-    {
-      "authors": [
-        "Wenbo Fu"
-      ],
-      "category": "semigroups and automata theory",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-26",
-      "id": "https://openalex.org/W7254314432",
-      "license": "",
-      "phrase": "non-termination",
-      "source": "openalex",
-      "title": "Adian Prefix-Parser SRS Non-Termination & Block-Transducer Duality (Pure Lean 4.36.0)",
-      "url": "https://doi.org/10.5281/zenodo.25606367"
-    },
-    {
-      "authors": [
-        "Xiao Zheng",
-        "Wenchi Cheng",
-        "Jingqing Wang"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T01:40:16Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40154v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40154v1",
-      "source": "arxiv",
-      "title": "Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS",
-      "url": "https://arxiv.org/abs/2612.40154v1"
-    },
-    {
-      "authors": [
-        "Charles Cao"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T00:53:24Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40124v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40124v1",
-      "source": "arxiv",
-      "title": "A $Θ(\\log k)$ Worst-Case Gap Between Network Coding and Fractional Routing in Undirected Multiple-Unicast Networks",
-      "url": "https://arxiv.org/abs/2612.40124v1"
-    },
-    {
-      "authors": [
-        "I. Zakir Ahmed",
-        "Hamid Sadjadpour"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-23T23:51:04Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40086v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40086v1",
-      "source": "arxiv",
-      "title": "An Information-Theoretic Perspective on Cooperative and Independent Orchestration: A~3GPP Channel-Estimation Case Study",
-      "url": "https://arxiv.org/abs/2612.40086v1"
-    },
-    {
-      "authors": [
-        "Roxana Smarandache",
-        "Vahid Nourozi",
-        "David G. M. Mitchell"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-23T23:25:36Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40077v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40077v1",
-      "source": "arxiv",
-      "title": "Modular Design of Sparse Quantum CSS Codes with Improved Minimum Distance",
-      "url": "https://arxiv.org/abs/2612.40077v1"
-    },
-    {
-      "authors": [
-        "Kirill Osipov"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-23T23:12:29Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40068v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40068v1",
-      "source": "arxiv",
-      "title": "Exact Counting and Quantum Simulation on Grids and Graphs of Polynomial Growth",
-      "url": "https://arxiv.org/abs/2612.40068v1"
-    },
-    {
-      "authors": [
-        "Tom Kuipers",
-        "Amirmohammad Farzaneh",
-        "Osvaldo Simeone"
-      ],
-      "category": "cs.CR",
-      "date": "2026-12-23T22:13:04Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40035v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40035v1",
-      "source": "arxiv",
-      "title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.40035v1"
-    },
-    {
-      "authors": [
-        "Akbar Rafiey",
-        "Ashkan Soleymani",
-        "Patrick Jaillet"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-23T21:45:43Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.40016v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40016v1",
-      "source": "arxiv",
-      "title": "A Dichotomy Theorem for CSP-Based Ideal Membership",
-      "url": "https://arxiv.org/abs/2612.40016v1"
-    },
-    {
-      "authors": [
-        "Shrinivas Kudekar",
-        "Ruediger Urbanke"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-23T21:12:01Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39978v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39978v1",
-      "source": "arxiv",
-      "title": "Degree Scaling Near Capacity for Uncoupled LDPC Ensembles under Belief Propagation",
-      "url": "https://arxiv.org/abs/2612.39978v1"
     }
   ],
   "total_before_cap": 707

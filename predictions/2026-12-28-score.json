@@ -1,0 +1,311 @@
+{
+  "fingerprint_check": {
+    "detail": "ok",
+    "ok": true
+  },
+  "per_ban": {
+    "fx-ban": {
+      "actual": {
+        "after_filter": 6.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "gaku-no-hajimari": {
+      "actual": {
+        "after_filter": 28.0,
+        "records_delta": 19.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 8.0
+      },
+      "baseline_med7": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 8.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.4800000000000001,
+        "nd_hit": 0,
+        "nd_miss": 8.0
+      },
+      "history_days": 1,
+      "status_known_days": 1
+    },
+    "game-ban": {
+      "actual": {
+        "after_filter": 4.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "kokoku-ban": {
+      "actual": {
+        "after_filter": 1.0,
+        "records_delta": 1.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 2.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "baseline_med7": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 2.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.666089965397924,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "kyoiku": {
+      "actual": {
+        "after_filter": 30.0,
+        "records_delta": 10.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "manga-anime-ban": {
+      "actual": {
+        "after_filter": 11.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 1.0,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "news-ban": {
+      "actual": {
+        "after_filter": 211.0,
+        "records_delta": 6.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 0,
+        "af_miss": 8.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 6.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "puzzle-ban": {
+      "actual": {
+        "after_filter": 3.0,
+        "records_delta": 0.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "senkou-kenkyuu-kanshi": {
+      "actual": {
+        "after_filter": 50.0,
+        "records_delta": 10.0,
+        "status": "ok"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 0,
+        "nd_miss": 1.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 0,
+        "af_miss": 3.6999999999999957,
+        "brier": 0.019031141868512114,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    },
+    "uranai": {
+      "actual": {
+        "after_filter": 8.0,
+        "records_delta": 0.0,
+        "status": "ng"
+      },
+      "baseline_last": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "baseline_med7": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 2.0,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "forecaster": {
+        "af_hit": 1,
+        "af_miss": 0.0,
+        "brier": 0.8408304498269896,
+        "nd_hit": 1,
+        "nd_miss": 0.0
+      },
+      "history_days": 30,
+      "status_known_days": 30
+    }
+  },
+  "quantile_level": 0.8,
+  "scored_at": "2026-12-28T11:17:48+09:00",
+  "scored_date": "2026-12-28"
+}

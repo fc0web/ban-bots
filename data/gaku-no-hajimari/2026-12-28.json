@@ -1,0 +1,315 @@
+{
+  "ban": "gaku-no-hajimari",
+  "fetch_stats": {
+    "after_filter": 28,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "pubmed": {
+        "after_filter": 8,
+        "raw": 8
+      }
+    },
+    "new_today": 19,
+    "newly_added_this_run": 19,
+    "raw_fetched": 28,
+    "seen_previously": 9
+  },
+  "fetched_at": "2026-12-28T11:16:56+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "math.HO",
+        "physics.hist-ph"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "paleopathology"
+        },
+        {
+          "limit": 5,
+          "q": "history of medicine ancient manuscript"
+        },
+        {
+          "limit": 5,
+          "q": "radiocarbon dating manuscript"
+        }
+      ],
+      "reldate": 30
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Olivier Collin"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-23T15:01:32Z",
+      "id": "http://arxiv.org/abs/2612.39273v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.39273v2",
+      "source": "arxiv",
+      "title": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
+      "url": "https://arxiv.org/abs/2612.39273v2"
+    },
+    {
+      "authors": [
+        "Vesa Halava"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-23T08:24:37Z",
+      "id": "http://arxiv.org/abs/2612.38560v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.38560v1",
+      "source": "arxiv",
+      "title": "Undecidability Beyond the Turing Machine: Finite Means, Infinite Evolution, and Observation",
+      "url": "https://arxiv.org/abs/2612.38560v1"
+    },
+    {
+      "authors": [
+        "Oliver Passon"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-22T11:17:49Z",
+      "id": "http://arxiv.org/abs/2612.36807v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.36807v1",
+      "source": "arxiv",
+      "title": "Determinism, Indeterminism, and the Point-Particle Idealization: From Norton's Dome to Electromagnetism",
+      "url": "https://arxiv.org/abs/2612.36807v1"
+    },
+    {
+      "authors": [
+        "Phillip H. Roth"
+      ],
+      "category": "physics.soc-ph",
+      "date": "2026-12-22T11:02:51Z",
+      "id": "http://arxiv.org/abs/2612.36784v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.36784v1",
+      "source": "arxiv",
+      "title": "Infrastructural governance of particle physics communication before the Web: SLAC's preprints newsletter as boundary object and cultural technique",
+      "url": "https://arxiv.org/abs/2612.36784v1"
+    },
+    {
+      "authors": [
+        "Luís M. S. Russo"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-22T10:22:19Z",
+      "id": "http://arxiv.org/abs/2612.36706v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.36706v1",
+      "source": "arxiv",
+      "title": "Human Methods for the Rubik's Cube: A Survey with Exact Move Counts",
+      "url": "https://arxiv.org/abs/2612.36706v1"
+    },
+    {
+      "authors": [
+        "Roman Schnabel"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-20T19:00:22Z",
+      "id": "http://arxiv.org/abs/2612.33571v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33571v1",
+      "source": "arxiv",
+      "title": "Correlated true randomness and the EPR criterion of reality: Reply to Sienicki and Sienicki",
+      "url": "https://arxiv.org/abs/2612.33571v1"
+    },
+    {
+      "authors": [
+        "Pablo Diniz Batista"
+      ],
+      "category": "cond-mat.stat-mech",
+      "date": "2026-12-20T12:17:07Z",
+      "id": "http://arxiv.org/abs/2612.33184v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33184v1",
+      "source": "arxiv",
+      "title": "Before reaching infinity: the Tsallis logarithm as a finite stage of the Briggs-Halley construction",
+      "url": "https://arxiv.org/abs/2612.33184v1"
+    },
+    {
+      "authors": [
+        "Chuan-Shen Hu"
+      ],
+      "category": "math.AT",
+      "date": "2026-12-20T08:31:03Z",
+      "id": "http://arxiv.org/abs/2612.33017v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.33017v1",
+      "source": "arxiv",
+      "title": "The Bottleneck Distance: Clarifications, Examples, and Limitations",
+      "url": "https://arxiv.org/abs/2612.33017v1"
+    },
+    {
+      "authors": [
+        "Edward W. Kolb",
+        "Jingyuan Wang"
+      ],
+      "category": "astro-ph.CO",
+      "date": "2026-12-18T20:13:20Z",
+      "id": "http://arxiv.org/abs/2612.31588v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31588v1",
+      "source": "arxiv",
+      "title": "Schrödinger's Alarming Phenomenon",
+      "url": "https://arxiv.org/abs/2612.31588v1"
+    },
+    {
+      "authors": [
+        "William Malone",
+        "Harald A. Wiltsche"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-18T15:35:44Z",
+      "id": "http://arxiv.org/abs/2612.30983v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.30983v1",
+      "source": "arxiv",
+      "title": "Through Thick and Thin: London, Bauer, and the Challenge from QBism",
+      "url": "https://arxiv.org/abs/2612.30983v1"
+    },
+    {
+      "authors": [
+        "Kiumars Kaveh",
+        "Vijay Patankar"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-18T15:08:14Z",
+      "id": "http://arxiv.org/abs/2612.30941v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.30941v1",
+      "source": "arxiv",
+      "title": "Ideal elements in mathematics and Persian Sufi poetry",
+      "url": "https://arxiv.org/abs/2612.30941v1"
+    },
+    {
+      "authors": [
+        "John C. Baez"
+      ],
+      "category": "math-ph",
+      "date": "2026-12-18T10:04:13Z",
+      "id": "http://arxiv.org/abs/2612.30424v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.30424v1",
+      "source": "arxiv",
+      "title": "This Week's Finds in Mathematical Physics (151-200)",
+      "url": "https://arxiv.org/abs/2612.30424v1"
+    },
+    {
+      "authors": [
+        "Emily Adlam"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-18T02:21:32Z",
+      "id": "http://arxiv.org/abs/2612.31385v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31385v1",
+      "source": "arxiv",
+      "title": "A Simple Dilemma for QBism",
+      "url": "https://arxiv.org/abs/2612.31385v1"
+    },
+    {
+      "authors": [
+        "G. Dautcourt"
+      ],
+      "category": "physics.hist-ph",
+      "date": "2026-12-17T19:24:22Z",
+      "id": "http://arxiv.org/abs/2612.29568v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29568v1",
+      "source": "arxiv",
+      "title": "Kim Rose: The Failure of a Promising Scientific Career",
+      "url": "https://arxiv.org/abs/2612.29568v1"
+    },
+    {
+      "authors": [
+        "Rodrigo Córdova Rosado"
+      ],
+      "category": "astro-ph.IM",
+      "date": "2026-12-17T19:00:06Z",
+      "id": "http://arxiv.org/abs/2612.29518v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29518v1",
+      "source": "arxiv",
+      "title": "What Science Owes Itself",
+      "url": "https://arxiv.org/abs/2612.29518v1"
+    },
+    {
+      "authors": [
+        "Alessio Serafini"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-17T18:33:45Z",
+      "id": "http://arxiv.org/abs/2612.29339v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.29339v1",
+      "source": "arxiv",
+      "title": "Wigner's friend doesn't know quantum mechanics",
+      "url": "https://arxiv.org/abs/2612.29339v1"
+    },
+    {
+      "authors": [
+        "Romain Speciel"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-16T22:21:50Z",
+      "id": "http://arxiv.org/abs/2612.31902v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.31902v1",
+      "source": "arxiv",
+      "title": "The Bessel and Basel problems",
+      "url": "https://arxiv.org/abs/2612.31902v1"
+    },
+    {
+      "authors": [
+        "Gresky J",
+        "Berezina N",
+        "Stoessel A",
+        "Fuchs K"
+      ],
+      "category": "International journal of paleopathology",
+      "date": "2026 Dec 24",
+      "id": "pubmed:43240229",
+      "license": "",
+      "mark": "未測",
+      "query": "paleopathology",
+      "source": "pubmed",
+      "title": "Craniofacial fibro-osseous dysplastic lesions in paleopathological research: A group-based study in four Bronze Age sites from the Northern Caucasus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240229/"
+    },
+    {
+      "authors": [
+        "Guo Q",
+        "Pollard AM",
+        "Zhao Y",
+        "Monteith F",
+        "Zhang X",
+        "Yu Z",
+        "Staff R",
+        "Su B",
+        "Liu R"
+      ],
+      "category": "Proceedings of the National Academy of Sciences of the United States of America",
+      "date": "2027 Jan 5",
+      "id": "pubmed:43222606",
+      "license": "",
+      "mark": "未測",
+      "query": "radiocarbon dating manuscript",
+      "source": "pubmed",
+      "title": "Resolving the century-long Dunhuang debate: Radiocarbon modeling places the closure of the Library Cave at AD 1002-1022.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222606/"
+    }
+  ],
+  "source": "arxiv+pubmed"
+}

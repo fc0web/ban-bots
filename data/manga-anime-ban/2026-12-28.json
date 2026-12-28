@@ -1,23 +1,23 @@
 {
   "ban": "manga-anime-ban",
   "fetch_stats": {
-    "after_filter": 8,
+    "after_filter": 11,
     "by_source": {
       "arxiv": {
-        "after_filter": 2,
+        "after_filter": 3,
         "raw": 15
       },
       "rss": {
-        "after_filter": 6,
+        "after_filter": 8,
         "raw": 10
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
     "raw_fetched": 25,
-    "seen_previously": 8
+    "seen_previously": 11
   },
-  "fetched_at": "2026-11-28T13:05:48+09:00",
+  "fetched_at": "2026-12-28T11:17:06+09:00",
   "params": {
     "arxiv": {
       "categories": [

@@ -1,9 +1,24 @@
 {
   "ban": "kokoku-ban",
   "cap": 50,
-  "count": 2,
-  "generated_at": "2026-12-27T10:46:27+09:00",
+  "count": 3,
+  "generated_at": "2026-12-28T11:17:01+09:00",
   "records": [
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2026-12-28",
+      "id": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）",
+      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html"
+    },
     {
       "authors": [
         "消費者庁"
@@ -35,5 +50,5 @@
       "url": "https://www.caa.go.jp/notice/entry/024740/"
     }
   ],
-  "total_before_cap": 2
+  "total_before_cap": 3
 }

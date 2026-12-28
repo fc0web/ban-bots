@@ -1,0 +1,114 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 211,
+    "by_source": {
+      "rss": {
+        "after_filter": 211,
+        "raw": 211
+      }
+    },
+    "new_today": 6,
+    "newly_added_this_run": 6,
+    "raw_fetched": 211,
+    "seen_previously": 24
+  },
+  "fetched_at": "2026-12-28T11:17:08+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "厚生労働省"
+      ],
+      "category": "",
+      "date": "2026-12-28T09:00:00+09:00",
+      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
+      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-hokenkyoku02.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "採用情報（期間業務職員（保険局）募集情報）",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-hokenkyoku02.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000136.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000136.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000135.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000135.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000134.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計局総務課 任期付職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000134.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）",
+      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kanbo04_04000161.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "大臣官房会計課 非常勤職員採用情報",
+      "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kanbo04_04000161.html"
+    }
+  ],
+  "source": "rss"
+}

@@ -8,15 +8,20 @@
       "new": 0,
       "raw": 106
     },
+    "gaku-no-hajimari": {
+      "after_filter": 28,
+      "new": 19,
+      "raw": 28
+    },
     "game-ban": {
       "after_filter": 4,
       "new": 0,
       "raw": 15
     },
     "kokoku-ban": {
-      "after_filter": 0,
-      "new": 0,
-      "raw": 219
+      "after_filter": 1,
+      "new": 1,
+      "raw": 211
     },
     "kyoiku": {
       "after_filter": 30,
@@ -29,9 +34,9 @@
       "raw": 25
     },
     "news-ban": {
-      "after_filter": 219,
-      "new": 0,
-      "raw": 219
+      "after_filter": 211,
+      "new": 6,
+      "raw": 211
     },
     "puzzle-ban": {
       "after_filter": 3,
@@ -40,7 +45,7 @@
     },
     "senkou-kenkyuu-kanshi": {
       "after_filter": 50,
-      "new": 11,
+      "new": 10,
       "raw": 50
     },
     "uranai": {
@@ -49,28 +54,21 @@
       "raw": 8
     }
   },
-  "generated_at": "2026-12-27T10:46:58+09:00",
+  "generated_at": "2026-12-28T11:17:48+09:00",
   "ng": 1,
-  "ok": 8,
+  "ok": 9,
   "problems": [
     {
-      "ban": "kokoku-ban",
-      "checked_at": "2026-12-27T10:46:27+09:00",
-      "freq": "daily",
-      "reason": "after_filter=0 for 14 workdays",
-      "status": "warn"
-    },
-    {
       "ban": "uranai",
-      "checked_at": "2026-12-27T10:46:40+09:00",
+      "checked_at": "2026-12-28T11:17:16+09:00",
       "freq": "daily",
-      "reason": "source_ok=false (rss:RuntimeError:https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 81, column 42)",
+      "reason": "source_ok=false (rss:RuntimeError:https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 108, column 42)",
       "status": "ng"
     }
   ],
   "problems_truncated": 0,
-  "ran_today": 9,
+  "ran_today": 10,
   "stale": 0,
   "total": 13,
-  "warn": 1
+  "warn": 0
 }

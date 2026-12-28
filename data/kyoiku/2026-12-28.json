@@ -1,0 +1,174 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2026-12-28T11:17:04+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Noel, Ruhul Amin"
+      ],
+      "category": "Technical note",
+      "date": "2026-12-28",
+      "id": "25702577",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THINK, PROMPT, PROVE (TPP): A FRAMEWORK FOR EVIDENCE-BASED USE OF GENERATIVE AI IN PROJECT-BASED LEARNING",
+      "url": "https://zenodo.org/records/25702577"
+    },
+    {
+      "authors": [
+        "Chen, Yixi",
+        "Huang, Haozun",
+        "Lu, Lijun",
+        "Ma, Kai Masiqi",
+        "Tang, Xuan",
+        "Yang, Yihao"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "id": "25702622",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Eliminating the Double-U Order-4 Subsquare Branch for Three Mutually Orthogonal Latin Squares of Order 10 in Pure-Kernel Lean 4",
+      "url": "https://zenodo.org/records/25702622"
+    },
+    {
+      "authors": [
+        "Dai, Zhuoyue",
+        "Lin, Haikuo",
+        "Sun, Yingqi",
+        "Tang, Xuan",
+        "Wang, Man",
+        "Wang, Qi",
+        "Xue, Boyuan",
+        "Yu, Ke",
+        "Zhang, Hanxiao",
+        "Zhang, Taolin",
+        "Zheng, Zangwei",
+        "Zhu, Zaixin"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "id": "25702616",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Smooth Integers in Intervals of Square-Root Length",
+      "url": "https://zenodo.org/records/25702616"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-28",
+      "id": "25702495",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "pkpdsim: building blocks of physiologically based pharmacokinetic and pharmacodynamic models in SBML",
+      "url": "https://zenodo.org/records/25702495"
+    },
+    {
+      "authors": [
+        "Wei, Xiaoyu"
+      ],
+      "category": "Software",
+      "date": "2026-12-28",
+      "id": "25702445",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "lanky",
+      "url": "https://zenodo.org/records/25702445"
+    },
+    {
+      "authors": [
+        "Macarat, Jennifer",
+        "De Guzman, Arnold",
+        "Narte, Eric",
+        "Carreon, Janeth"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-28",
+      "id": "25702350",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "INTEGRATION OF ARTIFICIAL INTELLIGENCE IN EDUCATION TECHNOLOGY: IMPLICATIONS FOR TEACHING PRACTICES AND STUDENT LEARNING OUTCOMES",
+      "url": "https://zenodo.org/records/25702350"
+    },
+    {
+      "authors": [
+        "Javed, Adil",
+        "Raza, Muhammad Anas"
+      ],
+      "category": "Journal article",
+      "date": "2026-10-31",
+      "id": "25702043",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "پاکستان میں مدارسِ دینیہ پر سابقہ تحقیقات کا تنقیدی و تجزیاتی جائزہ",
+      "url": "https://zenodo.org/records/25702043"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-28",
+      "id": "25702302",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "sbmlutils: Python utilities for SBML",
+      "url": "https://zenodo.org/records/25702302"
+    },
+    {
+      "authors": [
+        "Davis, Joshua W"
+      ],
+      "category": "Software",
+      "date": "2026-12-28",
+      "id": "25702157",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "The star in 3D: fifteen interactive scenes on the Star of Bethlehem and numbers in Scripture",
+      "url": "https://zenodo.org/records/25702157"
+    },
+    {
+      "authors": [
+        "Chu, Chen-Yu"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-28",
+      "id": "25702225",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "《青木流眼療書》(日本眼科寫本,千葉大學附屬圖書館亥鼻分館,國書 300054624) / Aoki-ryū ganryōsho — An Illustrated Japanese Manuscript on Eye Diseases (Chiba 55254)",
+      "url": "https://zenodo.org/records/25702225"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

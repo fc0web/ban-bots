@@ -1,0 +1,58 @@
+{
+  "ban": "kokoku-ban",
+  "fetch_stats": {
+    "after_filter": 1,
+    "by_source": {
+      "rss": {
+        "after_filter": 1,
+        "raw": 211
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 211,
+    "seen_previously": 0
+  },
+  "fetched_at": "2026-12-28T11:17:01+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [
+      "広告",
+      "景品表示法",
+      "不当表示",
+      "誇大",
+      "ステマ",
+      "優良誤認",
+      "有利誤認",
+      "措置命令",
+      "課徴金",
+      "打消し表示",
+      "定期購入",
+      "特定商取引法"
+    ],
+    "limit_per_feed": 20,
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-28T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）",
+      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html"
+    }
+  ],
+  "source": "rss"
+}

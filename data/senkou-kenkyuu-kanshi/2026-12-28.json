@@ -1,0 +1,182 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 50,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 50,
+    "seen_previously": 40
+  },
+  "fetched_at": "2026-12-28T11:17:13+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Seidu, Osimetha Isah"
+      ],
+      "category": "Journal article",
+      "date": "2026-10-31",
+      "id": "25702752",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Librarians' Utilisation of Emerging Technologies in the Digital Library of the National Open University of Nigeria",
+      "url": "https://zenodo.org/records/25702752"
+    },
+    {
+      "authors": [
+        "Duy, Le"
+      ],
+      "category": "Other",
+      "date": "2026-12-27",
+      "id": "25693161",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for \"Vortex entry and rotational hysteresis in a self-bound unitary Fermi superfluid",
+      "url": "https://zenodo.org/records/25693161"
+    },
+    {
+      "authors": [
+        "Noel, Ruhul Amin"
+      ],
+      "category": "Technical note",
+      "date": "2026-12-28",
+      "id": "25702577",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THINK, PROMPT, PROVE (TPP): A FRAMEWORK FOR EVIDENCE-BASED USE OF GENERATIVE AI IN PROJECT-BASED LEARNING",
+      "url": "https://zenodo.org/records/25702577"
+    },
+    {
+      "authors": [
+        "Farahmand, Hossein"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-28",
+      "id": "25702603",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data for: Security without losing the price signal: Redesigning Norway's fixed-price electricity support",
+      "url": "https://zenodo.org/records/25702603"
+    },
+    {
+      "authors": [
+        "Tsuzurugi, Jun"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "id": "25702637",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Spin susceptibility and pressure at fixed density in a dilute Fermi gas with pseudoscalar exchange",
+      "url": "https://zenodo.org/records/25702637"
+    },
+    {
+      "authors": [
+        "Chen, Yixi",
+        "Huang, Haozun",
+        "Lu, Lijun",
+        "Ma, Kai Masiqi",
+        "Tang, Xuan",
+        "Yang, Yihao"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "id": "25702622",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Eliminating the Double-U Order-4 Subsquare Branch for Three Mutually Orthogonal Latin Squares of Order 10 in Pure-Kernel Lean 4",
+      "url": "https://zenodo.org/records/25702622"
+    },
+    {
+      "authors": [
+        "Mafimisebi, Peter"
+      ],
+      "category": "Software",
+      "date": "2026-12-20",
+      "id": "25452068",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Analysis code: rural–urban basic sanitation, seven African countries",
+      "url": "https://zenodo.org/records/25452068"
+    },
+    {
+      "authors": [
+        "König, Matthias"
+      ],
+      "category": "Software",
+      "date": "2026-12-28",
+      "id": "25702495",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "pkpdsim: building blocks of physiologically based pharmacokinetic and pharmacodynamic models in SBML",
+      "url": "https://zenodo.org/records/25702495"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-27",
+      "id": "25702462",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Lower CSF factor XIII-B in Alzheimer's disease implicates a balance between fibrin cross-linking and catalytic subunit persistence [Hypothesis #096 · F13B]",
+      "url": "https://zenodo.org/records/25702462"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-27",
+      "id": "25702452",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Pathology-linked DEDD2 expression implicates a stress response at the Alzheimer's blood–brain barrier [Hypothesis #095 · DEDD2]",
+      "url": "https://zenodo.org/records/25702452"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}
