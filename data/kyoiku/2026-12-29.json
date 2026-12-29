@@ -1,0 +1,301 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
+  },
+  "fetched_at": "2026-12-29T13:19:44+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Chanatip Sujsuntinukul"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-25T08:41:23Z",
+      "id": "http://arxiv.org/abs/2612.41947v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.41947v1",
+      "source": "arxiv",
+      "title": "Were We Ever Meant to Do Mathematics? An evolutionary perspective",
+      "url": "https://arxiv.org/abs/2612.41947v1"
+    },
+    {
+      "authors": [
+        "Juan B. Gutiérrez",
+        "Reza Aghayan",
+        "Armando Arciniega",
+        "Zhiyuan Jia",
+        "Floran Kacaku",
+        "Cody Olsen",
+        "Jose Palacios",
+        "Ramon Perez",
+        "Cynthia Roberts",
+        "Darlene Roebuck",
+        "Matthew Schurmann",
+        "Tong Wu"
+      ],
+      "category": "cs.CY",
+      "date": "2026-12-25T03:45:23Z",
+      "id": "http://arxiv.org/abs/2612.41723v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.41723v1",
+      "source": "arxiv",
+      "title": "Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents: An Analysis of the First Pilot of AID-CIF",
+      "url": "https://arxiv.org/abs/2612.41723v1"
+    },
+    {
+      "authors": [
+        "Kiumars Kaveh",
+        "Vijay Patankar"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-18T15:08:14Z",
+      "id": "http://arxiv.org/abs/2612.30941v2",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.30941v2",
+      "source": "arxiv",
+      "title": "Ideal elements in mathematics and Persian Sufi poetry",
+      "url": "https://arxiv.org/abs/2612.30941v2"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-29",
+      "id": "25738375",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Area and perimeter laws for Potts lattice gauge theories at large q",
+      "url": "https://zenodo.org/records/25738375"
+    },
+    {
+      "authors": [
+        "Lee, Jiwoon"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-28",
+      "id": "25720873",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Code and data for \"Execution-Substrate Sensitivity in Self-Adaptive Systems: Noise Floors and Wiring Ablations\"",
+      "url": "https://zenodo.org/records/25720873"
+    },
+    {
+      "authors": [
+        "Morales Carrera, Uriel Alejandro",
+        "Castro Ortega, Alma Alysson",
+        "Tello García, Anahí",
+        "Castillo Martínez, Susana Isabel",
+        "Mejía Ochoa, Francisco Javier"
+      ],
+      "category": "Book chapter",
+      "date": "2026-12-30",
+      "id": "25738042",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Liderazgo y habilidades directivas en contexto: un marco para observar conductas",
+      "url": "https://zenodo.org/records/25738042"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "id": "23043847",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Romanogobio vladykovi",
+      "url": "https://zenodo.org/records/23043847"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "id": "23043845",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Romanogobio uranoscopus",
+      "url": "https://zenodo.org/records/23043845"
+    },
+    {
+      "authors": [
+        "Davis, Joshua W"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-29",
+      "id": "25738024",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Checking the clerks: do old accounts add up? Clay receipts of 2050 BC, the river book of Babylon and lists of our own time, asked to check themselves",
+      "url": "https://zenodo.org/records/25738024"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "id": "23043831",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Pseudorasbora parva",
+      "url": "https://zenodo.org/records/23043831"
+    },
+    {
+      "authors": [
+        "Chu, Chen-Yu"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-29",
+      "id": "25738007",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "《延壽養生訓》(杉山壽庵,弘化四年,千葉大學附屬圖書館亥鼻分館,國書 300054973) / Enju yōjōkun — A Japanese Guide to Everyday Health (1847, Chiba 74204)",
+      "url": "https://zenodo.org/records/25738007"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "id": "23043820",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Tinca tinca",
+      "url": "https://zenodo.org/records/23043820"
+    },
+    {
+      "authors": [
+        "Balacano, Rudyard"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-29",
+      "id": "25737869",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Mga Buhay na Karanasan ng mga External Tutor sa Implementasyon ng ARAL Program ng DepEd Naga",
+      "url": "https://zenodo.org/records/25737869"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

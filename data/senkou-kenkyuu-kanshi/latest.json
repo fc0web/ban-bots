@@ -2,8 +2,546 @@
   "ban": "senkou-kenkyuu-kanshi",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-28T11:17:13+09:00",
+  "generated_at": "2026-12-29T13:20:06+09:00",
   "records": [
+    {
+      "authors": [
+        "Robin J. Williams",
+        "Mahmoud Saad Abouamer",
+        "Jakob Hoydis",
+        "Petar Popovski"
+      ],
+      "category": "eess.SP",
+      "date": "2026-12-26T19:34:26Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.43000v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.43000v1",
+      "source": "arxiv",
+      "title": "Geometry-Informed Digital Twins for Reliable Wireless Environment Statistics",
+      "url": "https://arxiv.org/abs/2612.43000v1"
+    },
+    {
+      "authors": [
+        "Kaushik Kulkarni",
+        "Andreas Klöckner"
+      ],
+      "category": "cs.MS",
+      "date": "2026-12-26T19:15:36Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42996v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42996v1",
+      "source": "arxiv",
+      "title": "Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach",
+      "url": "https://arxiv.org/abs/2612.42996v1"
+    },
+    {
+      "authors": [
+        "Bryan Pan",
+        "Yufeng Xin"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-26T17:37:00Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42949v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42949v1",
+      "source": "arxiv",
+      "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
+      "url": "https://arxiv.org/abs/2612.42949v1"
+    },
+    {
+      "authors": [
+        "Yi Zhang",
+        "Wenli Li",
+        "Haiyan Fan",
+        "Bin Wang",
+        "Guangxu Zhu"
+      ],
+      "category": "cs.CV",
+      "date": "2026-12-26T16:54:04Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42929v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42929v1",
+      "source": "arxiv",
+      "title": "Cross-Scene Vector Radiomap Prediction via Flow Matching over Scatterer Parameters",
+      "url": "https://arxiv.org/abs/2612.42929v1"
+    },
+    {
+      "authors": [
+        "Jon-Lark Kim"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-26T16:44:43Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42922v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42922v1",
+      "source": "arxiv",
+      "title": "The I-Ching table as an extremal Latin square: dimension, minimum weight and hulls of binary codes",
+      "url": "https://arxiv.org/abs/2612.42922v1"
+    },
+    {
+      "authors": [
+        "Cristian R. Rojas",
+        "Olga Varlakova"
+      ],
+      "category": "stat.ML",
+      "date": "2026-12-26T15:49:04Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42895v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42895v1",
+      "source": "arxiv",
+      "title": "A coding interpretation of the EM algorithm",
+      "url": "https://arxiv.org/abs/2612.42895v1"
+    },
+    {
+      "authors": [
+        "A. C. Cem Say"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-26T15:10:24Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42871v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42871v1",
+      "source": "arxiv",
+      "title": "Polynomial-time quantum advantage in language recognition for all sublogarithmic space bounds",
+      "url": "https://arxiv.org/abs/2612.42871v1"
+    },
+    {
+      "authors": [
+        "Theo Wang",
+        "Dario Stein",
+        "Michael Lee",
+        "Eli Bingham",
+        "John Feser",
+        "Ohad Kammar",
+        "Sam Staton",
+        "Jeremy Yallop"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-26T15:07:38Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42866v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42866v1",
+      "source": "arxiv",
+      "title": "From Structural Causal Models to Higher Order Causal Probabilistic Programming: Contextual Equivalences, Graded Monads, and Functor Categories",
+      "url": "https://arxiv.org/abs/2612.42866v1"
+    },
+    {
+      "authors": [
+        "Gennaro Cordasco",
+        "Luisa Gargano",
+        "Adele A. Rescigno"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-26T13:57:44Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42816v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42816v1",
+      "source": "arxiv",
+      "title": "Watching Systems on Interval Graphs: A Quasi-Polynomial-Time Algorithm",
+      "url": "https://arxiv.org/abs/2612.42816v1"
+    },
+    {
+      "authors": [
+        "Clelia De Felice",
+        "Eugene Gilburg",
+        "Dominique Perrin",
+        "Christophe Reutenauer"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-26T10:23:49Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42700v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42700v1",
+      "source": "arxiv",
+      "title": "Some results on finite maximal codes",
+      "url": "https://arxiv.org/abs/2612.42700v1"
+    },
+    {
+      "authors": [
+        "Shun Kashiwa",
+        "Sierra Rowley",
+        "Daniel Bonkowsky",
+        "Vivien Rindisbacher",
+        "Shravan Narayan",
+        "Deian Stefan"
+      ],
+      "category": "cs.PL",
+      "date": "2026-12-26T08:39:07Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42643v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42643v1",
+      "source": "arxiv",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643v1"
+    },
+    {
+      "authors": [
+        "Hengrui Lu",
+        "Xiang Li",
+        "Wenjie Li",
+        "Kai Fan"
+      ],
+      "category": "cs.LG",
+      "date": "2026-12-26T07:17:25Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42594v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42594v1",
+      "source": "arxiv",
+      "title": "PanoSpec: Draft-as-Prior for Communication-Efficient Speculative Decoding with KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.42594v1"
+    },
+    {
+      "authors": [
+        "K. Sai Mineesh Reddy",
+        "Navin Kashyap"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-26T05:34:20Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42545v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42545v1",
+      "source": "arxiv",
+      "title": "Physical $Z$-Rotations Suffice to Transversally Realize Logical Diagonal Gates in CSS Codes",
+      "url": "https://arxiv.org/abs/2612.42545v1"
+    },
+    {
+      "authors": [
+        "Lin Zhou"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-26T02:59:02Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42492v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42492v1",
+      "source": "arxiv",
+      "title": "Second-Order Asymptotics for Gaussian Multiple Descriptions",
+      "url": "https://arxiv.org/abs/2612.42492v1"
+    },
+    {
+      "authors": [
+        "Saman Farhat",
+        "Farzad Didehvar"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-26T02:23:38Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42478v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42478v1",
+      "source": "arxiv",
+      "title": "Memory and Sample Complexity of Learning Parities and Boolean Polynomials",
+      "url": "https://arxiv.org/abs/2612.42478v1"
+    },
+    {
+      "authors": [
+        "Jiayu Liu",
+        "Junhan Zeng",
+        "Kai Wan",
+        "Shuo Shao",
+        "Giuseppe Caire"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-26T02:03:13Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42473v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42473v1",
+      "source": "arxiv",
+      "title": "Learning Nonlinear Waveform Fusion Across Scales for Task-Oriented Integrated Sensing and Communication",
+      "url": "https://arxiv.org/abs/2612.42473v1"
+    },
+    {
+      "authors": [
+        "Bryan Ford"
+      ],
+      "category": "math.LO",
+      "date": "2026-12-26T01:47:03Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42469v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42469v1",
+      "source": "arxiv",
+      "title": "Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions",
+      "url": "https://arxiv.org/abs/2612.42469v1"
+    },
+    {
+      "authors": [
+        "Qi Cheng"
+      ],
+      "category": "cs.SC",
+      "date": "2026-12-26T00:07:46Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42441v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42441v1",
+      "source": "arxiv",
+      "title": "Quasi-linear Fourier Transforms for Solvable Groups and for $SL_2(\\F_q)$",
+      "url": "https://arxiv.org/abs/2612.42441v1"
+    },
+    {
+      "authors": [
+        "Sarvesh Kapre"
+      ],
+      "category": "cs.CR",
+      "date": "2026-12-26T00:03:05Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42440v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42440v1",
+      "source": "arxiv",
+      "title": "Duality can increase the complexity of perfect secret sharing",
+      "url": "https://arxiv.org/abs/2612.42440v1"
+    },
+    {
+      "authors": [
+        "Thomas Julsgaard",
+        "Sarvesh Kapre"
+      ],
+      "category": "cs.CR",
+      "date": "2026-12-25T23:23:02Z",
+      "first_seen_date": "2026-12-29",
+      "id": "http://arxiv.org/abs/2612.42429v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.42429v1",
+      "source": "arxiv",
+      "title": "Finite share sizes in cyclic secret sharing",
+      "url": "https://arxiv.org/abs/2612.42429v1"
+    },
+    {
+      "authors": [
+        "Mitra, Ayan",
+        "Cao, Phuong M."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-29",
+      "id": "25738433",
+      "license": "",
+      "source": "zenodo",
+      "title": "HARPS Radial-Velocity Confirmation of Two Gaia DR4 Transiting Warm Jupiters (Gaia-TROI-00381 b and Gaia-TROI-00764 b) and Spectroscopic Refutation of 40 False-Positive Gaia-TROI Candidates",
+      "url": "https://zenodo.org/records/25738433"
+    },
+    {
+      "authors": [
+        "Mitra, Ayan",
+        "Cao, Phuong M."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-29",
+      "id": "25738294",
+      "license": "",
+      "source": "zenodo",
+      "title": "Five Three-Dimensional Giant Planets Orbiting Single-Star M Dwarfs from Gaia DR4 Raw Epoch Astrometry, Including Three Within 17.1 Parsecs",
+      "url": "https://zenodo.org/records/25738294"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-29",
+      "first_seen_date": "2026-12-29",
+      "id": "25738375",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Area and perimeter laws for Potts lattice gauge theories at large q",
+      "url": "https://zenodo.org/records/25738375"
+    },
+    {
+      "authors": [
+        "Morales Carrera, Uriel Alejandro",
+        "Castro Ortega, Alma Alysson",
+        "Tello García, Anahí",
+        "Castillo Martínez, Susana Isabel",
+        "Mejía Ochoa, Francisco Javier"
+      ],
+      "category": "Book chapter",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-29",
+      "id": "25738042",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Liderazgo y habilidades directivas en contexto: un marco para observar conductas",
+      "url": "https://zenodo.org/records/25738042"
+    },
+    {
+      "authors": [
+        "Bu, Jinwei"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-29",
+      "first_seen_date": "2026-12-29",
+      "id": "25736870",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "HydroGNSS-1 Six-Month Coherent GNSS-R Zenith Wet Delay (ZWD) Products (L2, June–November 2026), V1.0",
+      "url": "https://zenodo.org/records/25736870"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "first_seen_date": "2026-12-29",
+      "id": "23043847",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Romanogobio vladykovi",
+      "url": "https://zenodo.org/records/23043847"
+    },
+    {
+      "authors": [
+        "Mitra, Ayan",
+        "Cao, Phuong M."
+      ],
+      "category": "Preprint",
+      "date": "2026-12-28",
+      "first_seen_date": "2026-12-29",
+      "id": "25738285",
+      "license": "",
+      "source": "zenodo",
+      "title": "HD 33632 Bb: An 18.7 M_Jup Substellar Companion to the Wide M-Dwarf Co-Moving Partner of the Benchmark Brown-Dwarf Host HD 33632 A",
+      "url": "https://zenodo.org/records/25738285"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "first_seen_date": "2026-12-29",
+      "id": "23043845",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Romanogobio uranoscopus",
+      "url": "https://zenodo.org/records/23043845"
+    },
+    {
+      "authors": [
+        "Davis, Joshua W"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-29",
+      "first_seen_date": "2026-12-29",
+      "id": "25738024",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Checking the clerks: do old accounts add up? Clay receipts of 2050 BC, the river book of Babylon and lists of our own time, asked to check themselves",
+      "url": "https://zenodo.org/records/25738024"
+    },
+    {
+      "authors": [
+        "Tutman, Pero",
+        "Ćaleta, Marko",
+        "Marčić, Zoran",
+        "Buj, Ivana",
+        "Hamzić, Adem",
+        "Kalamujić Stroil, Belma",
+        "Golub, Dragojla",
+        "Šanda, Radek",
+        "Adrović, Avdul",
+        "Spasojević, Pavle",
+        "Pavličević, Jerko",
+        "Rozić, Irena",
+        "Zovko, Nikola",
+        "Hasković, Edhem",
+        "Škrijelj, Rifat",
+        "Kazić, Amra",
+        "Dekić, Radoslav",
+        "Dulčić, Jakov",
+        "Mustafić, Perica",
+        "Zanella, Davor",
+        "Bakrač, Azra",
+        "Avdić, Subha",
+        "Sofradžija, Avdo",
+        "Glamuzina, Branko"
+      ],
+      "category": "Taxonomic treatment",
+      "date": "2026-02-23",
+      "first_seen_date": "2026-12-29",
+      "id": "23043831",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Pseudorasbora parva",
+      "url": "https://zenodo.org/records/23043831"
+    },
+    {
+      "authors": [
+        "Carlo Cepollaro",
+        "Andrea Di Biagio"
+      ],
+      "category": "Quantum Mechanics and Applications",
+      "date": "2026-12-27",
+      "first_seen_date": "2026-12-29",
+      "id": "https://openalex.org/W7140680840",
+      "license": "cc-by",
+      "phrase": "agreement theorem",
+      "source": "openalex",
+      "title": "Operational agreement theorem for quantum and general probabilistic theories",
+      "url": "https://doi.org/10.1103/4lp9-mgcz"
+    },
     {
       "authors": [
         "Seidu, Osimetha Isah"
@@ -260,481 +798,7 @@
       "source": "zenodo",
       "title": "Declining LIN52 in somatostatin interneurons implicates disrupted p130–DREAM repression in Alzheimer vulnerability [Hypothesis #039 · LIN52]",
       "url": "https://zenodo.org/records/25672573"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-27",
-      "first_seen_date": "2026-12-27",
-      "id": "25672567",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Exact cover-time comparison is #P-hard on graphs of maximum degree three",
-      "url": "https://zenodo.org/records/25672567"
-    },
-    {
-      "authors": [
-        "Sebastian Schepis"
-      ],
-      "category": "Advanced Mathematical Theories and Applications",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-27",
-      "id": "https://openalex.org/W7254673134",
-      "license": "cc-by",
-      "phrase": "minimum description length",
-      "source": "openalex",
-      "title": "Minimum Description Length Pruning, Zero-Parameter Mixing Holdouts, and Cryogenic Benchtop Falsification Protocols for the Prime Superfluid Vacuum",
-      "url": "https://doi.org/10.5281/zenodo.25614996"
-    },
-    {
-      "authors": [
-        "Po-Shen Hsin",
-        "Ryohei Kobayashi",
-        "Guanyu Zhu"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-24T18:45:31Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41411v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41411v1",
-      "source": "arxiv",
-      "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
-      "url": "https://arxiv.org/abs/2612.41411v1"
-    },
-    {
-      "authors": [
-        "Guillem Femenias",
-        "Sergi Liesegang",
-        "Stefano Buzzi",
-        "Felip Riera-Palou"
-      ],
-      "category": "eess.SP",
-      "date": "2026-12-24T17:58:36Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41337v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41337v1",
-      "source": "arxiv",
-      "title": "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC",
-      "url": "https://arxiv.org/abs/2612.41337v1"
-    },
-    {
-      "authors": [
-        "Cristian R. Rojas"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T17:53:02Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41330v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41330v1",
-      "source": "arxiv",
-      "title": "On Dominant Eigenvectors of Toeplitz Covariance Matrices",
-      "url": "https://arxiv.org/abs/2612.41330v1"
-    },
-    {
-      "authors": [
-        "Andrew M. Childs",
-        "Amin Shiraz Gilani"
-      ],
-      "category": "quant-ph",
-      "date": "2026-12-24T17:31:44Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41299v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41299v1",
-      "source": "arxiv",
-      "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
-      "url": "https://arxiv.org/abs/2612.41299v1"
-    },
-    {
-      "authors": [
-        "Toghrul Karimov",
-        "Joël Ouaknine",
-        "James Worrell"
-      ],
-      "category": "cs.FL",
-      "date": "2026-12-24T17:12:28Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41275v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41275v1",
-      "source": "arxiv",
-      "title": "Termination is Undecidable for Linear Constraint Loops over the Integers",
-      "url": "https://arxiv.org/abs/2612.41275v1"
-    },
-    {
-      "authors": [
-        "Chao Tian"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T17:08:50Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41270v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41270v1",
-      "source": "arxiv",
-      "title": "Exact Storage--Repair-Bandwidth Tradeoff for Linear Exact-Repair Regenerating Codes",
-      "url": "https://arxiv.org/abs/2612.41270v1"
-    },
-    {
-      "authors": [
-        "Chaoyang Qin",
-        "Xiaoming Sun"
-      ],
-      "category": "cs.DS",
-      "date": "2026-12-24T17:05:11Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41261v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41261v1",
-      "source": "arxiv",
-      "title": "Improved Worst-Case Comparison Bounds for Deterministic Median Selection",
-      "url": "https://arxiv.org/abs/2612.41261v1"
-    },
-    {
-      "authors": [
-        "Zetong Zhu",
-        "Jiankang Ren"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-24T16:53:46Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41251v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41251v1",
-      "source": "arxiv",
-      "title": "Depth Separation and Sharp Approximation Bounds under Product Distributions",
-      "url": "https://arxiv.org/abs/2612.41251v1"
-    },
-    {
-      "authors": [
-        "Ari Karchmer",
-        "Mauricio Karchmer"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-24T16:34:22Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41222v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41222v1",
-      "source": "arxiv",
-      "title": "A Counterexample to a Strong Form of the KRW Conjecture",
-      "url": "https://arxiv.org/abs/2612.41222v1"
-    },
-    {
-      "authors": [
-        "Fan Cheng",
-        "Raymond W. Yeung",
-        "Yun Shen",
-        "Kenneth W. Shum",
-        "Sheng Yang",
-        "Lin Zhou"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T16:10:23Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41194v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41194v1",
-      "source": "arxiv",
-      "title": "The Zhang-Yeung Inequality via Convexity and Optimal Transport",
-      "url": "https://arxiv.org/abs/2612.41194v1"
-    },
-    {
-      "authors": [
-        "James Kurz"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T15:54:54Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41165v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41165v1",
-      "source": "arxiv",
-      "title": "Exact Bit-Level Trace-Repair Bandwidth on a Baer Subline, with Applications to Maximally Recoverable Grid Codes",
-      "url": "https://arxiv.org/abs/2612.41165v1"
-    },
-    {
-      "authors": [
-        "Gaofei Wu",
-        "Zilong Wang",
-        "Zhengbang Zha"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T15:30:18Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41127v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41127v1",
-      "source": "arxiv",
-      "title": "On the Maximum Size of Perfect Sequence Families with Optimal Crosscorrelation",
-      "url": "https://arxiv.org/abs/2612.41127v1"
-    },
-    {
-      "authors": [
-        "Haojie Chen",
-        "Chuangqiang Hu",
-        "Guorui Ma"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T15:24:52Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41117v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41117v1",
-      "source": "arxiv",
-      "title": "Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules",
-      "url": "https://arxiv.org/abs/2612.41117v1"
-    },
-    {
-      "authors": [
-        "Xiang Fan"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T15:19:44Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41108v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41108v1",
-      "source": "arxiv",
-      "title": "A complete classification of quadratic exceptional APN polynomials",
-      "url": "https://arxiv.org/abs/2612.41108v1"
-    },
-    {
-      "authors": [
-        "Yu Cheng"
-      ],
-      "category": "cs.GT",
-      "date": "2026-12-24T15:18:41Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41106v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41106v1",
-      "source": "arxiv",
-      "title": "Settling the Complexity of Computing Approximate Nash Equilibria in Anonymous Games",
-      "url": "https://arxiv.org/abs/2612.41106v1"
-    },
-    {
-      "authors": [
-        "J. L. Chau",
-        "M. Clahsen",
-        "J. M. Urco",
-        "T. Renkwitz",
-        "D. Huyghebaert"
-      ],
-      "category": "physics.space-ph",
-      "date": "2026-12-24T14:44:47Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41069v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41069v1",
-      "source": "arxiv",
-      "title": "Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network",
-      "url": "https://arxiv.org/abs/2612.41069v1"
-    },
-    {
-      "authors": [
-        "Peifeng Lin"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T13:54:57Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.41005v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41005v1",
-      "source": "arxiv",
-      "title": "A Lower Bound on the Length of Binary Triorthogonal Codes via Classical Redundancy",
-      "url": "https://arxiv.org/abs/2612.41005v1"
-    },
-    {
-      "authors": [
-        "Jiayang Zou",
-        "Tiancheng Shan",
-        "Luyao Fan",
-        "Jiayang Gao",
-        "Jia Wang"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T13:33:38Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.40972v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40972v1",
-      "source": "arxiv",
-      "title": "The First Phase Transition in Rate-Distortion Theory with Bregman Losses: Support Bifurcation Near Zero Rate",
-      "url": "https://arxiv.org/abs/2612.40972v1"
-    },
-    {
-      "authors": [
-        "Valery",
-        "Grishin",
-        "Aryeh Lev Zabokritskiy"
-      ],
-      "category": "cs.CC",
-      "date": "2026-12-24T13:04:46Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.40947v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40947v1",
-      "source": "arxiv",
-      "title": "From One-Bit Selection to Total Search with Few Solutions",
-      "url": "https://arxiv.org/abs/2612.40947v1"
-    },
-    {
-      "authors": [
-        "Maryam Darabi",
-        "Sergi Liesegang",
-        "Emanuele Grossi",
-        "Stefano Buzzi"
-      ],
-      "category": "cs.IT",
-      "date": "2026-12-24T12:55:20Z",
-      "first_seen_date": "2026-12-26",
-      "id": "http://arxiv.org/abs/2612.40930v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.40930v1",
-      "source": "arxiv",
-      "title": "Joint Detection and 3D Position--Velocity Estimation in Cluttered OFDM-Based Cell-Free Massive MIMO ISAC",
-      "url": "https://arxiv.org/abs/2612.40930v1"
-    },
-    {
-      "authors": [
-        "Uludag, Mehmed Kerem",
-        "Karakus, Murat",
-        "Guler, Evrim",
-        "Ayaz, Furkan",
-        "Nahrstedt, Klara",
-        "Uludag, Suleyman"
-      ],
-      "category": "Software",
-      "date": "2026-12-25",
-      "first_seen_date": "2026-12-26",
-      "id": "25530571",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "Code and Data for \"Search Before Learning: What Limits Candidate-Path QoS Routing\"",
-      "url": "https://zenodo.org/records/25530571"
-    },
-    {
-      "authors": [
-        "Guo, Yi",
-        "Wen, Yilin",
-        "Parajeles Herrera, Maria",
-        "Raycheva, Elena",
-        "Garrison, Jared",
-        "Bellizio, Federica",
-        "Cai, Hanmin",
-        "Heer, Philipp",
-        "Hu, Zechun",
-        "Hug, Gabriela"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-25",
-      "first_seen_date": "2026-12-26",
-      "id": "25632805",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "Impacts and benefits of electrified space heating on renewable-based power systems",
-      "url": "https://zenodo.org/records/25632805"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25645338",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Quantum Transport Through Resonant Pairs in Critical Random Hopping Strips",
-      "url": "https://zenodo.org/records/25645338"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25645165",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Two Symmetry Crossovers, Prime-Tick Field Reversals, and Universal Second-Order Laws in the Wave Trace of Signed Metric Lifts",
-      "url": "https://zenodo.org/records/25645165"
-    },
-    {
-      "authors": [
-        "Smith, Maria"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25645064",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "The Smithian Aether Hypothesis (v1.6): Zero-Point Field Substrate, Fixed-Block Reception, Zero-Axiom Lean 4 Companion, Global Chronology Study, and Lockwood Corpus Audit",
-      "url": "https://zenodo.org/records/25645064"
-    },
-    {
-      "authors": [
-        "HUANG, Wanhong"
-      ],
-      "category": "Working paper",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25645049",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Towards Programmable Generativity Through Stratified Invariant Engineering in Open Physical Systems",
-      "url": "https://zenodo.org/records/25645049"
-    },
-    {
-      "authors": [
-        "Tang, Qiang",
-        "Yang, Shuai"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25644990",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Budget-aware quality-diversity search for reasoning cascades: From specialist selection to deployment",
-      "url": "https://zenodo.org/records/25644990"
-    },
-    {
-      "authors": [
-        "De Leo, Roberto"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25643892",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Stability zones of triply periodic polyhedral surfaces: data",
-      "url": "https://zenodo.org/records/25643892"
-    },
-    {
-      "authors": [
-        "Krishnan, S. Rama Gokula",
-        "Joseph Das, Nirmal",
-        "Potter, Alan"
-      ],
-      "category": "Journal article",
-      "date": "2025-12-20",
-      "first_seen_date": "2026-12-26",
-      "id": "25644799",
-      "license": "cc-by-nc-4.0",
-      "source": "zenodo",
-      "title": "Meaning, purpose, and religiosity in the lives of recovering alcoholics in India and its implications for social work practice",
-      "url": "https://zenodo.org/records/25644799"
     }
   ],
-  "total_before_cap": 707
+  "total_before_cap": 728
 }
