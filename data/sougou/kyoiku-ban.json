@@ -4,15 +4,87 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-28T11:23:35+09:00",
+ "exported_at": "2026-12-29T11:23:43+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-28",
-  "note": "記録 30 件（arXiv 18・Zenodo 12）、取得日 2026-12-28。件数は前回と同じで、4 件が入れ替わった。"
+  "last_updated": "2026-12-29",
+  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-29。件数は前回と同じで、4 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2610.40698",
+    "title": "A Diophantine generalization of Fourier's irrationality trick",
+    "authors": "Archan Chattopadhyay, Chandan Chattopadhyay",
+    "date": "2026-10-30",
+    "cat": "math.HO; math.NT",
+    "note": "",
+    "para": {
+     "ja": "ある数が分数で表せないことを示すフーリエの有名な工夫を、整数の方程式の形に広げたもの。",
+     "en": "Extends Fourier's well-known trick for showing a number is irrational into a statement about integer equations."
+    },
+    "ex": null,
+    "use": {
+     "ja": "高校・大学初年で、e が分数でないことの証明を一行ずつ班で追い、どの不等式が決め手になっているかを話し合う。",
+     "en": "In upper secondary or first-year university, have groups trace the proof that e is irrational line by line and discuss which inequality does the decisive work."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.32273",
+    "title": "On the Algebraic Structure of Lewis Carroll's Logic -- Behind the Looking Glass: A Mathematical Perspective",
+    "authors": "Sebastian Franz, Rainer Picard",
+    "date": "2026-10-26",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "『不思議の国のアリス』の作者ルイス・キャロルが考えた論理の仕組みを、代数の目で見直したもの。",
+     "en": "A look, through algebra, at the system of logic devised by Lewis Carroll, author of Alice in Wonderland."
+    },
+    "ex": null,
+    "use": {
+     "ja": "キャロル風のおかしな三段論法を生徒に作らせ、ベン図で正しいかどうかを確かめ合う。",
+     "en": "Have students write Carroll-style whimsical syllogisms and check each other's validity with Venn diagrams."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "20564052",
+    "title": "Digital education and AI Innovation Roadmap",
+    "authors": "Timlon, Joachim; Bhatti, Ahmad; Pokorska-Zare, Joanna et al.",
+    "date": "2026-06-06",
+    "cat": "Other",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "デジタル教育と AI を取り入れていくための道筋（ロードマップ）をまとめたもの。",
+     "en": "A roadmap for bringing digital education and AI into teaching."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、自分の学校で AI を使い始めるまでの段階を三つに分けて書き、最初の一歩を一つ決める。",
+     "en": "In teacher training, write three stages for starting to use AI at your school and agree on one concrete first step."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18258673",
+    "title": "Education's Digest, Edition 2",
+    "authors": "IEEE Portuguese Education Society Chapter",
+    "date": "2025-09-01",
+    "cat": "Journal",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "工学系の教育について、学会の支部がまとめた会報の第2号。",
+     "en": "The second issue of a society chapter's digest on education, with an engineering focus."
+    },
+    "ex": null,
+    "use": {
+     "ja": "工学系の授業で、収録記事の題名から自分の授業に生かせそうな工夫を一つ選び、翌週に試した結果を報告し合う。",
+     "en": "In engineering courses, pick one idea from the issue's article titles to try in class, then report back the following week."
+    }
+   },
    {
     "src": "zenodo",
     "id": "25638661",
@@ -443,78 +515,6 @@
     "use": {
      "ja": "九九の単元で、マス目の盤に答えを並べさせ、同じ答えが現れる場所の規則を生徒に見つけさせる。",
      "en": "In a times-table unit, have pupils fill a grid board with products and find patterns in where equal answers appear."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.40682",
-    "title": "A Geometric View of Some Apportionment Paradoxes, Revisited",
-    "authors": "David McCune",
-    "date": "2026-10-27",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "議席の配分で起こる直感に反する現象（配分のパラドックス）を、図形として見直して説明する解説。",
-     "en": "An expository look, through geometry, at counterintuitive effects that arise when seats are apportioned."
-    },
-    "ex": null,
-    "use": {
-     "ja": "クラスの人数に応じて係の人数を割り振る計算を複数の方式で行わせ、総数を変えると結果が逆転する場合を探させる。",
-     "en": "Have students allocate class roles by group size with several rounding methods and look for cases where changing the total flips the outcome."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2601.12908",
-    "title": "Gender and assessment in mathematics: a comparative study of managing assessment episodes",
-    "authors": "Chloé Brismontier",
-    "date": "2026-01-19",
-    "cat": "math.HO",
-    "note": "in French language",
-    "para": {
-     "ja": "学校に入ってすぐの時期から見られる算数の男女差を、評価の場面の進め方を比べることで考えた研究（フランス語）。",
-     "en": "A study, in French, comparing how assessment moments are run, to look at gender gaps in early school mathematics."
-    },
-    "ex": null,
-    "use": {
-     "ja": "教員研修で、小テストの出し方・声のかけ方を録画や記録で振り返り、子どもによって対応が変わっていないかを確かめる。",
-     "en": "In teacher training, review recordings or notes of how quizzes are given and feedback is spoken, checking whether treatment differs between children."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2504.04313",
-    "title": "The Math Teaching Atlas: Trails, Anchors, and Compass in Action",
-    "authors": "Ivan Z. Feng",
-    "date": "2025-04-06",
-    "cat": "math.HO",
-    "note": "31 pages, 6 figures; v3 revised 2026-04-01",
-    "para": {
-     "ja": "数学の説明を、根拠つきの一歩・一歩のつながり・同じ結論への複数の道筋として地図のように組み立てる枠組みの提案。",
-     "en": "A proposed framework that lays out mathematical explanations like a map: justified single steps, chains of steps, and several routes to one result."
-    },
-    "ex": null,
-    "use": {
-     "ja": "一つの定理について、班ごとに別の証明の道筋を一歩ずつ根拠つきで書かせ、道筋どうしを並べて比べる。",
-     "en": "For one theorem, have each group write a different proof route step by step with reasons, then set the routes side by side."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.34546",
-    "title": "Experimental Mathematics: Discovering The Half-Derivative from First Principles",
-    "authors": "Hung Viet Chu, Steven J. Miller, Joshua M. Siktar",
-    "date": "2026-10-25",
-    "cat": "math.HO",
-    "note": "21 pages, 0 figures",
-    "para": {
-     "ja": "「半分だけ微分する」とはどういうことかを、基本の考えから実験的に探っていく話",
-     "en": "Exploring, step by step from basic ideas, what it could mean to take half of a derivative"
-    },
-    "ex": null,
-    "use": {
-     "ja": "微分を2回に分けられるかを生徒に予想させ、規則を自分で組み立てさせる探究の授業",
-     "en": "An inquiry lesson where students guess whether differentiation can be split in two and build the rule themselves"
     }
    },
    {
