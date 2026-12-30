@@ -1,0 +1,184 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 11,
+    "newly_added_this_run": 11,
+    "raw_fetched": 30,
+    "seen_previously": 19
+  },
+  "fetched_at": "2026-12-30T11:53:49+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Ivan Di Liberti"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-28T18:11:31Z",
+      "id": "http://arxiv.org/abs/2612.45288v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45288v1",
+      "source": "arxiv",
+      "title": "Mathematics in the age of artificial arvicolae",
+      "url": "https://arxiv.org/abs/2612.45288v1"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "id": "25775783",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Monohedral Tiling of the Solid Ball in Which Half the Tiles Miss the Centre",
+      "url": "https://zenodo.org/records/25775783"
+    },
+    {
+      "authors": [
+        "Alcala, Jovito",
+        "Amida, Jonalyn",
+        "Balingata, April Joy",
+        "Magalona, Jason"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-30",
+      "id": "25776025",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' EXTENT OF INTEGRATION AND STUDENTS' LEVEL OF UNDERSTANDING ON DISASTER RISK REDUCTION AND MANAGEMENT (DRRM) CONCEPTS IN INTERMEDIATE SCIENCES",
+      "url": "https://zenodo.org/records/25776025"
+    },
+    {
+      "authors": [
+        "Vu Thi Quynh",
+        "Pham Ngoc Son",
+        "Do Hoang Duong",
+        "Bui Thi Hong Minh",
+        "Ha Thi Ngoc",
+        "Ho Thi Thanh"
+      ],
+      "category": "Journal article",
+      "date": "2027-02-01",
+      "id": "25775450",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The impact of university culture on brand development perception in the context of autonomy: an empirical study of local universities in Vietnam",
+      "url": "https://zenodo.org/records/25775450"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "id": "25774685",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The effectively long-range regime of critical long-range percolation: equivalent conditions and one-arm asymptotics",
+      "url": "https://zenodo.org/records/25774685"
+    },
+    {
+      "authors": [
+        "Fulgarinas, Jasmine"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-29",
+      "id": "25734896",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ANTI-BULLYING AMONG ELEMENTARY PUBLIC LEARNERS: DESCERNMENT AND INTERVENTION PLAN",
+      "url": "https://zenodo.org/records/25734896"
+    },
+    {
+      "authors": [
+        "Pulavarthy, Lalitha Pranathi",
+        "Naliyatthaliyazchayil, Parvati",
+        "Sammeta, Chaitra Sree",
+        "Gadeela, Viraj",
+        "Khosravi, Bardia",
+        "Gichoya, Judy Wawira",
+        "Purkayastha, Saptarshi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-30",
+      "id": "25774753",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Evaluation outputs for \"Workflow First, Agents Second: Technical Evaluation of an Open-Source Multi-Agent Architecture for the Radiology Study Lifecycle\"",
+      "url": "https://zenodo.org/records/25774753"
+    },
+    {
+      "authors": [
+        "Cary, Alexandra"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-30",
+      "id": "25774774",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Formation of the Teacher: Artificial Intelligence and the Questions Colleagues No Longer Ask",
+      "url": "https://zenodo.org/records/25774774"
+    },
+    {
+      "authors": [
+        "owsiak, tom"
+      ],
+      "category": "Other",
+      "date": "2026-12-30",
+      "id": "25774783",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "What Is a Residue? What Is Left Over When You Go Around a Loop, and Why",
+      "url": "https://zenodo.org/records/25774783"
+    },
+    {
+      "authors": [
+        "Doucette, Doug"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "id": "25774870",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Spectral Imperative: Why DSGE Models Must Incorporate the Structural Stability of the Climate System",
+      "url": "https://zenodo.org/records/25774870"
+    },
+    {
+      "authors": [
+        "Warakorn Seeyo",
+        "Sayam Chuangprakhon",
+        "Khomkrich Karin",
+        "Piyapun Santaveesuk"
+      ],
+      "category": "Journal article",
+      "date": "2027-02-01",
+      "id": "25774549",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Learning Isan folk music: a development of ear training model in higher education",
+      "url": "https://zenodo.org/records/25774549"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

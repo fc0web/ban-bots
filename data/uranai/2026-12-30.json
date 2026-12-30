@@ -9,15 +9,15 @@
       },
       "rss": {
         "after_filter": 0,
-        "raw": 20
+        "raw": 0
       }
     },
-    "new_today": 0,
-    "newly_added_this_run": 0,
-    "raw_fetched": 28,
-    "seen_previously": 8
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 8,
+    "seen_previously": 7
   },
-  "fetched_at": "2026-11-30T12:38:12+09:00",
+  "fetched_at": "2026-12-30T11:54:02+09:00",
   "params": {
     "pubmed": {
       "queries": [
@@ -52,6 +52,23 @@
     },
     "sparse": true
   },
-  "records": [],
+  "records": [
+    {
+      "authors": [
+        "Verma KK",
+        "Escamilla K",
+        "Desai SR"
+      ],
+      "category": "Clinics in dermatology",
+      "date": "2026 Dec 28",
+      "id": "pubmed:43251017",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Stigma of Vitiligo and Other Pigmentary Disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251017/"
+    }
+  ],
   "source": "pubmed+rss"
 }

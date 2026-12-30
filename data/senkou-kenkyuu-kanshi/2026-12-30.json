@@ -1,0 +1,490 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 50,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 31,
+    "newly_added_this_run": 31,
+    "raw_fetched": 50,
+    "seen_previously": 19
+  },
+  "fetched_at": "2026-12-30T11:53:59+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Miao Liu"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-29T04:53:17Z",
+      "id": "http://arxiv.org/abs/2612.45940v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45940v1",
+      "source": "arxiv",
+      "title": "The minimum density of binary covering codes",
+      "url": "https://arxiv.org/abs/2612.45940v1"
+    },
+    {
+      "authors": [
+        "Long Tan Le",
+        "Phuong Tran",
+        "Tran Ngoc Thinh",
+        "Nguyen H. Tran"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-29T04:36:09Z",
+      "id": "http://arxiv.org/abs/2612.45920v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45920v1",
+      "source": "arxiv",
+      "title": "Inference-Centric Semantic Communication for Foundation-Model-Assisted Wireless Inference",
+      "url": "https://arxiv.org/abs/2612.45920v1"
+    },
+    {
+      "authors": [
+        "Mingjie Shao",
+        "Wing-Kin Ma",
+        "Ya-Feng Liu",
+        "Meng Xu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-29T04:16:51Z",
+      "id": "http://arxiv.org/abs/2612.45902v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45902v1",
+      "source": "arxiv",
+      "title": "First-Order Methods for Multiuser MISO Sum-Rate Maximization: Part II---Ergodic Rate Maximization, Extrapolation and Utility Maximization",
+      "url": "https://arxiv.org/abs/2612.45902v1"
+    },
+    {
+      "authors": [
+        "Mingjie Shao",
+        "Wing-Kin Ma",
+        "Ya-Feng Liu",
+        "Meng Xu"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-29T04:04:51Z",
+      "id": "http://arxiv.org/abs/2612.45883v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45883v1",
+      "source": "arxiv",
+      "title": "First-Order Methods for Multiuser MISO Sum-Rate Maximization: Part I---Unified Convergence Analysis for WMMSE and Gradient-Based Methods",
+      "url": "https://arxiv.org/abs/2612.45883v1"
+    },
+    {
+      "authors": [
+        "Dongheng Qian",
+        "Tianyi Li"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-29T02:51:37Z",
+      "id": "http://arxiv.org/abs/2612.45820v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45820v1",
+      "source": "arxiv",
+      "title": "Distcert: certified bounds on the distance of quantum CSS codes",
+      "url": "https://arxiv.org/abs/2612.45820v1"
+    },
+    {
+      "authors": [
+        "Runxin Zhang",
+        "Yulin Shao"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-29T02:45:21Z",
+      "id": "http://arxiv.org/abs/2612.45809v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45809v1",
+      "source": "arxiv",
+      "title": "Capacity Limits of Embodied Communication via Coherent Sensing",
+      "url": "https://arxiv.org/abs/2612.45809v1"
+    },
+    {
+      "authors": [
+        "Anuj Sharma",
+        "Kunal Parewa",
+        "Suresh Kumar"
+      ],
+      "category": "cs.CR",
+      "date": "2026-12-28T23:58:57Z",
+      "id": "http://arxiv.org/abs/2612.45690v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45690v1",
+      "source": "arxiv",
+      "title": "Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation",
+      "url": "https://arxiv.org/abs/2612.45690v1"
+    },
+    {
+      "authors": [
+        "Harvey Dam"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-28T23:52:25Z",
+      "id": "http://arxiv.org/abs/2612.45680v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45680v1",
+      "source": "arxiv",
+      "title": "How many circuits does randomized quantum synthesis need?",
+      "url": "https://arxiv.org/abs/2612.45680v1"
+    },
+    {
+      "authors": [
+        "Shashwat Silas"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-28T23:32:10Z",
+      "id": "http://arxiv.org/abs/2612.45669v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45669v1",
+      "source": "arxiv",
+      "title": "List decoding binary LDPC codes up to capacity in subexponential time",
+      "url": "https://arxiv.org/abs/2612.45669v1"
+    },
+    {
+      "authors": [
+        "Elad Hecker"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-28T21:57:35Z",
+      "id": "http://arxiv.org/abs/2612.45598v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45598v1",
+      "source": "arxiv",
+      "title": "QMA-Completeness of Unweighted Two-Local Hamiltonians with a Fixed Interaction",
+      "url": "https://arxiv.org/abs/2612.45598v1"
+    },
+    {
+      "authors": [
+        "Tohar Yair Simchi",
+        "Yuval Kochman",
+        "Oron Sabag"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-28T20:32:25Z",
+      "id": "http://arxiv.org/abs/2612.45534v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45534v1",
+      "source": "arxiv",
+      "title": "Yes, Follow the Leader! On Optimal Gaussian Scanning",
+      "url": "https://arxiv.org/abs/2612.45534v1"
+    },
+    {
+      "authors": [
+        "Mustafa Kesal"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-28T20:13:33Z",
+      "id": "http://arxiv.org/abs/2612.45513v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45513v1",
+      "source": "arxiv",
+      "title": "A Modulo-$Δ$ Entropy Power Inequality with Shannon's EPI as Its Large-Period Limit",
+      "url": "https://arxiv.org/abs/2612.45513v1"
+    },
+    {
+      "authors": [
+        "Martin Sandfuchs",
+        "Renato Renner"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-28T19:47:33Z",
+      "id": "http://arxiv.org/abs/2612.45487v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45487v1",
+      "source": "arxiv",
+      "title": "Device-independent quantum key distribution secure against memory effects",
+      "url": "https://arxiv.org/abs/2612.45487v1"
+    },
+    {
+      "authors": [
+        "Nikita Yudin",
+        "Alexander Gasnikov"
+      ],
+      "category": "math.OC",
+      "date": "2026-12-28T18:52:22Z",
+      "id": "http://arxiv.org/abs/2612.45365v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45365v1",
+      "source": "arxiv",
+      "title": "Accelerated Gauss-Newton Methods: Uniform Optimality with Inexact, Sketched and Stochastic Linearizations",
+      "url": "https://arxiv.org/abs/2612.45365v1"
+    },
+    {
+      "authors": [
+        "Anuj Kumar Bhagat",
+        "Ankit Yadav"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-28T18:51:16Z",
+      "id": "http://arxiv.org/abs/2612.45363v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45363v1",
+      "source": "arxiv",
+      "title": "Constructions of Additive Non-RS MDS Codes via Column Twisting",
+      "url": "https://arxiv.org/abs/2612.45363v1"
+    },
+    {
+      "authors": [
+        "Yassine Hamoudi",
+        "Frédéric Magniez",
+        "Thomas Vidick",
+        "Pei Wu"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-28T18:38:36Z",
+      "id": "http://arxiv.org/abs/2612.45339v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45339v1",
+      "source": "arxiv",
+      "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
+      "url": "https://arxiv.org/abs/2612.45339v1"
+    },
+    {
+      "authors": [
+        "Bowen Li",
+        "Istvan Miklos"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-28T18:26:56Z",
+      "id": "http://arxiv.org/abs/2612.45314v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45314v1",
+      "source": "arxiv",
+      "title": "An irreducible Markov chain on most parsimonious reversal sorting scenarios with large Metropolis--Hastings ratio",
+      "url": "https://arxiv.org/abs/2612.45314v1"
+    },
+    {
+      "authors": [
+        "I-Hsun Chen",
+        "Kavita Ramanan",
+        "Sarath Yasodharan"
+      ],
+      "category": "math.PR",
+      "date": "2026-12-28T18:26:36Z",
+      "id": "http://arxiv.org/abs/2612.45313v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45313v1",
+      "source": "arxiv",
+      "title": "Large deviation principles for neighborhood empirical measures of stochastic block models with Polish marks",
+      "url": "https://arxiv.org/abs/2612.45313v1"
+    },
+    {
+      "authors": [
+        "Reuven Hodges",
+        "Hanzhang Yin"
+      ],
+      "category": "math.CO",
+      "date": "2026-12-28T18:25:05Z",
+      "id": "http://arxiv.org/abs/2612.45309v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45309v1",
+      "source": "arxiv",
+      "title": "The Weight of Three Flags",
+      "url": "https://arxiv.org/abs/2612.45309v1"
+    },
+    {
+      "authors": [
+        "Natello Descormier",
+        "Lucas Berterottière",
+        "Pierre Fouilhoux",
+        "Massil Hihat",
+        "Safia Kedad-Sidhoum"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-28T18:00:06Z",
+      "id": "http://arxiv.org/abs/2612.45267v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45267v1",
+      "source": "arxiv",
+      "title": "Strong NP-hardness of serial-batch scheduling with batch availability and family setup times to minimize total completion time",
+      "url": "https://arxiv.org/abs/2612.45267v1"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-26",
+      "id": "25776122",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "[RETIRED] Perivascular fibroblast PUDP decline implicates pseudouridine 5′-monophosphate clearance in Alzheimer's vascular barrier vulnerability [Hypothesis #024 · PUDP]",
+      "url": "https://zenodo.org/records/25776122"
+    },
+    {
+      "authors": [
+        "Liou, Je-Liang",
+        "Huang, Shu-Chun Mandy",
+        "Yeh, Chun-Hsien"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-30",
+      "id": "25621013",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Taiwan EEIO-V v3.0: Taiwan Environmentally Extended Input–Output Model with Environmental Valuation (reference year 2021)",
+      "url": "https://zenodo.org/records/25621013"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "id": "25775783",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Monohedral Tiling of the Solid Ball in Which Half the Tiles Miss the Centre",
+      "url": "https://zenodo.org/records/25775783"
+    },
+    {
+      "authors": [
+        "Alcala, Jovito",
+        "Amida, Jonalyn",
+        "Balingata, April Joy",
+        "Magalona, Jason"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-30",
+      "id": "25776025",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' EXTENT OF INTEGRATION AND STUDENTS' LEVEL OF UNDERSTANDING ON DISASTER RISK REDUCTION AND MANAGEMENT (DRRM) CONCEPTS IN INTERMEDIATE SCIENCES",
+      "url": "https://zenodo.org/records/25776025"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-26",
+      "id": "25776059",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "[RETIRED] Vascular EEF1AKMT2 loss and eEF1A1 Lys318 methylation as a testable catalytic axis in Alzheimer's blood-brain barrier dysfunction [Hypothesis #021 · EEF1AKMT2]",
+      "url": "https://zenodo.org/records/25776059"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-26",
+      "id": "25775875",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Opposing CCDC9B and IVNS1ABP trajectories frame the hypothesis that CCDC9B loss creates an IVNS1ABP protein deficit impairing Alzheimer's oligodendrocyte axon wrapping [Hypothesis #019 · IVNS1ABP]",
+      "url": "https://zenodo.org/records/25775875"
+    },
+    {
+      "authors": [
+        "Kalendar, Ruslan"
+      ],
+      "category": "Software",
+      "date": "2026-12-30",
+      "id": "25775856",
+      "license": "gpl-3.0-or-later",
+      "source": "zenodo",
+      "title": "TotalRepeats: self-calibrated, alignment-free discovery and pangenome comparison of repeat families",
+      "url": "https://zenodo.org/records/25775856"
+    },
+    {
+      "authors": [
+        "Tessera, Nahusenay M.",
+        "Quezon, Emer"
+      ],
+      "category": "Journal article",
+      "date": "2025-04-27",
+      "id": "25775617",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Evaluation of conventional behavior of bitumen containing PET plastic and HMA pavement response utilizing 3D-Move analysis software",
+      "url": "https://zenodo.org/records/25775617"
+    },
+    {
+      "authors": [
+        "Barbieri, Ettore"
+      ],
+      "category": "Software",
+      "date": "2026-12-30",
+      "id": "25775761",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "folded-sheet-fracture: code and data for \"Cracks running into the ridge of a folded sheet\"",
+      "url": "https://zenodo.org/records/25775761"
+    },
+    {
+      "authors": [
+        "Yin, Teo Sje",
+        "Raof, Rafikha Aliana A.",
+        "Mahrom, Norfadila",
+        "Khai, Ng Boon",
+        "Ehkan, Phaklen"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-01",
+      "id": "25775616",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Parameterized RTL architecture with FPGA-based multi-layer perceptron for handwritten digit and image classification: a comparative study across MNIST, USPS, and fashion-MNIST datasets",
+      "url": "https://zenodo.org/records/25775616"
+    },
+    {
+      "authors": [
+        "Karthikeya Kethamakka",
+        "Mourya Kanth Meruga"
+      ],
+      "category": "AI-based Problem Solving and Planning",
+      "date": "2026-12-28",
+      "id": "https://openalex.org/W7254890964",
+      "license": "cc-by",
+      "phrase": "minimum description length",
+      "source": "openalex",
+      "title": "Bounded Meta-Learning via Joint Minimum Description Length Compression and Rational Metareasoning",
+      "url": "https://doi.org/10.5281/zenodo.25722834"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

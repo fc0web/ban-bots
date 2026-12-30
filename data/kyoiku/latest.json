@@ -2,8 +2,169 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-29T13:19:44+09:00",
+  "generated_at": "2026-12-30T11:53:49+09:00",
   "records": [
+    {
+      "authors": [
+        "Ivan Di Liberti"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-28T18:11:31Z",
+      "first_seen_date": "2026-12-30",
+      "id": "http://arxiv.org/abs/2612.45288v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45288v1",
+      "source": "arxiv",
+      "title": "Mathematics in the age of artificial arvicolae",
+      "url": "https://arxiv.org/abs/2612.45288v1"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25775783",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Monohedral Tiling of the Solid Ball in Which Half the Tiles Miss the Centre",
+      "url": "https://zenodo.org/records/25775783"
+    },
+    {
+      "authors": [
+        "Alcala, Jovito",
+        "Amida, Jonalyn",
+        "Balingata, April Joy",
+        "Magalona, Jason"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25776025",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "TEACHERS' EXTENT OF INTEGRATION AND STUDENTS' LEVEL OF UNDERSTANDING ON DISASTER RISK REDUCTION AND MANAGEMENT (DRRM) CONCEPTS IN INTERMEDIATE SCIENCES",
+      "url": "https://zenodo.org/records/25776025"
+    },
+    {
+      "authors": [
+        "Vu Thi Quynh",
+        "Pham Ngoc Son",
+        "Do Hoang Duong",
+        "Bui Thi Hong Minh",
+        "Ha Thi Ngoc",
+        "Ho Thi Thanh"
+      ],
+      "category": "Journal article",
+      "date": "2027-02-01",
+      "first_seen_date": "2026-12-30",
+      "id": "25775450",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The impact of university culture on brand development perception in the context of autonomy: an empirical study of local universities in Vietnam",
+      "url": "https://zenodo.org/records/25775450"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25774685",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The effectively long-range regime of critical long-range percolation: equivalent conditions and one-arm asymptotics",
+      "url": "https://zenodo.org/records/25774685"
+    },
+    {
+      "authors": [
+        "Fulgarinas, Jasmine"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-29",
+      "first_seen_date": "2026-12-30",
+      "id": "25734896",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "ANTI-BULLYING AMONG ELEMENTARY PUBLIC LEARNERS: DESCERNMENT AND INTERVENTION PLAN",
+      "url": "https://zenodo.org/records/25734896"
+    },
+    {
+      "authors": [
+        "Pulavarthy, Lalitha Pranathi",
+        "Naliyatthaliyazchayil, Parvati",
+        "Sammeta, Chaitra Sree",
+        "Gadeela, Viraj",
+        "Khosravi, Bardia",
+        "Gichoya, Judy Wawira",
+        "Purkayastha, Saptarshi"
+      ],
+      "category": "Dataset",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25774753",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Evaluation outputs for \"Workflow First, Agents Second: Technical Evaluation of an Open-Source Multi-Agent Architecture for the Radiology Study Lifecycle\"",
+      "url": "https://zenodo.org/records/25774753"
+    },
+    {
+      "authors": [
+        "Cary, Alexandra"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25774774",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Formation of the Teacher: Artificial Intelligence and the Questions Colleagues No Longer Ask",
+      "url": "https://zenodo.org/records/25774774"
+    },
+    {
+      "authors": [
+        "owsiak, tom"
+      ],
+      "category": "Other",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25774783",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "What Is a Residue? What Is Left Over When You Go Around a Loop, and Why",
+      "url": "https://zenodo.org/records/25774783"
+    },
+    {
+      "authors": [
+        "Doucette, Doug"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "id": "25774870",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Spectral Imperative: Why DSGE Models Must Incorporate the Structural Stability of the Climate System",
+      "url": "https://zenodo.org/records/25774870"
+    },
+    {
+      "authors": [
+        "Warakorn Seeyo",
+        "Sayam Chuangprakhon",
+        "Khomkrich Karin",
+        "Piyapun Santaveesuk"
+      ],
+      "category": "Journal article",
+      "date": "2027-02-01",
+      "first_seen_date": "2026-12-30",
+      "id": "25774549",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Learning Isan folk music: a development of ear training model in higher education",
+      "url": "https://zenodo.org/records/25774549"
+    },
     {
       "authors": [
         "Chanatip Sujsuntinukul"
@@ -653,154 +814,7 @@
       "source": "zenodo",
       "title": "Decomposing two-stage preference compression in participatory public-space renovation: subgroup specification, loss reweighting, and collective choice",
       "url": "https://zenodo.org/records/25645119"
-    },
-    {
-      "authors": [
-        "Kim, Changman"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25644476",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Data, Code and Extended Notes for \"When Does Oxygen Uptake Flexibility Affect Blower Retrofit Economics? A Scenario Analysis for SO-1\"",
-      "url": "https://zenodo.org/records/25644476"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25644410",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Tours in the mean-field random metric and the nearest-unvisited-vertex walk",
-      "url": "https://zenodo.org/records/25644410"
-    },
-    {
-      "authors": [
-        "Dai, Qingyuan"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25643911",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Spillover biases contamination audits and decontaminated comparisons of foundation models: code, SpillCheck, item scores and frozen records",
-      "url": "https://zenodo.org/records/25643911"
-    },
-    {
-      "authors": [
-        "Rojas de Delvalle, Gabina Concepción"
-      ],
-      "category": "Journal article",
-      "date": "2026-06-30",
-      "first_seen_date": "2026-12-26",
-      "id": "21044808",
-      "license": "cc-by-nc-sa-4.0",
-      "source": "zenodo",
-      "title": "Formación y condiciones de docentes asuncenos para los primeros auxilios",
-      "url": "https://zenodo.org/records/21044808"
-    },
-    {
-      "authors": [
-        "Kim, Seongdae"
-      ],
-      "category": "Software",
-      "date": "2026-12-26",
-      "first_seen_date": "2026-12-26",
-      "id": "25643702",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "Code for: Education, welfare dependence and persistent high-suicide areas across South Korean districts, 2011 to 2024",
-      "url": "https://zenodo.org/records/25643702"
-    },
-    {
-      "authors": [
-        "Olivier Collin"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-23T15:01:32Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.39273v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.39273v1",
-      "source": "arxiv",
-      "title": "The Artisan, the Enthusiast and the Herald: Three attitudes towards AI in research mathematics",
-      "url": "https://arxiv.org/abs/2612.39273v1"
-    },
-    {
-      "authors": [
-        "Vesa Halava"
-      ],
-      "category": "cs.LO",
-      "date": "2026-12-23T08:24:37Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.38560v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.38560v1",
-      "source": "arxiv",
-      "title": "Undecidability Beyond the Turing Machine: Finite Means, Infinite Evolution, and Observation",
-      "url": "https://arxiv.org/abs/2612.38560v1"
-    },
-    {
-      "authors": [
-        "Anatoly Eydelzon"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-12T02:32:35Z",
-      "first_seen_date": "2026-12-25",
-      "id": "http://arxiv.org/abs/2612.19572v2",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.19572v2",
-      "source": "arxiv",
-      "title": "A Sharp Refinement and an Exact Symmetric Identity for an Inequality on the Sides of a Triangle",
-      "url": "https://arxiv.org/abs/2612.19572v2"
-    },
-    {
-      "authors": [
-        "Nuriddinov, Baxtiyor Shovkat ugli"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-25",
-      "first_seen_date": "2026-12-25",
-      "id": "25618919",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "ENHANCING PEDAGOGICAL OPPORTUNITIES FOR OPTIMISING THE LEARNING ACTIVITIES OF PRIMARY SCHOOL PUPILS",
-      "url": "https://zenodo.org/records/25618919"
-    },
-    {
-      "authors": [
-        "muslihah, nurul"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-24",
-      "first_seen_date": "2026-12-25",
-      "id": "25618886",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Initial Acceptance of Si-Cegah Hebat, a Mobile Nutrition Education App for Stunting Prevention, among Mothers of Young Children in Indonesia: A Formative Cross-Sectional Study",
-      "url": "https://zenodo.org/records/25618886"
-    },
-    {
-      "authors": [
-        "Buriyeva Muyassar Furqat qizi Jizzakh State Pedagogical University Faculty of Primary Education and Preschool Education Pedagogy Third-year student, Primary Education programme",
-        "Scientific supervisor: Kuttibekova Guljan Tulepbayevna"
-      ],
-      "category": "Publication",
-      "date": "2026-12-25",
-      "first_seen_date": "2026-12-25",
-      "id": "25618901",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "METHODOLOGY FOR DEVELOPING STUDENTS' CREATIVE ACTIVITY THROUGH WORKING WITH DIFFERENT MATERIALS IN TECHNOLOGY LESSONS",
-      "url": "https://zenodo.org/records/25618901"
     }
   ],
-  "total_before_cap": 369
+  "total_before_cap": 370
 }
