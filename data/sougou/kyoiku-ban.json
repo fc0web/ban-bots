@@ -4,15 +4,51 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-29T11:23:43+09:00",
+ "exported_at": "2026-12-30T11:23:40+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-29",
-  "note": "記録 30 件（arXiv 16・Zenodo 14）、取得日 2026-12-29。件数は前回と同じで、4 件が入れ替わった。"
+  "last_updated": "2026-12-30",
+  "note": "記録 30 件（arXiv 17・Zenodo 13）、取得日 2026-12-30。件数は前回と同じで、2 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "zenodo",
+    "id": "25713530",
+    "title": "THE METHODOLOGY OF TEACHING MATHEMATICS AS A SCIENCE",
+    "authors": "Malahat Abdullayeva",
+    "date": "2026-12-28",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の教え方（数学教育の方法論）を、一つの学問分野として捉えたもの。",
+     "en": "Treats the methodology of teaching mathematics as a scientific field in its own right."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、自分が受けた数学の授業と今の自分の授業を比べ、教え方の考え方がどう変わってきたかを年表にして話し合う。",
+     "en": "In teacher training, compare the maths lessons you received with the ones you now teach, and build a short timeline of how ideas about teaching have changed."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2610.34546",
+    "title": "Experimental Mathematics: Discovering The Half-Derivative from First Principles",
+    "authors": "Hung Viet Chu, Steven J. Miller, Joshua M. Siktar",
+    "date": "2026-10-25",
+    "cat": "math.HO",
+    "note": "21 pages, 0 figures",
+    "para": {
+     "ja": "「半分だけ微分する」という考えを、基本の原理から手探りで見つけていく実験数学の試み。",
+     "en": "An experimental-mathematics exploration that works its way, from basic principles, toward the idea of taking half a derivative."
+    },
+    "ex": null,
+    "use": {
+     "ja": "大学1年の微積分で、x² などを「2回やると普通の微分になる操作」は何かを班で予想させ、表や計算機で確かめさせる。",
+     "en": "In first-year calculus, have groups guess what operation, done twice, gives the ordinary derivative of x² and similar functions, then test their guesses with tables or a computer."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2610.40698",
@@ -479,42 +515,6 @@
     "use": {
      "ja": "同じ単元をシミュレーションありとなしの二つの組で学ばせ、理由を説明する問題で理解の違いを比べる。",
      "en": "Teach one unit to two groups, with and without a simulation, and compare understanding using explain-why questions."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "18069304",
-    "title": "The Effect of the GeoGebra-Assisted APOS Model on Students' Numeracy Skills Regarding the Pythagorean Theorem",
-    "authors": "Torang Siregar",
-    "date": "2025-12-27",
-    "cat": "Journal article",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "三平方の定理の学習で、GeoGebra を使った段階的な理解の枠組み（APOS）が生徒の数的な力にどう効くかを調べた記事。",
-     "en": "An article on how a GeoGebra-supported, stage-based (APOS) approach affects students' numeracy when learning the Pythagorean theorem."
-    },
-    "ex": null,
-    "use": {
-     "ja": "GeoGebra で直角三角形の辺を動かし、各辺の上の正方形の面積の関係を生徒自身に見つけさせてから式にまとめる。",
-     "en": "Let students drag the sides of a right triangle in GeoGebra, discover the relation between the squares' areas, then write it as a formula."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "18254678",
-    "title": "Enhancing Mathematics Learning Outcomes Through Multiplication Board Media Among Elementary School Students",
-    "authors": "Torang Siregar",
-    "date": "2026-01-15",
-    "cat": "Presentation",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "小学3年生の算数で、かけ算の盤（ボード）という教具を使って学習の成果を上げようとした授業実践の発表。",
-     "en": "A presentation on a classroom practice that used a multiplication board as a teaching aid to raise third-graders' math results."
-    },
-    "ex": null,
-    "use": {
-     "ja": "九九の単元で、マス目の盤に答えを並べさせ、同じ答えが現れる場所の規則を生徒に見つけさせる。",
-     "en": "In a times-table unit, have pupils fill a grid board with products and find patterns in where equal answers appear."
     }
    },
    {

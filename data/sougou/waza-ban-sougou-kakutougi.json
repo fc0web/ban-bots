@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
- "exported_at": "2026-12-29T11:23:43+09:00",
+ "exported_at": "2026-12-30T11:23:40+09:00",
  "summary": {
   "verdict": "記録あり",
-  "count": 245,
-  "last_updated": "2026-12-29",
-  "note": "技 245 件を収録。前回（238 件）から 7 件増えた。"
+  "count": 253,
+  "last_updated": "2026-12-30",
+  "note": "技 253 件を収録。前回（245 件）から 8 件増えた。"
  },
  "data": {
   "KINDS": [
@@ -2537,6 +2537,86 @@
     "p": null,
     "c": 0,
     "note": "組み付きの形の一つ"
+   },
+   {
+    "n": "縦突き",
+    "y": "たてづき tate zuki vertical punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "裏突き",
+    "y": "うらづき ura zuki upper punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "揚げ突き",
+    "y": "あげづき age zuki rising punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "山突き",
+    "y": "やまづき yama zuki mountain punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "手刀打ち",
+    "y": "しゅとううち shuto uchi knife hand",
+    "k": "打撃",
+    "o": "空手（手の打ち）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "貫手",
+    "y": "ぬきて nukite finger thrust",
+    "k": "打撃",
+    "o": "空手（手の打ち）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "横蹴り",
+    "y": "よこげり yoko geri side kick",
+    "k": "打撃",
+    "o": "空手（蹴り）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "後ろ蹴り",
+    "y": "うしろげり ushiro geri back kick",
+    "k": "打撃",
+    "o": "空手（蹴り）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
    }
   ],
   "MARKS": [
