@@ -4,15 +4,51 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-30T11:23:40+09:00",
+ "exported_at": "2026-12-31T11:23:34+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-30",
-  "note": "記録 30 件（arXiv 17・Zenodo 13）、取得日 2026-12-30。件数は前回と同じで、2 件が入れ替わった。"
+  "last_updated": "2026-12-31",
+  "note": "記録 30 件（arXiv 17・Zenodo 13）、取得日 2026-12-31。件数は前回と同じで、2 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2610.40682",
+    "title": "A Geometric View of Some Apportionment Paradoxes, Revisited",
+    "authors": "David McCune",
+    "date": "2026-10-27",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "議席の配分で起きる不思議な逆転（配分のパラドックス）を、図形として見直したもの。",
+     "en": "Revisits seat-apportionment paradoxes by looking at them through geometry."
+    },
+    "ex": null,
+    "use": {
+     "ja": "クラスの委員の数を班の人数で分ける例を作り、配分のやり方を変えると結果が逆転する場面を図に描いて確かめる。",
+     "en": "Have students split committee seats among groups by size, then draw how changing the method can flip the outcome."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "2400970",
+    "title": "Mathematics and Education",
+    "authors": "L. E. Mensenkamp",
+    "date": "1918-11-01",
+    "cat": "Journal article",
+    "note": "CC0 1.0",
+    "para": {
+     "ja": "数学と教育の関わりについて、約百年前に書かれた論考。",
+     "en": "An essay from about a century ago on how mathematics relates to education."
+    },
+    "ex": null,
+    "use": {
+     "ja": "百年前と今の数学教育の考え方を比べ、変わったこと・変わらないことを班で書き出して話し合う。",
+     "en": "Compare ideas about mathematics education from a century ago and today, listing in groups what changed and what did not."
+    }
+   },
    {
     "src": "zenodo",
     "id": "25713530",
@@ -479,42 +515,6 @@
     "use": {
      "ja": "教員研修で章を一つずつ分担して読み、自分の教科で翌週に試せる工夫を一つずつ発表し合う。",
      "en": "In teacher training, split the chapters among participants and have each present one idea they could try in their own subject the following week."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2511.11445",
-    "title": "AI as a component in the action research tradition of learning-by-doing",
-    "authors": "Ian Benson, Alexei Semenov",
-    "date": "2025-11-14",
-    "cat": "cs.CY; cs.PL; math.HO",
-    "note": "14 pages, 2 figures",
-    "para": {
-     "ja": "手を動かしながら学ぶ授業を改善していく実践研究の流れの中に、AI をどう位置づけるかを考えた論文。",
-     "en": "A paper on where AI fits within the action-research tradition of learning mathematics by doing."
-    },
-    "ex": null,
-    "use": {
-     "ja": "生徒に小さなプログラムで数のきまりを確かめさせ、AI に頼る場面と自分で手を動かす場面を分けて振り返らせる。",
-     "en": "Have students check a number pattern with a small program, then reflect on which steps they gave to AI and which they did by hand."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "18410609",
-    "title": "Enhancing Conceptual Learning in Mathematics through Interactive Digital Simulations: Evidence from Middle-School Classrooms",
-    "authors": "Srinivasan, V. D.",
-    "date": "2025-12-31",
-    "cat": "Journal article",
-    "note": "CC BY-SA 4.0",
-    "para": {
-     "ja": "中学校の数学で、画面上で動かせるシミュレーションが概念の理解を深めるかを調べた記事。",
-     "en": "An article examining whether interactive on-screen simulations deepen conceptual understanding in middle-school math."
-    },
-    "ex": null,
-    "use": {
-     "ja": "同じ単元をシミュレーションありとなしの二つの組で学ばせ、理由を説明する問題で理解の違いを比べる。",
-     "en": "Teach one unit to two groups, with and without a simulation, and compare understanding using explain-why questions."
     }
    },
    {

@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
- "exported_at": "2026-12-30T11:23:40+09:00",
+ "exported_at": "2026-12-31T11:23:34+09:00",
  "summary": {
   "verdict": "記録あり",
-  "count": 253,
-  "last_updated": "2026-12-30",
-  "note": "技 253 件を収録。前回（245 件）から 8 件増えた。"
+  "count": 261,
+  "last_updated": "2026-12-31",
+  "note": "技 261 件を収録。前回（253 件）から 8 件増えた。"
  },
  "data": {
   "KINDS": [
@@ -2613,6 +2613,86 @@
     "y": "うしろげり ushiro geri back kick",
     "k": "打撃",
     "o": "空手（蹴り）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "鉤突き",
+    "y": "かぎづき kagi zuki hook punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "回し突き",
+    "y": "まわしづき mawashi zuki round hook punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "合わせ突き",
+    "y": "あわせづき awase zuki two handed punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "平行突き",
+    "y": "へいこうづき heiko zuki parallel punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "挟み突き",
+    "y": "はさみづき hasami zuki scissors punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "諸手突き",
+    "y": "もろてづき morote zuki two fisted punch",
+    "k": "打撃",
+    "o": "空手（突き）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "掌底打ち",
+    "y": "しょうていうち shotei uchi palm heel",
+    "k": "打撃",
+    "o": "空手（手の打ち）",
+    "l": "基本技",
+    "s": "karate",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "背刀打ち",
+    "y": "はいとううち haito uchi ridge hand",
+    "k": "打撃",
+    "o": "空手（手の打ち）",
     "l": "基本技",
     "s": "karate",
     "p": null,
