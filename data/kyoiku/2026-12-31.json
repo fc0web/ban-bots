@@ -1,0 +1,251 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 16,
+    "newly_added_this_run": 16,
+    "raw_fetched": 30,
+    "seen_previously": 14
+  },
+  "fetched_at": "2026-12-31T11:55:01+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Francisco de Melo Viríssimo",
+        "Tércio Ambrizzi",
+        "Lívia Márcia Mosso Dutra"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-29T23:01:53Z",
+      "id": "http://arxiv.org/abs/2612.47455v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.47455v1",
+      "source": "arxiv",
+      "title": "Designing and continuously developing a postgraduate module in mathematical and computational modelling: student-centred practice through the Covid-19 pandemic",
+      "url": "https://arxiv.org/abs/2612.47455v1"
+    },
+    {
+      "authors": [
+        "Pavel Chebotarev"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-29T21:02:39Z",
+      "id": "http://arxiv.org/abs/2612.47365v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.47365v1",
+      "source": "arxiv",
+      "title": "Gapless Determinism: Determination without Predetermination",
+      "url": "https://arxiv.org/abs/2612.47365v1"
+    },
+    {
+      "authors": [
+        "Raffaele Marco Carbone",
+        "Marco D'Ambra"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-29T18:23:06Z",
+      "id": "http://arxiv.org/abs/2612.47111v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.47111v1",
+      "source": "arxiv",
+      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "url": "https://arxiv.org/abs/2612.47111v1"
+    },
+    {
+      "authors": [
+        "Achille Basile",
+        "Simone Tonin"
+      ],
+      "category": "econ.TH",
+      "date": "2026-12-29T14:58:17Z",
+      "id": "http://arxiv.org/abs/2612.46747v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.46747v1",
+      "source": "arxiv",
+      "title": "An Early Existence Proof in Consumer Theory: A Critical Reassessment of Luigi Amoroso (1928)",
+      "url": "https://arxiv.org/abs/2612.46747v1"
+    },
+    {
+      "authors": [
+        "Keremcan Doğan",
+        "İhsan Demirel"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-29T07:12:28Z",
+      "id": "http://arxiv.org/abs/2612.46089v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.46089v1",
+      "source": "arxiv",
+      "title": "Mapping the 1926 Generation: A Provenance-Aware Computational Prosopography of Barut, Eryurt, İkeda, and İnönü",
+      "url": "https://arxiv.org/abs/2612.46089v1"
+    },
+    {
+      "authors": [
+        "Aravind Asok"
+      ],
+      "category": "math.AT",
+      "date": "2026-12-28T18:34:01Z",
+      "id": "http://arxiv.org/abs/2612.45327v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.45327v1",
+      "source": "arxiv",
+      "title": "The first nonvanishing homotopy of motivic spheres: nonabelian cases via combinatorial group theory",
+      "url": "https://arxiv.org/abs/2612.45327v1"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-31",
+      "id": "25820070",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Screening open records for second uses of medicines",
+      "url": "https://zenodo.org/records/25820070"
+    },
+    {
+      "authors": [
+        "Esmoni, Leonelle Mae"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-31",
+      "id": "25820036",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "LEVEL OF EMOTIONAL LABOR AND BURNOUT AMONG ELEMENTARY TEACHERS IN INCLUSIVE CLASSROOMS",
+      "url": "https://zenodo.org/records/25820036"
+    },
+    {
+      "authors": [
+        "Singh, Satyendra",
+        "Kumar, Rajesh",
+        "Kumar Singh, Chandrakant"
+      ],
+      "category": "Journal article",
+      "date": "2026-11-01",
+      "id": "25819047",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Advanced machine learning and soft computing frameworks for detecting image forgeries",
+      "url": "https://zenodo.org/records/25819047"
+    },
+    {
+      "authors": [
+        "Rivero Pino, Ramón",
+        "Ocampo González, Aldo",
+        "Paz Enrique, Luis Ernesto",
+        "Lidia Esther, Estrada Jiménez"
+      ],
+      "category": "Book",
+      "date": "2026-12-31",
+      "id": "25819042",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Fundamentos para la construcción institucional de la inclusión educativa universitaria. Perspectivas críticas del sur global",
+      "url": "https://zenodo.org/records/25819042"
+    },
+    {
+      "authors": [
+        "Yuan, Mingjing"
+      ],
+      "category": "Technical note",
+      "date": "2026-12-31",
+      "id": "25819686",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ricci Flow and the Omega-Frame: A Lens-Relative Reading of Perelman's Approach to the Poincaré Conjecture",
+      "url": "https://zenodo.org/records/25819686"
+    },
+    {
+      "authors": [
+        "Ergashev Azizbek Adkhamjon ugli"
+      ],
+      "category": "Journal",
+      "date": "2026-12-31",
+      "id": "25819563",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "THEORETICAL FOUNDATIONS OF THE SYSTEM FOR PREPARING PHYSICAL EDUCATION SPECIALISTS FOR PROFESSIONAL PRACTICE",
+      "url": "https://zenodo.org/records/25819563"
+    },
+    {
+      "authors": [
+        "Antonio, Rommel",
+        "Balawa, Joy",
+        "Cabiso, Krizelle Xyla",
+        "Catam, Lara Tessa",
+        "Galano, Vanessa",
+        "Manuel, Maylene",
+        "Oligo, Jubert",
+        "Orero, Christine Joy",
+        "Viernes, Viernes"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-31",
+      "id": "25819329",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "RESEARCH AWARENESS AND SELF-REPORTED SCIENTIFIC INQUIRY PRACTICES AMONG GRADE 10 STUDENTS: IMPLICATIONS FOR SCIENCE INVESTIGATORY PROJECT DEVELOPMENT",
+      "url": "https://zenodo.org/records/25819329"
+    },
+    {
+      "authors": [
+        "Nasir, MUSTAFA",
+        "Hina, ZAHOOR"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-31",
+      "id": "25560535",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "LLM-Powered Conversational Agents in Immersive Virtual Reality for Personalized Learning: A Conceptual Framework of Learning, Equity, and Ethics Through the SDG 4 Lens",
+      "url": "https://zenodo.org/records/25560535"
+    },
+    {
+      "authors": [
+        "Chaparro, María Gabriela"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-30",
+      "id": "25311683",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Los aportes de la arqueología a la reparación histórica: la experiencia en el ex centro clandestino de detención y tortura de personas Monte Pelloni (Olavarría, Argentina)",
+      "url": "https://zenodo.org/records/25311683"
+    },
+    {
+      "authors": [
+        "Seamons, John"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-31",
+      "id": "25819148",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Two twenty-one-piece dissections of the dodecagon and the dodecagram {12/4}",
+      "url": "https://zenodo.org/records/25819148"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

@@ -2,7 +2,7 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-30T11:53:54+09:00",
+  "generated_at": "2026-12-31T11:55:06+09:00",
   "records": [
     {
       "authors": [
@@ -755,5 +755,5 @@
       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html"
     }
   ],
-  "total_before_cap": 471
+  "total_before_cap": 464
 }

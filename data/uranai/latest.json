@@ -1,9 +1,25 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 22,
-  "generated_at": "2026-12-30T11:54:02+09:00",
+  "count": 23,
+  "generated_at": "2026-12-31T11:55:13+09:00",
   "records": [
+    {
+      "authors": [
+        "Tong PL",
+        "Lui SSY"
+      ],
+      "category": "East Asian archives of psychiatry : official journal of the Hong Kong College of Psychiatrists = Dong Ya jing shen ke xue zhi : Xianggang jing shen ke yi xue yuan qi kan",
+      "date": "2026 Dec",
+      "first_seen_date": "2026-12-31",
+      "id": "pubmed:43254594",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Recognition of psychosis, beliefs about causes, and perceptions of intervention effectiveness among Hong Kong secondary school teachers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254594/"
+    },
     {
       "authors": [
         "Verma KK",
@@ -429,5 +445,5 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43113863/"
     }
   ],
-  "total_before_cap": 22
+  "total_before_cap": 23
 }

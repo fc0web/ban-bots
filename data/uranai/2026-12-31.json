@@ -1,0 +1,73 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 8,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 8,
+        "raw": 8
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 0
+      }
+    },
+    "new_today": 1,
+    "newly_added_this_run": 1,
+    "raw_fetched": 8,
+    "seen_previously": 7
+  },
+  "fetched_at": "2026-12-31T11:55:13+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Tong PL",
+        "Lui SSY"
+      ],
+      "category": "East Asian archives of psychiatry : official journal of the Hong Kong College of Psychiatrists = Dong Ya jing shen ke xue zhi : Xianggang jing shen ke yi xue yuan qi kan",
+      "date": "2026 Dec",
+      "id": "pubmed:43254594",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Recognition of psychosis, beliefs about causes, and perceptions of intervention effectiveness among Hong Kong secondary school teachers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254594/"
+    }
+  ],
+  "source": "pubmed+rss"
+}

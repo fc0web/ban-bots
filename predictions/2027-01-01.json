@@ -1,0 +1,444 @@
+{
+  "bans": {
+    "fx-ban": {
+      "after_filter": {
+        "high": 6.0,
+        "low": 4.0,
+        "median": 4.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "fx-ban",
+      "baselines": {
+        "last": {
+          "after_filter": 6,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 6.0,
+          "after_filter_range": [
+            5.0,
+            6.0
+          ],
+          "records_delta_median": 0.0,
+          "records_delta_range": [
+            0.0,
+            1.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 0.10000000000000142,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "gaku-no-hajimari": {
+      "after_filter": {
+        "high": 27.9,
+        "low": 27.1,
+        "median": 27.5,
+        "method": "empirical_80pct"
+      },
+      "ban": "gaku-no-hajimari",
+      "baselines": {
+        "last": {
+          "after_filter": 28,
+          "records_delta": 19,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 27.5,
+          "after_filter_range": [
+            27.0,
+            28.0
+          ],
+          "records_delta_median": 23.0,
+          "records_delta_range": [
+            19.0,
+            27.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 2,
+      "records_delta": {
+        "high": 26.2,
+        "low": 19.8,
+        "median": 23.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 2,
+      "status_probs": {
+        "ng": 0.16666666666666666,
+        "ok": 0.5,
+        "stale": 0.16666666666666666,
+        "warn": 0.16666666666666666
+      }
+    },
+    "game-ban": {
+      "after_filter": {
+        "high": 4.0,
+        "low": 2.0,
+        "median": 2.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "game-ban",
+      "baselines": {
+        "last": {
+          "after_filter": 4,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 4.0,
+          "after_filter_range": [
+            4.0,
+            4.0
+          ],
+          "records_delta_median": 0.0,
+          "records_delta_range": [
+            0.0,
+            0.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 0.0,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "kokoku-ban": {
+      "after_filter": {
+        "high": 1.1000000000000014,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "kokoku-ban",
+      "baselines": {
+        "last": {
+          "after_filter": 1,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 1.0,
+          "after_filter_range": [
+            0.0,
+            1.0
+          ],
+          "records_delta_median": 0.0,
+          "records_delta_range": [
+            0.0,
+            1.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 0.10000000000000142,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.4117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.5294117647058824
+      }
+    },
+    "kyoiku": {
+      "after_filter": {
+        "high": 30.0,
+        "low": 30.0,
+        "median": 30.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "kyoiku",
+      "baselines": {
+        "last": {
+          "after_filter": 30,
+          "records_delta": 16,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 30.0,
+          "after_filter_range": [
+            30.0,
+            30.0
+          ],
+          "records_delta_median": 11.0,
+          "records_delta_range": [
+            10.0,
+            16.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 17.300000000000004,
+        "low": 10.0,
+        "median": 11.5,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "manga-anime-ban": {
+      "after_filter": {
+        "high": 11.0,
+        "low": 8.0,
+        "median": 8.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "manga-anime-ban",
+      "baselines": {
+        "last": {
+          "after_filter": 11,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 11.0,
+          "after_filter_range": [
+            10.0,
+            11.0
+          ],
+          "records_delta_median": 0.0,
+          "records_delta_range": [
+            0.0,
+            1.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 1.0,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "news-ban": {
+      "after_filter": {
+        "high": 216.1,
+        "low": 163.9,
+        "median": 192.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "news-ban",
+      "baselines": {
+        "last": {
+          "after_filter": 216,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 216.0,
+          "after_filter_range": [
+            211.0,
+            219.0
+          ],
+          "records_delta_median": 6.0,
+          "records_delta_range": [
+            0.0,
+            31.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 31.1,
+        "low": 0.0,
+        "median": 17.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "puzzle-ban": {
+      "after_filter": {
+        "high": 4.0,
+        "low": 3.0,
+        "median": 4.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "puzzle-ban",
+      "baselines": {
+        "last": {
+          "after_filter": 3,
+          "records_delta": 0,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 3.0,
+          "after_filter_range": [
+            3.0,
+            4.0
+          ],
+          "records_delta_median": 0.0,
+          "records_delta_range": [
+            0.0,
+            0.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 0.0,
+        "low": 0.0,
+        "median": 0.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "senkou-kenkyuu-kanshi": {
+      "after_filter": {
+        "high": 50.0,
+        "low": 30.0,
+        "median": 43.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "senkou-kenkyuu-kanshi",
+      "baselines": {
+        "last": {
+          "after_filter": 49,
+          "records_delta": 31,
+          "status": "ok"
+        },
+        "med7": {
+          "after_filter_median": 50.0,
+          "after_filter_range": [
+            30.0,
+            51.0
+          ],
+          "records_delta_median": 31.0,
+          "records_delta_range": [
+            10.0,
+            31.0
+          ],
+          "status_mode": "ok"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 33.300000000000004,
+        "low": 10.0,
+        "median": 30.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.029411764705882353,
+        "ok": 0.9117647058823529,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    },
+    "uranai": {
+      "after_filter": {
+        "high": 9.0,
+        "low": 7.0,
+        "median": 8.0,
+        "method": "empirical_80pct"
+      },
+      "ban": "uranai",
+      "baselines": {
+        "last": {
+          "after_filter": 8,
+          "records_delta": 1,
+          "status": "ng"
+        },
+        "med7": {
+          "after_filter_median": 8.0,
+          "after_filter_range": [
+            8.0,
+            8.0
+          ],
+          "records_delta_median": 0.0,
+          "records_delta_range": [
+            0.0,
+            1.0
+          ],
+          "status_mode": "ng"
+        }
+      },
+      "history_days": 30,
+      "records_delta": {
+        "high": 2.0,
+        "low": 0.0,
+        "median": 1.0,
+        "method": "empirical_80pct"
+      },
+      "status_known_days": 30,
+      "status_probs": {
+        "ng": 0.4117647058823529,
+        "ok": 0.5294117647058824,
+        "stale": 0.029411764705882353,
+        "warn": 0.029411764705882353
+      }
+    }
+  },
+  "generated_at": "2026-12-31T11:55:29+09:00",
+  "history_window_days": 30,
+  "quantile_level": 0.8,
+  "status_classes": [
+    "ok",
+    "warn",
+    "ng",
+    "stale"
+  ],
+  "target_date": "2027-01-01"
+}

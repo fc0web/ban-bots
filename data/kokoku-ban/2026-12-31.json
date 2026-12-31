@@ -5,15 +5,15 @@
     "by_source": {
       "rss": {
         "after_filter": 1,
-        "raw": 183
+        "raw": 216
       }
     },
     "new_today": 0,
     "newly_added_this_run": 0,
-    "raw_fetched": 183,
+    "raw_fetched": 216,
     "seen_previously": 1
   },
-  "fetched_at": "2026-12-01T20:05:12+09:00",
+  "fetched_at": "2026-12-31T11:54:59+09:00",
   "params": {
     "feeds": [
       "https://www.caa.go.jp/news.rss",
