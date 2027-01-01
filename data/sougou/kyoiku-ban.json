@@ -4,15 +4,87 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2026-12-31T11:23:34+09:00",
+ "exported_at": "2027-01-01T11:23:45+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2026-12-31",
-  "note": "記録 30 件（arXiv 17・Zenodo 13）、取得日 2026-12-31。件数は前回と同じで、2 件が入れ替わった。"
+  "last_updated": "2027-01-01",
+  "note": "記録 30 件（arXiv 19・Zenodo 11）、取得日 2027-01-01。件数は前回と同じで、4 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2601.12908",
+    "title": "Gender and assessment in mathematics: a comparative study of managing assessment episodes",
+    "authors": "Chloé Brismontier",
+    "date": "2026-01-19",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "算数・数学の評価の場面の進め方を比べ、男女の差がどう生まれるかを探った研究。",
+     "en": "A comparative look at how assessment moments in math class are run, and how gender gaps may arise from them."
+    },
+    "ex": null,
+    "use": {
+     "ja": "小テストの出し方（時間制限・口頭か筆記か）を変えたときに、クラスの答え方がどう変わるかを話し合う材料にする。",
+     "en": "Use it to discuss how changing the way a quiz is given (timed or not, oral or written) might change how different students respond."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2512.21045",
+    "title": "Synthetic Fluency and Epistemic Offloading in Undergraduate Mathematics in the Age of AI",
+    "authors": "Siyuan Wang, Qing Xia, Qiong Ye",
+    "date": "2025-12-24",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "AI に頼ると、大学数学で「分かったつもり」になりやすいのではないか、を扱った研究。",
+     "en": "A study of whether leaning on AI makes university math students feel fluent without real understanding."
+    },
+    "ex": null,
+    "use": {
+     "ja": "AI が出した解答を、学生が自分の言葉で一行ずつ説明し直す課題を作り、どこで説明が止まるかを確かめる。",
+     "en": "Have students re-explain an AI-written solution line by line in their own words and note where their explanation breaks down."
+    }
+   },
+   {
+    "src": "arxiv",
+    "id": "2512.09952",
+    "title": "Developing a Learner-Centered Teaching Routine",
+    "authors": "Hyeeun Jang",
+    "date": "2025-12-09",
+    "cat": "math.HO",
+    "note": "",
+    "para": {
+     "ja": "学ぶ人を中心にした授業の決まった流れ（ルーティン）を作った報告。",
+     "en": "A report on building a classroom routine centered on the learner."
+    },
+    "ex": null,
+    "use": {
+     "ja": "一回の授業を「問い→個人で考える→班で話す→全体でまとめる」の時間配分に分け、自分のクラスに合わせて調整してみる。",
+     "en": "Split one lesson into question, solo thinking, group talk and whole-class wrap-up, and adjust the timing to your own class."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "18069304",
+    "title": "The Effect of the GeoGebra-Assisted APOS Model on Students' Numeracy Skills Regarding the Pythagorean Theorem",
+    "authors": "Torang Siregar",
+    "date": "2025-12-27",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "GeoGebra を使った APOS の考え方で、三平方の定理の計算力が伸びるかを調べた研究。",
+     "en": "A study of whether a GeoGebra-supported APOS approach improves students' numeracy with the Pythagorean theorem."
+    },
+    "ex": null,
+    "use": {
+     "ja": "GeoGebra で直角三角形の辺を動かし、三辺の正方形の面積の関係を生徒自身に見つけさせてから式にまとめる。",
+     "en": "Let students drag the sides of a right triangle in GeoGebra, find the relation between the three square areas, then write it as a formula."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2610.40682",
@@ -443,78 +515,6 @@
     "use": {
      "ja": "同じ単元の紙のテストとオンライン小テストを生徒と見比べ、どちらがどんな力を測っているかを話し合う。",
      "en": "Have students compare a paper test and an online quiz on the same unit and discuss which skills each one actually measures."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "24674397",
-    "title": "Mathematics Learning: A Shared SIG Vision for Meaningful Learning in Engineering Education",
-    "authors": "Deolinda Maria L. Dias Rasteiro, Kathrin Thiele, Marie Demlova et al.",
-    "date": "2026-11-30",
-    "cat": "Conference paper",
-    "note": "CC BY-NC-SA 4.0",
-    "para": {
-     "ja": "工学部の数学の学びで「外せないもの」を、研究会の参加者が一緒に考えて出し合った記録。",
-     "en": "A record of a workshop where members of a special interest group jointly worked out what is essential in mathematics learning for engineering students."
-    },
-    "ex": null,
-    "use": {
-     "ja": "工学系の学生に「この数学だけは手放せない」と思う項目を三つ書かせ、班で比べて共通点を探す。",
-     "en": "Ask engineering students to write the three pieces of mathematics they consider indispensable, then compare in groups to find common ground."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "23086717",
-    "title": "Innovative Educational Practices in Teaching, Learning, and Evaluation Mathematics",
-    "authors": "M.Sindhu; S.Chandra Kumar",
-    "date": "2026-08-31",
-    "cat": "Journal article",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "数学の教え方・学び方・評価の仕方について、新しい実践のやり方をまとめた論文。",
-     "en": "A paper surveying new practices for teaching, learning and assessing mathematics."
-    },
-    "ex": null,
-    "use": {
-     "ja": "反転授業の短い動画を一本予習させ、授業では評価表を使って生徒同士で解き方を見合う。",
-     "en": "Assign one short flipped-classroom video before class, then use a rubric in class for students to review each other’s solutions."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.34803",
-    "title": "An event is a set, not a number: building the algebra of events before the probability measure in a school progression",
-    "authors": "Vincent Tariel-Adam",
-    "date": "2026-10-27",
-    "cat": "math.HO",
-    "note": "30 pages, 5 figures, 7 tables",
-    "para": {
-     "ja": "学校の確率の学習で、確率の値を教える前に「事象は集合である」という見方とその演算を先に積み上げる順序を提案した論文。",
-     "en": "A paper proposing that school probability first build up events as sets and their operations, before assigning probability values."
-    },
-    "ex": null,
-    "use": {
-     "ja": "さいころの出る目で「偶数」「3以上」などの事象を集合として書かせ、和・共通部分・補集合を作ってから、その後で確率を付けさせる。",
-     "en": "Have students write dice events such as 'even' or 'at least 3' as sets, form unions, intersections and complements, and only then assign probabilities."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "17772204",
-    "title": "New Trends in Mathematics, Computer and Science Education",
-    "authors": "All Sciences Academy",
-    "date": "2025-11-30",
-    "cat": "Book",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "数学・コンピュータ・理科の教育の新しい流れを集めた本。",
-     "en": "A book collecting new directions in mathematics, computer and science education."
-    },
-    "ex": null,
-    "use": {
-     "ja": "教員研修で章を一つずつ分担して読み、自分の教科で翌週に試せる工夫を一つずつ発表し合う。",
-     "en": "In teacher training, split the chapters among participants and have each present one idea they could try in their own subject the following week."
     }
    },
    {
