@@ -1,0 +1,202 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 13,
+    "newly_added_this_run": 13,
+    "raw_fetched": 30,
+    "seen_previously": 17
+  },
+  "fetched_at": "2027-01-01T12:00:19+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Thomas Mathew",
+        "Byju Mathew",
+        "Sivaranjan K. H.",
+        "Ananthu S."
+      ],
+      "category": "math.HO",
+      "date": "2026-12-30T17:43:27Z",
+      "id": "http://arxiv.org/abs/2612.48957v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.48957v1",
+      "source": "arxiv",
+      "title": "Dating Kerala Inscriptions with Kerala Astronomy: A Parahita Computation",
+      "url": "https://arxiv.org/abs/2612.48957v1"
+    },
+    {
+      "authors": [
+        "Igor' Kontorovich",
+        "Miriam N. Wallach",
+        "Aliza Malek"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-30T12:58:55Z",
+      "id": "http://arxiv.org/abs/2612.48392v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.48392v1",
+      "source": "arxiv",
+      "title": "Engaging with fallible and negotiable feedback: Undergraduates revise their proofs after dialogue with an LLM",
+      "url": "https://arxiv.org/abs/2612.48392v1"
+    },
+    {
+      "authors": [
+        "Benyamin Ghojogh"
+      ],
+      "category": "math.LO",
+      "date": "2026-12-30T05:44:41Z",
+      "id": "http://arxiv.org/abs/2612.47808v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.47808v1",
+      "source": "arxiv",
+      "title": "An Epistemic Logic of Reality, Illusion, and Self-Knowledge Inspired by Advaita Vedanta in Hindu Philosophy",
+      "url": "https://arxiv.org/abs/2612.47808v1"
+    },
+    {
+      "authors": [
+        "Tibedo, Charles"
+      ],
+      "category": "Technical note",
+      "date": "2026-12-31",
+      "id": "25856653",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Frobenius Prime Algebra: Subring Quotient Grouping",
+      "url": "https://zenodo.org/records/25856653"
+    },
+    {
+      "authors": [
+        "Dvir, Nim"
+      ],
+      "category": "Dataset",
+      "date": "2027-01-01",
+      "id": "25856093",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for \"SELECT WhatCounts AS Coverage\"",
+      "url": "https://zenodo.org/records/25856093"
+    },
+    {
+      "authors": [
+        "Dvir, Nim"
+      ],
+      "category": "Dataset",
+      "date": "2027-01-01",
+      "id": "25856543",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for Business Students JOIN SQL WHERE? Evidence From 68 Course Syllabi",
+      "url": "https://zenodo.org/records/25856543"
+    },
+    {
+      "authors": [
+        "Iqbal Ladunni, Ladunni",
+        "Eksal, Ramadhan",
+        "Fajar Firmansyah Nasution"
+      ],
+      "category": "Journal",
+      "date": "2026-12-31",
+      "id": "25856267",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KERANGKA METODE PEMBELAJARAN TAFSIR AL-QUR'AN BERJENJANG DI ERA KECERDASAN BUATAN: INTEGRASI TRADISI KLASIK DAN PEDAGOGI KONTEMPORER",
+      "url": "https://zenodo.org/records/25856267"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-01",
+      "id": "25856300",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Hardy's inequality with sign changes inside dyadic blocks",
+      "url": "https://zenodo.org/records/25856300"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-01",
+      "id": "25855997",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Entropy and concentration in logarithmic spectral windows on a hyperbolic surface",
+      "url": "https://zenodo.org/records/25855997"
+    },
+    {
+      "authors": [
+        "Davis, Joshua W"
+      ],
+      "category": "Software",
+      "date": "2027-01-01",
+      "id": "25855687",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Checking NASA in 3D: thirty-four interactive scenes for the paper \"Checking NASA\"",
+      "url": "https://zenodo.org/records/25855687"
+    },
+    {
+      "authors": [
+        "Ruiz-Vivanco, Omar",
+        "González-Eras, Alexandra",
+        "Sierra, Basilio"
+      ],
+      "category": "Software",
+      "date": "2027-01-01",
+      "id": "25855568",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Machine learning for student dropout prediction in Latin American higher education: data and materials of a systematic review",
+      "url": "https://zenodo.org/records/25855568"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-01",
+      "id": "25855472",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exact partners with nearly a full gap of hidden signs",
+      "url": "https://zenodo.org/records/25855472"
+    },
+    {
+      "authors": [
+        "AL-Ogaidi, Mohammed Hashim Taha Sulaiman"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-30",
+      "id": "25855222",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Self-Compassion among Students of the Colleges of Education for Humanities and Pure Sciences in Light of Some Variables",
+      "url": "https://zenodo.org/records/25855222"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

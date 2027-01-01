@@ -2,8 +2,53 @@
   "ban": "news-ban",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-31T11:55:06+09:00",
+  "generated_at": "2027-01-01T12:00:24+09:00",
   "records": [
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2027-01-01T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2027-01-01",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和9年統一地方選挙執行予定団体に関する調",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2027-01-01T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2027-01-01",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-31T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "first_seen_date": "2027-01-01",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html"
+    },
     {
       "authors": [
         "厚生労働省"
@@ -708,52 +753,7 @@
       "source": "rss",
       "title": "令和８年度厚生労働省第二次補正予算案の概要",
       "url": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html"
-    },
-    {
-      "authors": [
-        "厚生労働省"
-      ],
-      "category": "",
-      "date": "2026-12-25T09:00:00+09:00",
-      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
-      "first_seen_date": "2026-12-25",
-      "id": "https://www.mhlw.go.jp/stf/newpage_78355.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
-      "url": "https://www.mhlw.go.jp/stf/newpage_78355.html"
-    },
-    {
-      "authors": [
-        "厚生労働省"
-      ],
-      "category": "",
-      "date": "2026-12-25T09:00:00+09:00",
-      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
-      "first_seen_date": "2026-12-25",
-      "id": "https://www.mhlw.go.jp/stf/newpage_78226.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "令和9年度 厚生労働科学研究費補助金公募要項（1次）",
-      "url": "https://www.mhlw.go.jp/stf/newpage_78226.html"
-    },
-    {
-      "authors": [
-        "厚生労働省"
-      ],
-      "category": "",
-      "date": "2026-12-25T09:00:00+09:00",
-      "feed": "https://www.mhlw.go.jp/stf/news.rdf",
-      "first_seen_date": "2026-12-25",
-      "id": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html",
-      "license": "",
-      "mark": "未測",
-      "source": "rss",
-      "title": "採用情報（期間業務職員（健康・生活衛生局）募集情報）",
-      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html"
     }
   ],
-  "total_before_cap": 464
+  "total_before_cap": 435
 }

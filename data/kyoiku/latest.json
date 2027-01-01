@@ -2,8 +2,189 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2026-12-31T11:55:01+09:00",
+  "generated_at": "2027-01-01T12:00:19+09:00",
   "records": [
+    {
+      "authors": [
+        "Thomas Mathew",
+        "Byju Mathew",
+        "Sivaranjan K. H.",
+        "Ananthu S."
+      ],
+      "category": "math.HO",
+      "date": "2026-12-30T17:43:27Z",
+      "first_seen_date": "2027-01-01",
+      "id": "http://arxiv.org/abs/2612.48957v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.48957v1",
+      "source": "arxiv",
+      "title": "Dating Kerala Inscriptions with Kerala Astronomy: A Parahita Computation",
+      "url": "https://arxiv.org/abs/2612.48957v1"
+    },
+    {
+      "authors": [
+        "Igor' Kontorovich",
+        "Miriam N. Wallach",
+        "Aliza Malek"
+      ],
+      "category": "math.HO",
+      "date": "2026-12-30T12:58:55Z",
+      "first_seen_date": "2027-01-01",
+      "id": "http://arxiv.org/abs/2612.48392v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.48392v1",
+      "source": "arxiv",
+      "title": "Engaging with fallible and negotiable feedback: Undergraduates revise their proofs after dialogue with an LLM",
+      "url": "https://arxiv.org/abs/2612.48392v1"
+    },
+    {
+      "authors": [
+        "Benyamin Ghojogh"
+      ],
+      "category": "math.LO",
+      "date": "2026-12-30T05:44:41Z",
+      "first_seen_date": "2027-01-01",
+      "id": "http://arxiv.org/abs/2612.47808v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.47808v1",
+      "source": "arxiv",
+      "title": "An Epistemic Logic of Reality, Illusion, and Self-Knowledge Inspired by Advaita Vedanta in Hindu Philosophy",
+      "url": "https://arxiv.org/abs/2612.47808v1"
+    },
+    {
+      "authors": [
+        "Tibedo, Charles"
+      ],
+      "category": "Technical note",
+      "date": "2026-12-31",
+      "first_seen_date": "2027-01-01",
+      "id": "25856653",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "A Frobenius Prime Algebra: Subring Quotient Grouping",
+      "url": "https://zenodo.org/records/25856653"
+    },
+    {
+      "authors": [
+        "Dvir, Nim"
+      ],
+      "category": "Dataset",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25856093",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for \"SELECT WhatCounts AS Coverage\"",
+      "url": "https://zenodo.org/records/25856093"
+    },
+    {
+      "authors": [
+        "Dvir, Nim"
+      ],
+      "category": "Dataset",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25856543",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Data and code for Business Students JOIN SQL WHERE? Evidence From 68 Course Syllabi",
+      "url": "https://zenodo.org/records/25856543"
+    },
+    {
+      "authors": [
+        "Iqbal Ladunni, Ladunni",
+        "Eksal, Ramadhan",
+        "Fajar Firmansyah Nasution"
+      ],
+      "category": "Journal",
+      "date": "2026-12-31",
+      "first_seen_date": "2027-01-01",
+      "id": "25856267",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "KERANGKA METODE PEMBELAJARAN TAFSIR AL-QUR'AN BERJENJANG DI ERA KECERDASAN BUATAN: INTEGRASI TRADISI KLASIK DAN PEDAGOGI KONTEMPORER",
+      "url": "https://zenodo.org/records/25856267"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25856300",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Hardy's inequality with sign changes inside dyadic blocks",
+      "url": "https://zenodo.org/records/25856300"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25855997",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Entropy and concentration in logarithmic spectral windows on a hyperbolic surface",
+      "url": "https://zenodo.org/records/25855997"
+    },
+    {
+      "authors": [
+        "Davis, Joshua W"
+      ],
+      "category": "Software",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25855687",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "Checking NASA in 3D: thirty-four interactive scenes for the paper \"Checking NASA\"",
+      "url": "https://zenodo.org/records/25855687"
+    },
+    {
+      "authors": [
+        "Ruiz-Vivanco, Omar",
+        "González-Eras, Alexandra",
+        "Sierra, Basilio"
+      ],
+      "category": "Software",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25855568",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Machine learning for student dropout prediction in Latin American higher education: data and materials of a systematic review",
+      "url": "https://zenodo.org/records/25855568"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-01",
+      "id": "25855472",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Exact partners with nearly a full gap of hidden signs",
+      "url": "https://zenodo.org/records/25855472"
+    },
+    {
+      "authors": [
+        "AL-Ogaidi, Mohammed Hashim Taha Sulaiman"
+      ],
+      "category": "Journal article",
+      "date": "2026-12-30",
+      "first_seen_date": "2027-01-01",
+      "id": "25855222",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Self-Compassion among Students of the Colleges of Education for Humanities and Pure Sciences in Light of Some Variables",
+      "url": "https://zenodo.org/records/25855222"
+    },
     {
       "authors": [
         "Francisco de Melo Viríssimo",
@@ -615,219 +796,7 @@
       "source": "zenodo",
       "title": "Pseudorasbora parva",
       "url": "https://zenodo.org/records/23043831"
-    },
-    {
-      "authors": [
-        "Chu, Chen-Yu"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-29",
-      "first_seen_date": "2026-12-29",
-      "id": "25738007",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "《延壽養生訓》(杉山壽庵,弘化四年,千葉大學附屬圖書館亥鼻分館,國書 300054973) / Enju yōjōkun — A Japanese Guide to Everyday Health (1847, Chiba 74204)",
-      "url": "https://zenodo.org/records/25738007"
-    },
-    {
-      "authors": [
-        "Tutman, Pero",
-        "Ćaleta, Marko",
-        "Marčić, Zoran",
-        "Buj, Ivana",
-        "Hamzić, Adem",
-        "Kalamujić Stroil, Belma",
-        "Golub, Dragojla",
-        "Šanda, Radek",
-        "Adrović, Avdul",
-        "Spasojević, Pavle",
-        "Pavličević, Jerko",
-        "Rozić, Irena",
-        "Zovko, Nikola",
-        "Hasković, Edhem",
-        "Škrijelj, Rifat",
-        "Kazić, Amra",
-        "Dekić, Radoslav",
-        "Dulčić, Jakov",
-        "Mustafić, Perica",
-        "Zanella, Davor",
-        "Bakrač, Azra",
-        "Avdić, Subha",
-        "Sofradžija, Avdo",
-        "Glamuzina, Branko"
-      ],
-      "category": "Taxonomic treatment",
-      "date": "2026-02-23",
-      "first_seen_date": "2026-12-29",
-      "id": "23043820",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "Tinca tinca",
-      "url": "https://zenodo.org/records/23043820"
-    },
-    {
-      "authors": [
-        "Balacano, Rudyard"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-29",
-      "first_seen_date": "2026-12-29",
-      "id": "25737869",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Mga Buhay na Karanasan ng mga External Tutor sa Implementasyon ng ARAL Program ng DepEd Naga",
-      "url": "https://zenodo.org/records/25737869"
-    },
-    {
-      "authors": [
-        "Noel, Ruhul Amin"
-      ],
-      "category": "Technical note",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702577",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "THINK, PROMPT, PROVE (TPP): A FRAMEWORK FOR EVIDENCE-BASED USE OF GENERATIVE AI IN PROJECT-BASED LEARNING",
-      "url": "https://zenodo.org/records/25702577"
-    },
-    {
-      "authors": [
-        "Chen, Yixi",
-        "Huang, Haozun",
-        "Lu, Lijun",
-        "Ma, Kai Masiqi",
-        "Tang, Xuan",
-        "Yang, Yihao"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702622",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Eliminating the Double-U Order-4 Subsquare Branch for Three Mutually Orthogonal Latin Squares of Order 10 in Pure-Kernel Lean 4",
-      "url": "https://zenodo.org/records/25702622"
-    },
-    {
-      "authors": [
-        "Dai, Zhuoyue",
-        "Lin, Haikuo",
-        "Sun, Yingqi",
-        "Tang, Xuan",
-        "Wang, Man",
-        "Wang, Qi",
-        "Xue, Boyuan",
-        "Yu, Ke",
-        "Zhang, Hanxiao",
-        "Zhang, Taolin",
-        "Zheng, Zangwei",
-        "Zhu, Zaixin"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702616",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Smooth Integers in Intervals of Square-Root Length",
-      "url": "https://zenodo.org/records/25702616"
-    },
-    {
-      "authors": [
-        "König, Matthias"
-      ],
-      "category": "Software",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702495",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "pkpdsim: building blocks of physiologically based pharmacokinetic and pharmacodynamic models in SBML",
-      "url": "https://zenodo.org/records/25702495"
-    },
-    {
-      "authors": [
-        "Wei, Xiaoyu"
-      ],
-      "category": "Software",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702445",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "lanky",
-      "url": "https://zenodo.org/records/25702445"
-    },
-    {
-      "authors": [
-        "Macarat, Jennifer",
-        "De Guzman, Arnold",
-        "Narte, Eric",
-        "Carreon, Janeth"
-      ],
-      "category": "Journal article",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702350",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "INTEGRATION OF ARTIFICIAL INTELLIGENCE IN EDUCATION TECHNOLOGY: IMPLICATIONS FOR TEACHING PRACTICES AND STUDENT LEARNING OUTCOMES",
-      "url": "https://zenodo.org/records/25702350"
-    },
-    {
-      "authors": [
-        "Javed, Adil",
-        "Raza, Muhammad Anas"
-      ],
-      "category": "Journal article",
-      "date": "2026-10-31",
-      "first_seen_date": "2026-12-28",
-      "id": "25702043",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "پاکستان میں مدارسِ دینیہ پر سابقہ تحقیقات کا تنقیدی و تجزیاتی جائزہ",
-      "url": "https://zenodo.org/records/25702043"
-    },
-    {
-      "authors": [
-        "König, Matthias"
-      ],
-      "category": "Software",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702302",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "sbmlutils: Python utilities for SBML",
-      "url": "https://zenodo.org/records/25702302"
-    },
-    {
-      "authors": [
-        "Davis, Joshua W"
-      ],
-      "category": "Software",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702157",
-      "license": "mit-license",
-      "source": "zenodo",
-      "title": "The star in 3D: fifteen interactive scenes on the Star of Bethlehem and numbers in Scripture",
-      "url": "https://zenodo.org/records/25702157"
-    },
-    {
-      "authors": [
-        "Chu, Chen-Yu"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "id": "25702225",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "《青木流眼療書》(日本眼科寫本,千葉大學附屬圖書館亥鼻分館,國書 300054624) / Aoki-ryū ganryōsho — An Illustrated Japanese Manuscript on Eye Diseases (Chiba 55254)",
-      "url": "https://zenodo.org/records/25702225"
     }
   ],
-  "total_before_cap": 376
+  "total_before_cap": 372
 }

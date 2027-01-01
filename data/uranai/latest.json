@@ -1,9 +1,62 @@
 {
   "ban": "uranai",
   "cap": 50,
-  "count": 23,
-  "generated_at": "2026-12-31T11:55:13+09:00",
+  "count": 24,
+  "generated_at": "2027-01-01T12:00:32+09:00",
   "records": [
+    {
+      "authors": [
+        "Leavitt CE",
+        "Rose A",
+        "Johansen J",
+        "McKnight E",
+        "Skipper AD"
+      ],
+      "category": "Journal of sex & marital therapy",
+      "date": "2026 Dec 31",
+      "first_seen_date": "2027-01-01",
+      "id": "pubmed:43261720",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Learning From African American Couples: The Dyadic Associations Between Sexual Sanctification and Forgiveness.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261720/"
+    },
+    {
+      "authors": [
+        "Tzou CJ",
+        "Cornely ME",
+        "Rodriguez-Lorenzo A",
+        "Hong JP",
+        "Chuang DC"
+      ],
+      "category": "Archives of plastic surgery",
+      "date": "2026 Nov",
+      "first_seen_date": "2027-01-01",
+      "id": "pubmed:43261561",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Standing on the Shoulders of Giants: The Circle of Life.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261561/"
+    },
+    {
+      "authors": [
+        "Hwang K"
+      ],
+      "category": "Journal of trauma and injury",
+      "date": "2026 Dec",
+      "first_seen_date": "2027-01-01",
+      "id": "pubmed:43259194",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Archetype of the wounded hero and the military surgeon: Iapyx-Aeneas and Hua Tuo-Guan Yu.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259194/"
+    },
     {
       "authors": [
         "Tong PL",
@@ -402,48 +455,7 @@
       "source": "pubmed",
       "title": "Revitalizing Our Health Vocabulary: The Leading Causes of Life.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43119922/"
-    },
-    {
-      "authors": [
-        "Drysch A",
-        "Abbott A",
-        "Barnum T",
-        "Wahidi M",
-        "Hart EM",
-        "Allen BD",
-        "Kim SS",
-        "Schraufnagel DP",
-        "Lung KC",
-        "Bharat A"
-      ],
-      "category": "Journal of the American College of Surgeons",
-      "date": "2026 Dec 1",
-      "first_seen_date": "2026-12-01",
-      "id": "pubmed:42566001",
-      "license": "",
-      "mark": "未測",
-      "query": "Barnum effect",
-      "source": "pubmed",
-      "title": "Coronary Calcium Screening and Incidental Lung Cancer Detection in Patients Ineligible for US Preventive Services Task Force Screening.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42566001/"
-    },
-    {
-      "authors": [
-        "Espinosa J",
-        "Pelgrim MH",
-        "Buchsbaum D"
-      ],
-      "category": "Learning & behavior",
-      "date": "2026 Nov 30",
-      "first_seen_date": "2026-12-01",
-      "id": "pubmed:43113863",
-      "license": "",
-      "mark": "未測",
-      "query": "divination",
-      "source": "pubmed",
-      "title": "Choosing is not always a walk in the park: Dog food preference versus choice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43113863/"
     }
   ],
-  "total_before_cap": 23
+  "total_before_cap": 24
 }

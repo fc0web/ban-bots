@@ -1,0 +1,72 @@
+{
+  "ban": "news-ban",
+  "fetch_stats": {
+    "after_filter": 216,
+    "by_source": {
+      "rss": {
+        "after_filter": 216,
+        "raw": 216
+      }
+    },
+    "new_today": 3,
+    "newly_added_this_run": 3,
+    "raw_fetched": 216,
+    "seen_previously": 27
+  },
+  "fetched_at": "2027-01-01T12:00:24+09:00",
+  "params": {
+    "feeds": [
+      "https://www.caa.go.jp/news.rss",
+      "https://www.mhlw.go.jp/stf/news.rdf",
+      "https://www.cao.go.jp/rss/news.rdf",
+      "https://www.soumu.go.jp/news.rdf"
+    ],
+    "include_keywords": [],
+    "limit_per_feed": 10
+  },
+  "records": [
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2027-01-01T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和9年統一地方選挙執行予定団体に関する調",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2027-01-01T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html"
+    },
+    {
+      "authors": [
+        "総務省"
+      ],
+      "category": "",
+      "date": "2026-12-31T05:00:00+09:00",
+      "feed": "https://www.soumu.go.jp/news.rdf",
+      "id": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html",
+      "license": "",
+      "mark": "未測",
+      "source": "rss",
+      "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html"
+    }
+  ],
+  "source": "rss"
+}
