@@ -1,0 +1,457 @@
+{
+  "ban": "senkou-kenkyuu-kanshi",
+  "fetch_stats": {
+    "after_filter": 44,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "openalex": {
+        "after_filter": 14,
+        "raw": 14
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 30,
+    "newly_added_this_run": 30,
+    "raw_fetched": 44,
+    "seen_previously": 14
+  },
+  "fetched_at": "2027-01-02T11:49:29+09:00",
+  "params": {
+    "arxiv": {
+      "categories": [
+        "cs.IT",
+        "cs.PL",
+        "cs.CC"
+      ],
+      "limit": 20,
+      "reldate": 30
+    },
+    "openalex": {
+      "limit_per_phrase": 10,
+      "reldate": 30,
+      "title_phrases": [
+        "algorithmic statistics",
+        "Kolmogorov structure function",
+        "Wyner-Ziv",
+        "emergent communication",
+        "non-termination",
+        "stochastic thermodynamics of computation",
+        "minimum description length",
+        "agreement theorem"
+      ]
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "theoretical computer science"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Robin Wydaeghe"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T18:54:28Z",
+      "id": "http://arxiv.org/abs/2612.51166v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.51166v1",
+      "source": "arxiv",
+      "title": "The uncomputability of Gaussian network capacity",
+      "url": "https://arxiv.org/abs/2612.51166v1"
+    },
+    {
+      "authors": [
+        "Daniel Alabi",
+        "Lav R. Varshney"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-31T18:50:20Z",
+      "id": "http://arxiv.org/abs/2612.51143v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.51143v1",
+      "source": "arxiv",
+      "title": "A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes",
+      "url": "https://arxiv.org/abs/2612.51143v1"
+    },
+    {
+      "authors": [
+        "Kawèyim Lankpetre",
+        "Isiaka Aremua",
+        "Joseph Désiré Bukweli Kyemba"
+      ],
+      "category": "math-ph",
+      "date": "2026-12-31T18:44:15Z",
+      "id": "http://arxiv.org/abs/2612.51128v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.51128v1",
+      "source": "arxiv",
+      "title": "$\\mathcal{R}(p,q)-$deformed coherent states and Dicke hypergeometric chain of spin $\\left(\\frac{1}{2}\\right)$: matrix representation of the quantum optical density operator, reproducing kernel and quantum entanglement",
+      "url": "https://arxiv.org/abs/2612.51128v1"
+    },
+    {
+      "authors": [
+        "Serge Gaspers"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-31T18:41:29Z",
+      "id": "http://arxiv.org/abs/2612.51118v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.51118v1",
+      "source": "arxiv",
+      "title": "Counting Connected and Acyclic Sets in Subexponential Time via Ring CSPs",
+      "url": "https://arxiv.org/abs/2612.51118v1"
+    },
+    {
+      "authors": [
+        "Zibo Diao"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-31T18:10:12Z",
+      "id": "http://arxiv.org/abs/2612.51045v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.51045v1",
+      "source": "arxiv",
+      "title": "The Exact Detour Formula for Hidden Permutations with Two Controls",
+      "url": "https://arxiv.org/abs/2612.51045v1"
+    },
+    {
+      "authors": [
+        "Zibo Diao"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-31T18:01:56Z",
+      "id": "http://arxiv.org/abs/2612.51019v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.51019v1",
+      "source": "arxiv",
+      "title": "A Single-Copy Gap for Tensor Support Functionals on the Boundary",
+      "url": "https://arxiv.org/abs/2612.51019v1"
+    },
+    {
+      "authors": [
+        "Qi Chen",
+        "Minquan Cheng"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T17:45:06Z",
+      "id": "http://arxiv.org/abs/2612.50986v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50986v1",
+      "source": "arxiv",
+      "title": "Quasi-Uniform Arrays With Three Columns",
+      "url": "https://arxiv.org/abs/2612.50986v1"
+    },
+    {
+      "authors": [
+        "Ajay Mohanan"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T17:31:51Z",
+      "id": "http://arxiv.org/abs/2612.50966v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50966v1",
+      "source": "arxiv",
+      "title": "Small-Erasure Expansions of Dual Bounds for the $(1,\\infty)$-Constrained BEC",
+      "url": "https://arxiv.org/abs/2612.50966v1"
+    },
+    {
+      "authors": [
+        "Henry D. Pfister"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T17:23:42Z",
+      "id": "http://arxiv.org/abs/2612.50946v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50946v1",
+      "source": "arxiv",
+      "title": "Yet Another Proof that Reed-Muller Codes Achieve Capacity",
+      "url": "https://arxiv.org/abs/2612.50946v1"
+    },
+    {
+      "authors": [
+        "Tron Omland"
+      ],
+      "category": "quant-ph",
+      "date": "2026-12-31T17:02:46Z",
+      "id": "http://arxiv.org/abs/2612.50904v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50904v1",
+      "source": "arxiv",
+      "title": "Quantum codes from noncommuting product checks",
+      "url": "https://arxiv.org/abs/2612.50904v1"
+    },
+    {
+      "authors": [
+        "Obinna Okechukwu"
+      ],
+      "category": "cs.DS",
+      "date": "2026-12-31T16:49:58Z",
+      "id": "http://arxiv.org/abs/2612.50869v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50869v1",
+      "source": "arxiv",
+      "title": "Sorting $X+Y$ in Expected Quadratic Time on a Word RAM",
+      "url": "https://arxiv.org/abs/2612.50869v1"
+    },
+    {
+      "authors": [
+        "Ciaran Mullan",
+        "Boaz Tsaban"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-31T16:42:50Z",
+      "id": "http://arxiv.org/abs/2612.50857v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50857v1",
+      "source": "arxiv",
+      "title": "Universality of bounded preimages in SL2",
+      "url": "https://arxiv.org/abs/2612.50857v1"
+    },
+    {
+      "authors": [
+        "Szymon Tworz",
+        "Wawrzyniec Bieniawski"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T16:29:32Z",
+      "id": "http://arxiv.org/abs/2612.50829v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50829v1",
+      "source": "arxiv",
+      "title": "Assembly Theory and the Limits of Compression Measures",
+      "url": "https://arxiv.org/abs/2612.50829v1"
+    },
+    {
+      "authors": [
+        "Honglin Wang",
+        "Weiqiang Wang"
+      ],
+      "category": "cs.LO",
+      "date": "2026-12-31T15:40:44Z",
+      "id": "http://arxiv.org/abs/2612.50723v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50723v1",
+      "source": "arxiv",
+      "title": "The Exact Complexity of Generalized Quantifiers in Word-, Tree-, and $ω$-Automatic Structures",
+      "url": "https://arxiv.org/abs/2612.50723v1"
+    },
+    {
+      "authors": [
+        "Guoqiang Ren"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T15:33:15Z",
+      "id": "http://arxiv.org/abs/2612.50709v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50709v1",
+      "source": "arxiv",
+      "title": "Equal Entropy, Unequal Memory: Decision Compatibility and an Exact Random-Access Counterexample",
+      "url": "https://arxiv.org/abs/2612.50709v1"
+    },
+    {
+      "authors": [
+        "Alireza Shokrani",
+        "Mohammad M. Mojahedian",
+        "Rouhollah Amiri",
+        "Mohammad H. Yassaee"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T15:20:20Z",
+      "id": "http://arxiv.org/abs/2612.50680v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50680v1",
+      "source": "arxiv",
+      "title": "Rate-Aware True-Time-Delay Design for Wideband Line-of-Sight MIMO",
+      "url": "https://arxiv.org/abs/2612.50680v1"
+    },
+    {
+      "authors": [
+        "Yaqiao Li"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-31T15:14:37Z",
+      "id": "http://arxiv.org/abs/2612.50671v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50671v1",
+      "source": "arxiv",
+      "title": "A superpolynomial lower bound for read-r branching programs solving tree evaluation",
+      "url": "https://arxiv.org/abs/2612.50671v1"
+    },
+    {
+      "authors": [
+        "Ruiqi Liu",
+        "Yanlan Kang",
+        "William Cheng-Chung Chu"
+      ],
+      "category": "cs.CC",
+      "date": "2026-12-31T15:04:34Z",
+      "id": "http://arxiv.org/abs/2612.50649v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50649v1",
+      "source": "arxiv",
+      "title": "Hyper Relational Knowledge Bases and Ternary Fuzzy Relations Exact Worst Case Verification Costs under Projected Views",
+      "url": "https://arxiv.org/abs/2612.50649v1"
+    },
+    {
+      "authors": [
+        "Ying Shang",
+        "Yiwei Zhang"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T15:02:14Z",
+      "id": "http://arxiv.org/abs/2612.50645v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50645v1",
+      "source": "arxiv",
+      "title": "Intersection Sizes of Binary Deletion Balls: Settling a Conjecture by Sun and Ge",
+      "url": "https://arxiv.org/abs/2612.50645v1"
+    },
+    {
+      "authors": [
+        "Mohammad Salahshour"
+      ],
+      "category": "cs.IT",
+      "date": "2026-12-31T14:47:24Z",
+      "id": "http://arxiv.org/abs/2612.50617v1",
+      "license": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.50617v1",
+      "source": "arxiv",
+      "title": "The geometry of an uncertain future sets the cost of common ground",
+      "url": "https://arxiv.org/abs/2612.50617v1"
+    },
+    {
+      "authors": [
+        "Baird, Sterling G.",
+        "Parikh, Jeet N."
+      ],
+      "category": "Dataset",
+      "date": "2027-01-02",
+      "id": "25887524",
+      "license": "cc-zero",
+      "source": "zenodo",
+      "title": "Materials Science Optimization Benchmark Dataset for High-dimensional, Multi-objective, Multi-fidelity Optimization of CrabNet Hyperparameters",
+      "url": "https://zenodo.org/records/25887524"
+    },
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25887573",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Negative Kähler–Einstein metrics are local maxima of the Yamabe constant",
+      "url": "https://zenodo.org/records/25887573"
+    },
+    {
+      "authors": [
+        "Abramson, Jessica R.",
+        "Smith, Nicholas C.",
+        "Liu, Yang",
+        "Mereish, Ethan"
+      ],
+      "category": "Dataset",
+      "date": "2026-01-01",
+      "id": "25811846",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Developing a Novel Multidimensional Measure of County- and State-Level Structural Racism in the U.S. - Data and Reproducibility Materials",
+      "url": "https://zenodo.org/records/25811846"
+    },
+    {
+      "authors": [
+        "London School of Economics and Political Science"
+      ],
+      "category": "Other",
+      "date": "2019-06-04",
+      "id": "25886779",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "2019-06-04 LSE Library (Ruth Orson) Reply Email Confirming Zero 1984 Thesis Receipt at Senate House Library or IALS",
+      "url": "https://zenodo.org/records/25886779"
+    },
+    {
+      "authors": [
+        "Avi Vajpeyi",
+        "Andrew L Miller"
+      ],
+      "category": "Software",
+      "date": "2027-01-02",
+      "id": "25887470",
+      "license": "mit-license",
+      "source": "zenodo",
+      "title": "andrew-l-miller/pyhough: O3a L1 SFTs for the hardware injection tutorial",
+      "url": "https://zenodo.org/records/25887470"
+    },
+    {
+      "authors": [
+        "A Reddy, Amarender"
+      ],
+      "category": "Preprint",
+      "date": "2026-12-31",
+      "id": "25887310",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Growing Indian agriculture at 5% a year The path to Viksit Bharat 2047: sub-sector growth, demand and investment",
+      "url": "https://zenodo.org/records/25887310"
+    },
+    {
+      "authors": [
+        "kylebamboo"
+      ],
+      "category": "Working paper",
+      "date": "2026-12-30",
+      "id": "25887253",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Lower Endo_1 and higher VLMC_1 RNF111 RNA with pathology motivate endothelial restoration to restart XPC exchange and reverse post-amyloid barrier leakage [Hypothesis #146 · RNF111]",
+      "url": "https://zenodo.org/records/25887253"
+    },
+    {
+      "authors": [
+        "Figueroa-Centeno, Ramón",
+        "Ichishima, Rikio",
+        "Muntaner-Batle, Francesc A."
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25887209",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The genus of a super edge-magic labeling",
+      "url": "https://zenodo.org/records/25887209"
+    },
+    {
+      "authors": [
+        "Li, Yangcheng"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25887167",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Reconstructing Quantum Theory from Physical Operations",
+      "url": "https://zenodo.org/records/25887167"
+    },
+    {
+      "authors": [
+        "valenzuela espinoza, neil francisco"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25887144",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Teoría del Tiempo del Flujo Invertido, Relevo, Acumulación, Convolución y Singularidad TIC - 0 - TOC | E = mc² = hν = A = pc | A = Acumulación DE LA NADA A LA VIDA, DE LUCA AL SER HUMANO, DEL MIEDO AL CONTROL",
+      "url": "https://zenodo.org/records/25887144"
+    }
+  ],
+  "source": "arxiv+zenodo+openalex"
+}

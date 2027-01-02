@@ -1,0 +1,157 @@
+{
+  "ban": "kyoiku",
+  "fetch_stats": {
+    "after_filter": 30,
+    "by_source": {
+      "arxiv": {
+        "after_filter": 20,
+        "raw": 20
+      },
+      "zenodo": {
+        "after_filter": 10,
+        "raw": 10
+      }
+    },
+    "new_today": 10,
+    "newly_added_this_run": 10,
+    "raw_fetched": 30,
+    "seen_previously": 20
+  },
+  "fetched_at": "2027-01-02T11:49:20+09:00",
+  "params": {
+    "arxiv": {
+      "category": "math.HO",
+      "limit": 20
+    },
+    "zenodo": {
+      "limit": 10,
+      "q": "mathematics education"
+    }
+  },
+  "records": [
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25887573",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Negative Kähler–Einstein metrics are local maxima of the Yamabe constant",
+      "url": "https://zenodo.org/records/25887573"
+    },
+    {
+      "authors": [
+        "Jesse Bensinger"
+      ],
+      "category": "Peer review",
+      "date": "2027-01-02",
+      "id": "25887100",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Structured PREreview of \"The Dialog Model for Differentiated English Language Instruction in Large Mixed-Proficiency Classes Using Generative Artificial Intelligence\"",
+      "url": "https://zenodo.org/records/25887100"
+    },
+    {
+      "authors": [
+        "Smith, Maria"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25886998",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Resolution Upgrade Foundation: Sealed Complement Identity and Head-Resolution Validity for the b-Free Saturation Engine over Arbitrary CNF (P=NP Programme)",
+      "url": "https://zenodo.org/records/25886998"
+    },
+    {
+      "authors": [
+        "Li, Jinwen",
+        "Li, Nero Ziyu",
+        "Xie, Tian",
+        "Zhang, Hanxiao"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "id": "25886455",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Erdős problem #1084: Contact numbers of congruent balls in high dimensions",
+      "url": "https://zenodo.org/records/25886455"
+    },
+    {
+      "authors": [
+        "Molina Ruiz, Héctor Daniel"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "id": "25886646",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ethical AI Under a Learning Deficit",
+      "url": "https://zenodo.org/records/25886646"
+    },
+    {
+      "authors": [
+        "Sandoval Vázquez, Francisco Rubén"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "id": "25886622",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ethical AI in a Low-Trust Region",
+      "url": "https://zenodo.org/records/25886622"
+    },
+    {
+      "authors": [
+        "Vaughan, Nicolas"
+      ],
+      "category": "Software",
+      "date": "2027-01-01",
+      "id": "25886607",
+      "license": "gpl-3.0-or-later",
+      "source": "zenodo",
+      "title": "py-words",
+      "url": "https://zenodo.org/records/25886607"
+    },
+    {
+      "authors": [
+        "Carreón Valencia, Oscar Igor"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "id": "25886603",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ethical AI in Inclusive Teacher Education",
+      "url": "https://zenodo.org/records/25886603"
+    },
+    {
+      "authors": [
+        "Soto Ramírez, Tania"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "id": "25886580",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Algorithmic Governance Without Trust",
+      "url": "https://zenodo.org/records/25886580"
+    },
+    {
+      "authors": [
+        "Campos Filemón, Erik"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "id": "25886529",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Algorithmic Governance and Trust in Higher Education",
+      "url": "https://zenodo.org/records/25886529"
+    }
+  ],
+  "source": "arxiv+zenodo"
+}

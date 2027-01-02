@@ -1,0 +1,91 @@
+{
+  "ban": "uranai",
+  "fetch_stats": {
+    "after_filter": 7,
+    "by_source": {
+      "pubmed": {
+        "after_filter": 7,
+        "raw": 7
+      },
+      "rss": {
+        "after_filter": 0,
+        "raw": 0
+      }
+    },
+    "new_today": 2,
+    "newly_added_this_run": 2,
+    "raw_fetched": 7,
+    "seen_previously": 5
+  },
+  "fetched_at": "2027-01-02T11:49:31+09:00",
+  "params": {
+    "pubmed": {
+      "queries": [
+        {
+          "limit": 5,
+          "q": "astrology"
+        },
+        {
+          "limit": 5,
+          "q": "Barnum effect"
+        },
+        {
+          "limit": 5,
+          "q": "divination"
+        }
+      ],
+      "reldate": 30
+    },
+    "rss": {
+      "feeds": [
+        "https://www.caa.go.jp/news.rss"
+      ],
+      "include_keywords": [
+        "霊感",
+        "開運",
+        "占い",
+        "祈祷",
+        "スピリチュアル",
+        "霊視"
+      ],
+      "limit_per_feed": 10
+    },
+    "sparse": true
+  },
+  "records": [
+    {
+      "authors": [
+        "Nandy S"
+      ],
+      "category": "Frontiers in psychology",
+      "date": "2026",
+      "id": "pubmed:43264776",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Cognitive illusions and existential suffering: Advaita and Dvaita Vedanta's disputes on Avidyā through a psychological well-being lens.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264776/"
+    },
+    {
+      "authors": [
+        "Hossain KM",
+        "Saha BC",
+        "Khan MM",
+        "Mahabub N",
+        "Ikbal MA",
+        "Fatima K"
+      ],
+      "category": "Mymensingh medical journal : MMJ",
+      "date": "2027 Jan",
+      "id": "pubmed:43259150",
+      "license": "",
+      "mark": "未測",
+      "query": "divination",
+      "source": "pubmed",
+      "title": "Antibacterial Activities of Ethanolic Extract of Black Mustard (Brassica nigra) Seeds against Three Most Common Organisms: Staphylococcus aureus, Escherichia coli and Pseudomonas aeruginosa.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259150/"
+    }
+  ],
+  "source": "pubmed+rss"
+}

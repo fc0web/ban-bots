@@ -2,8 +2,141 @@
   "ban": "kyoiku",
   "cap": 50,
   "count": 50,
-  "generated_at": "2027-01-01T12:00:19+09:00",
+  "generated_at": "2027-01-02T11:49:20+09:00",
   "records": [
+    {
+      "authors": [
+        "Shmalo, Yitzchak"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "first_seen_date": "2027-01-02",
+      "id": "25887573",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Negative Kähler–Einstein metrics are local maxima of the Yamabe constant",
+      "url": "https://zenodo.org/records/25887573"
+    },
+    {
+      "authors": [
+        "Jesse Bensinger"
+      ],
+      "category": "Peer review",
+      "date": "2027-01-02",
+      "first_seen_date": "2027-01-02",
+      "id": "25887100",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Structured PREreview of \"The Dialog Model for Differentiated English Language Instruction in Large Mixed-Proficiency Classes Using Generative Artificial Intelligence\"",
+      "url": "https://zenodo.org/records/25887100"
+    },
+    {
+      "authors": [
+        "Smith, Maria"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "first_seen_date": "2027-01-02",
+      "id": "25886998",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "The Resolution Upgrade Foundation: Sealed Complement Identity and Head-Resolution Validity for the b-Free Saturation Engine over Arbitrary CNF (P=NP Programme)",
+      "url": "https://zenodo.org/records/25886998"
+    },
+    {
+      "authors": [
+        "Li, Jinwen",
+        "Li, Nero Ziyu",
+        "Xie, Tian",
+        "Zhang, Hanxiao"
+      ],
+      "category": "Preprint",
+      "date": "2027-01-02",
+      "first_seen_date": "2027-01-02",
+      "id": "25886455",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Erdős problem #1084: Contact numbers of congruent balls in high dimensions",
+      "url": "https://zenodo.org/records/25886455"
+    },
+    {
+      "authors": [
+        "Molina Ruiz, Héctor Daniel"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
+      "id": "25886646",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ethical AI Under a Learning Deficit",
+      "url": "https://zenodo.org/records/25886646"
+    },
+    {
+      "authors": [
+        "Sandoval Vázquez, Francisco Rubén"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
+      "id": "25886622",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ethical AI in a Low-Trust Region",
+      "url": "https://zenodo.org/records/25886622"
+    },
+    {
+      "authors": [
+        "Vaughan, Nicolas"
+      ],
+      "category": "Software",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
+      "id": "25886607",
+      "license": "gpl-3.0-or-later",
+      "source": "zenodo",
+      "title": "py-words",
+      "url": "https://zenodo.org/records/25886607"
+    },
+    {
+      "authors": [
+        "Carreón Valencia, Oscar Igor"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
+      "id": "25886603",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Ethical AI in Inclusive Teacher Education",
+      "url": "https://zenodo.org/records/25886603"
+    },
+    {
+      "authors": [
+        "Soto Ramírez, Tania"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
+      "id": "25886580",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Algorithmic Governance Without Trust",
+      "url": "https://zenodo.org/records/25886580"
+    },
+    {
+      "authors": [
+        "Campos Filemón, Erik"
+      ],
+      "category": "Journal article",
+      "date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
+      "id": "25886529",
+      "license": "cc-by-4.0",
+      "source": "zenodo",
+      "title": "Algorithmic Governance and Trust in Higher Education",
+      "url": "https://zenodo.org/records/25886529"
+    },
     {
       "authors": [
         "Thomas Mathew",
@@ -578,225 +711,7 @@
       "source": "zenodo",
       "title": "Learning Isan folk music: a development of ear training model in higher education",
       "url": "https://zenodo.org/records/25774549"
-    },
-    {
-      "authors": [
-        "Chanatip Sujsuntinukul"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-25T08:41:23Z",
-      "first_seen_date": "2026-12-29",
-      "id": "http://arxiv.org/abs/2612.41947v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41947v1",
-      "source": "arxiv",
-      "title": "Were We Ever Meant to Do Mathematics? An evolutionary perspective",
-      "url": "https://arxiv.org/abs/2612.41947v1"
-    },
-    {
-      "authors": [
-        "Juan B. Gutiérrez",
-        "Reza Aghayan",
-        "Armando Arciniega",
-        "Zhiyuan Jia",
-        "Floran Kacaku",
-        "Cody Olsen",
-        "Jose Palacios",
-        "Ramon Perez",
-        "Cynthia Roberts",
-        "Darlene Roebuck",
-        "Matthew Schurmann",
-        "Tong Wu"
-      ],
-      "category": "cs.CY",
-      "date": "2026-12-25T03:45:23Z",
-      "first_seen_date": "2026-12-29",
-      "id": "http://arxiv.org/abs/2612.41723v1",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.41723v1",
-      "source": "arxiv",
-      "title": "Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents: An Analysis of the First Pilot of AID-CIF",
-      "url": "https://arxiv.org/abs/2612.41723v1"
-    },
-    {
-      "authors": [
-        "Kiumars Kaveh",
-        "Vijay Patankar"
-      ],
-      "category": "math.HO",
-      "date": "2026-12-18T15:08:14Z",
-      "first_seen_date": "2026-12-29",
-      "id": "http://arxiv.org/abs/2612.30941v2",
-      "license": "",
-      "pdf_url": "https://arxiv.org/pdf/2612.30941v2",
-      "source": "arxiv",
-      "title": "Ideal elements in mathematics and Persian Sufi poetry",
-      "url": "https://arxiv.org/abs/2612.30941v2"
-    },
-    {
-      "authors": [
-        "Shmalo, Yitzchak"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-29",
-      "first_seen_date": "2026-12-29",
-      "id": "25738375",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Area and perimeter laws for Potts lattice gauge theories at large q",
-      "url": "https://zenodo.org/records/25738375"
-    },
-    {
-      "authors": [
-        "Lee, Jiwoon"
-      ],
-      "category": "Dataset",
-      "date": "2026-12-28",
-      "first_seen_date": "2026-12-29",
-      "id": "25720873",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Code and data for \"Execution-Substrate Sensitivity in Self-Adaptive Systems: Noise Floors and Wiring Ablations\"",
-      "url": "https://zenodo.org/records/25720873"
-    },
-    {
-      "authors": [
-        "Morales Carrera, Uriel Alejandro",
-        "Castro Ortega, Alma Alysson",
-        "Tello García, Anahí",
-        "Castillo Martínez, Susana Isabel",
-        "Mejía Ochoa, Francisco Javier"
-      ],
-      "category": "Book chapter",
-      "date": "2026-12-30",
-      "first_seen_date": "2026-12-29",
-      "id": "25738042",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Liderazgo y habilidades directivas en contexto: un marco para observar conductas",
-      "url": "https://zenodo.org/records/25738042"
-    },
-    {
-      "authors": [
-        "Tutman, Pero",
-        "Ćaleta, Marko",
-        "Marčić, Zoran",
-        "Buj, Ivana",
-        "Hamzić, Adem",
-        "Kalamujić Stroil, Belma",
-        "Golub, Dragojla",
-        "Šanda, Radek",
-        "Adrović, Avdul",
-        "Spasojević, Pavle",
-        "Pavličević, Jerko",
-        "Rozić, Irena",
-        "Zovko, Nikola",
-        "Hasković, Edhem",
-        "Škrijelj, Rifat",
-        "Kazić, Amra",
-        "Dekić, Radoslav",
-        "Dulčić, Jakov",
-        "Mustafić, Perica",
-        "Zanella, Davor",
-        "Bakrač, Azra",
-        "Avdić, Subha",
-        "Sofradžija, Avdo",
-        "Glamuzina, Branko"
-      ],
-      "category": "Taxonomic treatment",
-      "date": "2026-02-23",
-      "first_seen_date": "2026-12-29",
-      "id": "23043847",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "Romanogobio vladykovi",
-      "url": "https://zenodo.org/records/23043847"
-    },
-    {
-      "authors": [
-        "Tutman, Pero",
-        "Ćaleta, Marko",
-        "Marčić, Zoran",
-        "Buj, Ivana",
-        "Hamzić, Adem",
-        "Kalamujić Stroil, Belma",
-        "Golub, Dragojla",
-        "Šanda, Radek",
-        "Adrović, Avdul",
-        "Spasojević, Pavle",
-        "Pavličević, Jerko",
-        "Rozić, Irena",
-        "Zovko, Nikola",
-        "Hasković, Edhem",
-        "Škrijelj, Rifat",
-        "Kazić, Amra",
-        "Dekić, Radoslav",
-        "Dulčić, Jakov",
-        "Mustafić, Perica",
-        "Zanella, Davor",
-        "Bakrač, Azra",
-        "Avdić, Subha",
-        "Sofradžija, Avdo",
-        "Glamuzina, Branko"
-      ],
-      "category": "Taxonomic treatment",
-      "date": "2026-02-23",
-      "first_seen_date": "2026-12-29",
-      "id": "23043845",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "Romanogobio uranoscopus",
-      "url": "https://zenodo.org/records/23043845"
-    },
-    {
-      "authors": [
-        "Davis, Joshua W"
-      ],
-      "category": "Preprint",
-      "date": "2026-12-29",
-      "first_seen_date": "2026-12-29",
-      "id": "25738024",
-      "license": "cc-by-4.0",
-      "source": "zenodo",
-      "title": "Checking the clerks: do old accounts add up? Clay receipts of 2050 BC, the river book of Babylon and lists of our own time, asked to check themselves",
-      "url": "https://zenodo.org/records/25738024"
-    },
-    {
-      "authors": [
-        "Tutman, Pero",
-        "Ćaleta, Marko",
-        "Marčić, Zoran",
-        "Buj, Ivana",
-        "Hamzić, Adem",
-        "Kalamujić Stroil, Belma",
-        "Golub, Dragojla",
-        "Šanda, Radek",
-        "Adrović, Avdul",
-        "Spasojević, Pavle",
-        "Pavličević, Jerko",
-        "Rozić, Irena",
-        "Zovko, Nikola",
-        "Hasković, Edhem",
-        "Škrijelj, Rifat",
-        "Kazić, Amra",
-        "Dekić, Radoslav",
-        "Dulčić, Jakov",
-        "Mustafić, Perica",
-        "Zanella, Davor",
-        "Bakrač, Azra",
-        "Avdić, Subha",
-        "Sofradžija, Avdo",
-        "Glamuzina, Branko"
-      ],
-      "category": "Taxonomic treatment",
-      "date": "2026-02-23",
-      "first_seen_date": "2026-12-29",
-      "id": "23043831",
-      "license": "cc-zero",
-      "source": "zenodo",
-      "title": "Pseudorasbora parva",
-      "url": "https://zenodo.org/records/23043831"
     }
   ],
-  "total_before_cap": 372
+  "total_before_cap": 382
 }

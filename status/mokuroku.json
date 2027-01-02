@@ -6,7 +6,7 @@
     "fx-ban": {
       "after_filter": 6,
       "new": 0,
-      "raw": 101
+      "raw": 100
     },
     "game-ban": {
       "after_filter": 4,
@@ -20,7 +20,7 @@
     },
     "kyoiku": {
       "after_filter": 30,
-      "new": 13,
+      "new": 10,
       "raw": 30
     },
     "manga-anime-ban": {
@@ -30,7 +30,7 @@
     },
     "news-ban": {
       "after_filter": 216,
-      "new": 3,
+      "new": 0,
       "raw": 216
     },
     "puzzle-ban": {
@@ -39,23 +39,23 @@
       "raw": 20
     },
     "senkou-kenkyuu-kanshi": {
-      "after_filter": 50,
-      "new": 31,
-      "raw": 50
+      "after_filter": 44,
+      "new": 30,
+      "raw": 44
     },
     "uranai": {
-      "after_filter": 8,
-      "new": 3,
-      "raw": 8
+      "after_filter": 7,
+      "new": 2,
+      "raw": 7
     }
   },
-  "generated_at": "2027-01-01T12:01:00+09:00",
+  "generated_at": "2027-01-02T11:50:00+09:00",
   "ng": 1,
   "ok": 9,
   "problems": [
     {
       "ban": "uranai",
-      "checked_at": "2027-01-01T12:00:32+09:00",
+      "checked_at": "2027-01-02T11:49:31+09:00",
       "freq": "daily",
       "reason": "source_ok=false (rss:RuntimeError:https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 42)",
       "status": "ng"

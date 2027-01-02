@@ -42,3 +42,4 @@
 {"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 42", "phrase": "", "source": "rss", "time": "2026-12-30T11:54:02+09:00"}
 {"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 42", "phrase": "", "source": "rss", "time": "2026-12-31T11:55:13+09:00"}
 {"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 42", "phrase": "", "source": "rss", "time": "2027-01-01T12:00:32+09:00"}
+{"ban": "uranai", "error": "RuntimeError: https://www.caa.go.jp/news.rss:ParseError:not well-formed (invalid token): line 117, column 42", "phrase": "", "source": "rss", "time": "2027-01-02T11:49:31+09:00"}
