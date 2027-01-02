@@ -4,15 +4,69 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/MeqzAEY8m9H9x877zufnWK",
- "exported_at": "2027-01-01T11:23:45+09:00",
+ "exported_at": "2027-01-02T11:23:31+09:00",
  "summary": {
   "verdict": "記録あり",
   "count": 30,
-  "last_updated": "2027-01-01",
-  "note": "記録 30 件（arXiv 19・Zenodo 11）、取得日 2027-01-01。件数は前回と同じで、4 件が入れ替わった。"
+  "last_updated": "2027-01-02",
+  "note": "記録 30 件（arXiv 18・Zenodo 12）、取得日 2027-01-02。件数は前回と同じで、3 件が入れ替わった。"
  },
  "data": {
   "RECORDS": [
+   {
+    "src": "arxiv",
+    "id": "2610.34803",
+    "title": "An event is a set, not a number: building the algebra of events before the probability measure in a school progression",
+    "authors": "Vincent Tariel-Adam",
+    "date": "2026-10-27",
+    "cat": "math.HO",
+    "note": "30 pages, 5 figures, 7 tables",
+    "para": {
+     "ja": "学校の確率の学習で、確率の数値より先に「事象は集合である」という考え方と事象どうしの演算を組み立てる順番を提案したもの。",
+     "en": "Proposes a school sequence that builds events as sets, and the operations on them, before assigning any probability numbers."
+    },
+    "ex": null,
+    "use": {
+     "ja": "さいころの目を集合で書かせ、「かつ」「または」「でない」をベン図で表してから、最後に確率を数える授業にする。",
+     "en": "Have students write dice outcomes as sets and show 'and', 'or' and 'not' with Venn diagrams before counting any probabilities."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "23910915",
+    "title": "Digital innovations in mathematics education: empowering teaching and learning",
+    "authors": "Martin L. Nobis Jr., Ronato S. Ballado, Jabel Phillip L. Irinco et al.",
+    "date": "2026-08-01",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "デジタルの新しい道具が、数学の教え方と学び方をどう後押しするかを扱った論文。",
+     "en": "A paper on how new digital tools can strengthen the teaching and learning of mathematics."
+    },
+    "ex": null,
+    "use": {
+     "ja": "教員研修で、使っている学習ソフトを一つ挙げ、生徒一人ひとりに合わせる・問題解決・協力の三点で役立った場面を書き出して比べる。",
+     "en": "In teacher training, name one learning app you use and list moments it helped with personalisation, problem-solving and collaboration, then compare."
+    }
+   },
+   {
+    "src": "zenodo",
+    "id": "23086717",
+    "title": "Innovative Educational Practices in Teaching, Learning, and Evaluation Mathematics",
+    "authors": "M.Sindhu, S.Chandra Kumar",
+    "date": "2026-08-31",
+    "cat": "Journal article",
+    "note": "CC BY 4.0",
+    "para": {
+     "ja": "数学の教え方・学び方・評価の仕方について、新しい実践をまとめて論じたもの。",
+     "en": "A discussion of new practices in how mathematics is taught, learned and assessed."
+    },
+    "ex": null,
+    "use": {
+     "ja": "一つの単元で、反転授業で予習させる回と、ふだんの授業の回を一度ずつ行い、小テストと振り返りの記述で違いを比べる。",
+     "en": "Teach one unit once with a flipped-classroom lesson and once as usual, then compare using a short quiz and students' written reflections."
+    }
+   },
    {
     "src": "arxiv",
     "id": "2601.12908",
@@ -461,60 +515,6 @@
     "use": {
      "ja": "教員研修で、自分の授業で使える端末・ソフトと、使うときの障害（時間・機器・慣れ）を二列の表に書き出して話し合う。",
      "en": "In teacher training, list in two columns the devices and software usable in your lessons and the obstacles to using them (time, equipment, familiarity), then discuss."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2610.39769",
-    "title": "The Gleason--Kahane--Zelazko theorem: a gentle introduction",
-    "authors": "Catalin Badea",
-    "date": "2026-10-30",
-    "cat": "math.FA; math.HO; math.NT",
-    "note": "",
-    "para": {
-     "ja": "関数解析のある定理（グリーソン・カハネ・ジェラツコの定理）を、初めて学ぶ人向けにやさしく導入する解説。",
-     "en": "An expository piece that eases newcomers into a theorem of functional analysis, the Gleason–Kahane–Zelazko theorem."
-    },
-    "ex": null,
-    "use": {
-     "ja": "大学の解析の演習で、定理の主張を小さな具体例（2×2 行列など）で確かめさせてから、仮定を一つ外すと何が崩れるかを班で探させる。",
-     "en": "In a university analysis tutorial, have students test the statement on small concrete cases (such as 2×2 matrices), then look in groups for what breaks when one hypothesis is dropped."
-    }
-   },
-   {
-    "src": "zenodo",
-    "id": "20551977",
-    "title": "USING NEW PEDAGOGICAL TECHNOLOGIES AND ARTIFICIAL INTELLIGENCE IN TEACHING MATHEMATICS",
-    "authors": "Zulfiya Matmuratova, Mirzabek Quronboyev, Islombek Kalmuratov",
-    "date": "2026-06-05",
-    "cat": "Dataset",
-    "note": "CC BY 4.0",
-    "para": {
-     "ja": "新しい教え方の技術と AI を、数学の授業にどう取り入れるかを論じたもの。",
-     "en": "A piece on bringing new teaching techniques and AI into mathematics lessons."
-    },
-    "ex": null,
-    "use": {
-     "ja": "AI の即時のフィードバックを使う小テストと、教師が後で採点する小テストを一度ずつ行い、生徒の直し方の違いを振り返る。",
-     "en": "Run one quiz with instant AI feedback and one marked later by the teacher, then reflect on how students corrected their work in each case."
-    }
-   },
-   {
-    "src": "arxiv",
-    "id": "2512.18418",
-    "title": "Development of Testing Methodology in Mathematics Education in the Context of Digitalization",
-    "authors": "I. V. Orlovskyi, O. A. Tymoshenko",
-    "date": "2025-12-20",
-    "cat": "math.HO",
-    "note": "",
-    "para": {
-     "ja": "デジタル化が進む中で、数学の授業で使うテストの作り方・進め方をどう発展させるかを扱った論文。",
-     "en": "A paper on how the design and use of tests in mathematics teaching can be developed as classrooms go digital."
-    },
-    "ex": null,
-    "use": {
-     "ja": "同じ単元の紙のテストとオンライン小テストを生徒と見比べ、どちらがどんな力を測っているかを話し合う。",
-     "en": "Have students compare a paper test and an online quiz on the same unit and discuss which skills each one actually measures."
     }
    },
    {

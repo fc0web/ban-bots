@@ -4,12 +4,12 @@
  "kind": "盤",
  "scope": "full",
  "source_artifact": "https://claude.ai/artifact/SF4zFcnchqe94TGFwHsExK",
- "exported_at": "2027-01-01T11:23:45+09:00",
+ "exported_at": "2027-01-02T11:23:31+09:00",
  "summary": {
   "verdict": "記録あり",
-  "count": 268,
-  "last_updated": "2027-01-01",
-  "note": "技 268 件を収録。前回（261 件）から 7 件増えた（ネルソン系 4 件・直突き・スピニングバックフィスト・サッカーパンチ）。"
+  "count": 276,
+  "last_updated": "2027-01-02",
+  "note": "技 276 件を収録。前回（268 件）から 8 件増えた（キーロック・クロスチョーク・フックス・シザース・蹴り 4 件）。"
  },
  "data": {
   "KINDS": [
@@ -2772,6 +2772,88 @@
     "s": "boxing",
     "p": null,
     "c": 0
+   },
+   {
+    "n": "キーロック",
+    "y": "きーろっく keylock",
+    "k": "関節",
+    "o": "サブミッション（関節技）",
+    "l": "基本技",
+    "s": "submission",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "クロスチョーク",
+    "y": "くろすちょーく crosschoke",
+    "k": "抑え・絞め",
+    "o": "サブミッション（絞め技）",
+    "l": "基本技",
+    "s": "submission",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "フックス（足の掛け）",
+    "y": "ふっくす hooks",
+    "k": "抑え・絞め",
+    "o": "サブミッション（その他の抑え）",
+    "l": "基本技",
+    "s": "submission",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "シザース",
+    "y": "しざーす scissor",
+    "k": "抑え・絞め",
+    "o": "サブミッション（その他の抑え）",
+    "l": "基本技",
+    "s": "submission",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "フックキック",
+    "y": "ふっくきっく hook kick huryeo chagi",
+    "k": "打撃",
+    "o": "テコンドー（蹴り）",
+    "l": "基本技",
+    "s": "taekwondo",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "三日月蹴り",
+    "y": "みかづきげり crescent kick an chagi bakkat chagi",
+    "k": "打撃",
+    "o": "テコンドー（蹴り）",
+    "l": "基本技",
+    "s": "taekwondo",
+    "p": null,
+    "c": 0,
+    "note": "内回りと外回りの2つがある"
+   },
+   {
+    "n": "ツイストキック",
+    "y": "ついすときっく twist kick bituro chagi",
+    "k": "打撃",
+    "o": "テコンドー（蹴り）",
+    "l": "基本技",
+    "s": "taekwondo",
+    "p": null,
+    "c": 0
+   },
+   {
+    "n": "スピニングフックキック",
+    "y": "すぴにんぐふっくきっく spinning hook kick dweel huryeo chagi",
+    "k": "打撃",
+    "o": "テコンドー（蹴り）",
+    "l": "変化形",
+    "s": "taekwondo",
+    "p": null,
+    "c": 0,
+    "note": "回転して入るフックキック"
    }
   ],
   "MARKS": [
